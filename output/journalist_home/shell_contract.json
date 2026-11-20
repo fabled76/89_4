@@ -1,0 +1,409 @@
+{
+  "delivery": "JOURNALIST_HOME_SHELL_01",
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "snapshot_sha256": "bad74c80379e6ba7ba349730c5bb3805f70f57c5a195716bd47ce7e0970486d4",
+  "units": "metres; X horizontal, Y up, Z away from camera",
+  "camera": {
+    "path": "Architecture/Camera/HomeCamera_12deg_8x4.5m",
+    "position": [
+      0.0,
+      3.299117,
+      -9.781476
+    ],
+    "quaternion_xyzw": [
+      0.104528464,
+      -0.0,
+      -0.0,
+      0.9945219
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rotation_degrees": [
+      12,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      1.22,
+      0
+    ],
+    "orthographic_size": 2.25,
+    "aspect": 1.7777777777777777,
+    "span_m": [
+      8,
+      4.5
+    ],
+    "projected_pixels_per_metre_1920": 240
+  },
+  "architecture": {
+    "clear_size_m": [
+      7,
+      2.7,
+      3
+    ],
+    "floor_top_y": 0,
+    "rear_wall_center_z": 1.6,
+    "wall_thickness": 0.18,
+    "window_clear_x": [
+      -1.025,
+      0.625
+    ],
+    "window_clear_y": [
+      1.15,
+      2.35
+    ],
+    "exit_clear_x": [
+      1.975,
+      2.925
+    ],
+    "exit_clear_y": [
+      0,
+      2.2
+    ],
+    "presentation_floor_extends_beyond_walkable_room": true,
+    "mesh_sort_order": -30
+  },
+  "walk_band": {
+    "floor_y": 0,
+    "z": -0.2,
+    "x_limits": [
+      -3.5,
+      3.5
+    ],
+    "collider": "Interaction/HorizontalWalkBand_Y0_Zminus0.2",
+    "gameplay_configured": false
+  },
+  "furniture": [
+    {
+      "path": "Furniture/Desk_FootAnchor",
+      "position": [
+        -0.25,
+        0.0,
+        0.9
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "id": "desk",
+      "native_ppu": 263.4146341463415,
+      "semantic_anchor": "centre of floor support polygon; preserve PNG pivot from source_map",
+      "render_children": [
+        "Visual",
+        "ContactShadow_Local"
+      ],
+      "depth_only_camera_forward_offsets_m": [
+        -0.5,
+        -0.51
+      ],
+      "sorting_group_order": -10
+    },
+    {
+      "path": "Furniture/Chair_FootAnchor",
+      "position": [
+        -0.25,
+        0.0,
+        0.35
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "id": "chair",
+      "native_ppu": 263.4146341463415,
+      "semantic_anchor": "centre of floor support polygon; preserve PNG pivot from source_map",
+      "render_children": [
+        "Visual",
+        "ContactShadow_Local"
+      ],
+      "depth_only_camera_forward_offsets_m": [
+        -0.5,
+        -0.51
+      ],
+      "sorting_group_order": -10
+    },
+    {
+      "path": "Furniture/Bed_FootAnchor",
+      "position": [
+        -2.5,
+        0.0,
+        0.85
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "id": "bed",
+      "native_ppu": 263.4146341463415,
+      "semantic_anchor": "centre of floor support polygon; preserve PNG pivot from source_map",
+      "render_children": [
+        "Visual",
+        "ContactShadow_Local"
+      ],
+      "depth_only_camera_forward_offsets_m": [
+        -0.5,
+        -0.51
+      ],
+      "sorting_group_order": -10
+    }
+  ],
+  "props": [
+    {
+      "path": "Props/Telephone_BodyBase_LegacyPrelit",
+      "position": [
+        -1.25,
+        0.66,
+        0.78
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Props/DeskRadio_Base_LegacyPrelit",
+      "position": [
+        -0.65,
+        0.74,
+        0.73
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Props/CaseFolder_Base_LegacyPrelit",
+      "position": [
+        0.22,
+        0.74,
+        0.7
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Props/TravelBag_FootAnchor_LegacyPrelit",
+      "position": [
+        1.1,
+        0.0,
+        0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "actor": {
+    "path": "Actor/Hero_FootAnchor_Static_R09",
+    "position": [
+      0.75,
+      0.0,
+      -0.2
+    ],
+    "quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visual_child": "Visual_StaticIdle_ReplaceWithPinnedClips",
+    "static_file": "Assets/_Game/Art/JournalistHome/Actor/R09_idle_00.png",
+    "ppu": 331.03447187244575,
+    "pivot_normalized": [
+      0.5,
+      0.046875
+    ],
+    "nominal_height_m": 1.7555281826609013,
+    "visual_scale": [
+      1,
+      1,
+      1
+    ],
+    "frozen_delivery": "output/art/protagonist_sprite_v01/delivery_home_r09_v1/READY.json",
+    "animation_configured": false,
+    "single_live_oval": "Actor/SingleSoftFloorOval_ReusedMethod",
+    "do_not_add_live_contact_evidence": true
+  },
+  "interaction_anchors": [
+    {
+      "path": "Interaction/Telephone_InteractionAnchor_UNCONFIGURED",
+      "position": [
+        -1.25,
+        0.85,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Interaction/CaseFolder_InteractionAnchor_UNCONFIGURED",
+      "position": [
+        0.22,
+        0.85,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Interaction/DeskRadio_InteractionAnchor_UNCONFIGURED",
+      "position": [
+        -0.65,
+        0.85,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Interaction/TravelBag_InteractionAnchor_UNCONFIGURED",
+      "position": [
+        1.1,
+        0.3,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "Interaction/Exit_InteractionAnchor_UNCONFIGURED",
+      "position": [
+        2.45,
+        1.05,
+        -0.2
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "hierarchy": [
+    "Lighting",
+    "ReviewGuides",
+    "Audio",
+    "Props",
+    "Interaction",
+    "Actor",
+    "Architecture",
+    "Furniture"
+  ],
+  "unresolved": [
+    "Shared light field not integrated; shell uses URP Unlit, existing soft oval method reused.",
+    "R09 static idle only; programmer to integrate pinned full clip metadata and movement.",
+    "Audio, reading, phone/case/packing/exit behaviour unconfigured; empty groups/anchors are not functioning gameplay.",
+    "Door leaf, curtains/window frame, outside and telephone cabinet remain plain independent placeholder planes.",
+    "Borrowed phone/radio/envelope/bag retain baked warm shading and legacy perspective; compatibility not final."
+  ],
+  "protected_historical_scene_hashes": {
+    "Assets/_Game/Scenes/CurrentPrologue.unity": "9714fa8e5c9f9829f6d25a5d90d2d35407275195c2ef57bae2895274e02f5fc1",
+    "Assets/_Game/Scenes/Studies/SpriteRoom_ProBuilder.unity": "310300060982adb5dab016ae55c9b6c8485a529bd6965e1831768cfe7e0bd631",
+    "Assets/_Game/Scenes/Studies/SpriteLightLab.unity": "d9314c9489280794958e2e82fad6408fbbe5621df1673bb901de4e8171f0cefc"
+  },
+  "source_map": "Assets/_Game/Art/JournalistHome/source_map.json"
+}

@@ -1,0 +1,178 @@
+{
+  "source_revision": "revision_09_foot_notes",
+  "frames": {
+    "entry_step_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_step_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_step_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_step_03": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_step_04": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_turn_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_turn_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "entry_turn_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_step_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_step_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_step_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_step_03": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_step_04": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_turn_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_turn_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "exit_turn_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_03": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_04": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_05": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_06": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "idle_07": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "settled_profile": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "settled_three_quarter": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_00": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_01": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_02": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_03": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_04": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_05": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_06": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    },
+    "walk_07": {
+      "character_matches_model": true,
+      "contact_matches_model": true,
+      "silhouette_matches_character_alpha": true
+    }
+  },
+  "export_repairs": [],
+  "original_manifest_hash_mismatches": [],
+  "all_source_revision_files_left_in_place": true
+}

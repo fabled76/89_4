@@ -1,0 +1,70 @@
+{
+  "leg_factor": 0.95,
+  "source_hip_to_ankle_Y_before": 288,
+  "source_hip_to_ankle_Y_after": 273.6,
+  "canonical_bone_lengths_px": [
+    144.62409584942924,
+    129.20908054391592
+  ],
+  "old_canonical_bone_lengths_px": [
+    152.23589036782025,
+    136.00955846727993
+  ],
+  "pelvis_rest_shift_px": 14.400000000000013,
+  "old_declared_nominal_height_m": 1.8,
+  "new_declared_nominal_height_m": 1.7555281826609013,
+  "boot_scaling": 1,
+  "head_scaling": 1,
+  "torso_scaling": 1,
+  "root_px": [
+    240,
+    610
+  ],
+  "PPU": 331.03447187244575,
+  "walk_period_s": 0.96,
+  "walk_speed_m_s": 0.72,
+  "cycle_distance_m": 0.6911999999999999,
+  "idle_period_s": 4.0,
+  "entry_distance_m": 0.1926150017881393,
+  "exit_distance_m": 0.2315266674613953,
+  "entry_step_root_curve": {
+    "type": "cubic Hermite",
+    "duration_s": 0.6,
+    "start_speed_m_s": 0,
+    "end_speed_m_s": 0.72
+  },
+  "exit_step_root_curve": {
+    "type": "cubic Hermite",
+    "duration_s": 0.6,
+    "start_speed_m_s": 0.72,
+    "end_speed_m_s": 0
+  },
+  "upper_body_source_method": "one continuous fixed raster per view, deforming through neck/collar/shoulder; historical view RGB differs",
+  "foot_rocker": {
+    "heel_deg": -10,
+    "heel_to_flat_phase": [
+      0,
+      0.12
+    ],
+    "sole_phase": [
+      0.12,
+      0.44
+    ],
+    "toe_deg": 16,
+    "toe_phase": [
+      0.44,
+      0.6
+    ],
+    "swing_max_sole_clearance_px": 18
+  },
+  "views": {
+    "idle": "three_quarter",
+    "walk": "profile",
+    "turn": "single opaque source contour with geometric width/arm projection and far-foot reposition"
+  },
+  "profile_hip_registration_offset_px": [
+    16,
+    0
+  ],
+  "pelvis_method": "opaque trouser-source hull joining both thigh roots"
+}

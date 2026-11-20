@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "state": "BUILDING",
+  "writer": "ProBuilder home shell agent",
+  "release_gate": "SHELL_READY.json; no other scene writer before that file",
+  "protected_sources": {
+    "Assets/_Game/Scenes/CurrentPrologue.unity": "9714fa8e5c9f9829f6d25a5d90d2d35407275195c2ef57bae2895274e02f5fc1",
+    "Assets/_Game/Scenes/Studies/SpriteRoom_ProBuilder.unity": "310300060982adb5dab016ae55c9b6c8485a529bd6965e1831768cfe7e0bd631",
+    "Assets/_Game/Scenes/Studies/SpriteLightLab.unity": "d9314c9489280794958e2e82fad6408fbbe5621df1673bb901de4e8171f0cefc"
+  }
+}

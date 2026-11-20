@@ -1,0 +1,18 @@
+{
+  "scene_sha256": "bad74c80379e6ba7ba349730c5bb3805f70f57c5a195716bd47ce7e0970486d4",
+  "historical_scenes_unchanged": true,
+  "source_copies_hashes_match": true,
+  "full_room_plate_guid_absent": true,
+  "expected_root_hierarchy": true,
+  "runtime_source_map": "Assets/_Game/Art/JournalistHome/source_map.json",
+  "evidence_sha256": {
+    "home_editor_scene.png": "60e1b98f1b47d13c50fa4d4d940f043760fe45a43de80df5b2fc71d4169a738c",
+    "home_empty_shell.png": "0e4fd0ef142d7fcf6288103bc1e873ae9a319370a13adfb3b56cc0e0a29ca7ec",
+    "home_game_1600.png": "5a777b7781aa1dbcb639bf7e1cdfb2cc9877ce52132b921a4e99dd59cfabe28c",
+    "home_game_960.png": "32cbaef494864eb59a9b6064cb03afa71573de753d08a4af370adbcdbb4bf620",
+    "home_scene_oblique.png": "7d437cbbe0821d8c16f6e7eefecb9a98f73ca7a36f04252525ca71f2654e242c"
+  },
+  "unity_verification": "shell_verification.json",
+  "cli_verification": "cli_verification.txt",
+  "archive_inventory_owned_by_programmer_not_staged": true
+}
