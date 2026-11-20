@@ -1,16 +1,13 @@
-# Playable journalist home
+# JournalistHome — programmer handoff
 
-Checkpoint **92e808a** integrates the released shell (9312e78 / 5ca1393), frozen **CHARACTER_HOME_R09_V1** and b90e107 shared lighting. Open `Assets/_Game/Scenes/JournalistHome.unity`; **89.4 > Play Current Game** opens this saved scene without regeneration. It is the sole active build scene.
+Open `Assets/_Game/Scenes/JournalistHome.unity` or **89.4 > Play Current Game**. The saved scene is never regenerated on open. Phone → case → packing → exit ends the home milestone; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6 review source lights.
 
-Move Speed=2; Walk Animation Speed=0.5; release stops immediately. Walk A/D; E interacts; A/D reads; Esc cancels; Shift toggles radio; F1 opens language selection (1 EN / 2 RU). F5/F6 independently toggle warm/window light for review. Finish phone and case, pack the bag, then use the exit. The endpoint offers R restart; it never loads the historical motel. Packed case text remains accessible through the bag.
+Owner controls:
+1. `Actor/PlayerBody`: **Move Speed** and **Walk Animation Speed** remain owner settings. R10 PNGs and the pinned motion asset are preserved.
+2. `Architecture/Camera/HomeCamera_12deg_8x4.5m`: **HomeCameraFollow** target, **Room Horizontal Limits**, **Dead Zone Half Width**, **Smooth Time**. The legacy object name does not describe the current owner zoom: size1.5, tilt12°. At16:9 useful camera travel is≈2.03m; wider views use a centred fallback. Only X follows.
+3. `Architecture/BoundaryTransition_WorldAnchored`: **HomeBoundaryFade** tint, opacity, feather width and room bounds. Tint also owns camera exterior color. Default plum-blue#29233D, feather0.22m; keep the front edge clear of feet. No blur/grain/screen vignette.
+4. Furniture moves by FootAnchor. Lights remain under Lighting; one actor oval is retained. Audio sources remain under Audio/Prologue.
 
-Owner editing:
-1. Move furniture by its FootAnchor; keep local contact children together. Camera: `Architecture/Camera`.
-2. Adjust home materials in `Data/JournalistHome/Materials`: `_Tint`, `_MainTex`, `_UvTransform`.
-3. Edit `Lighting` source components/field; one actor oval follows the foot anchor.
-4. Character timing/sprites: `Data/JournalistHome/Integration/HomeCharacterMotion.asset`. Preserve native PPU/pivot. Sources: frozen delivery under `output/art/protagonist_sprite_v01/`.
-5. Audio: `Audio/Prologue` sources; replace clips with exports from the pinned REAPER session. Text uses existing Prototype tables and evidence assets.
+Unity6000.3.8f1 checks: matched960 before/after, static/follow comparison, real A/D traversal, camera clamps/fallback, five interaction accesses, light toggles, wall blocking, endpoint/restart. Current R10 and owner light/material edits were used unchanged in an isolated project. No standalone build or human audio audition.
 
-Unity 6000.3.8f1: complete EN/RU real-input PlayMode route and saved-scene EditMode check passed in an isolated project. Screenshots/proof: `output/journalist_home/HOME_VERIFICATION.json`. Follow-up A/D facing and F1 overlay checks passed. Main Editor was left open; no standalone build or hearing-based audio acceptance.
-
-Facing uses the visual transform once; physics stays unmirrored. Limits: left art is mirrored; authored turns remain sparse; cabinet/door/curtains/exterior are placeholders; borrowed props retain baked shading. Reading immediately interrupts motion. Archive stays in place; see [start guide](../JOURNALIST_HOME_START_HERE.md).
+Evidence: `output/journalist_home/camera_surface_polish/verification.json`. Surface processing/import is a separate READY-gated stage. [Source/edit index](../JOURNALIST_HOME_START_HERE.md).

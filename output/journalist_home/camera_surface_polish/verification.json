@@ -1,0 +1,62 @@
+{
+  "phase": "CAMERA_BOUNDARY_PASS_SURFACES_PENDING_READY",
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "beforeSceneSHA256": "f77a50cbdcc9e01d5003c33890e3b82ef4ea659df135a6292c4867a16094210a",
+  "cameraSceneSHA256": "e859527f48a7866374ce5a0fa1512ad948adb386e55b3fdfc63bfca9c58fbf90",
+  "unity": "6000.3.8f1",
+  "test": "TestResults/home-camera-polish.xml",
+  "baselineTest": "TestResults/home-camera-before.xml",
+  "camera": {
+    "orthographicSize": 1.5,
+    "tiltDegrees": 12,
+    "roomHorizontalLimits": [
+      -3.68,
+      3.68
+    ],
+    "viewportWidth16by9": 5.3333333333,
+    "usefulHorizontalTravel": 2.0266666667,
+    "deadZoneHalfWidth": 0.7,
+    "smoothTime": 0.25,
+    "fallback": "Centre when viewport exceeds room width; no artificial zoom/room widening"
+  },
+  "boundary": {
+    "color": "#29233D",
+    "widthMetres": 0.22,
+    "opacity": 1,
+    "projection": "World room bounds projected onto camera up; foreground quad, no blur/noise/screen vignette",
+    "floorFrontZ": -1.6,
+    "floorY": 0,
+    "topY": 2.7
+  },
+  "checks": [
+    "R10 preserved; Move Speed and Walk Animation Speed unchanged",
+    "left/centre/right hero framing960",
+    "static/follow centre comparison",
+    "actual D traversal and camera CSV; boundary blocking and settle",
+    "all five E interactions and Esc release",
+    "light switches; endpoint and R restart snap",
+    "wide viewport fallback; no camera Y/Z/rotation/size changes",
+    "no unexpected engine/script/shader errors"
+  ],
+  "verificationLimit": "Isolated current project copy. Not an owner interactive Editor session or standalone build. Owner material/light/image edits were used unchanged.",
+  "captures": [
+    "output/journalist_home/camera_surface_polish/camera-after--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/camera-after-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/camera-after-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/camera-before--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/camera-before-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/camera-before-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/camera-endpoint-960.png",
+    "output/journalist_home/camera_surface_polish/camera-lights-off-960.png",
+    "output/journalist_home/camera_surface_polish/camera-static-centre-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-00-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-01-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-02-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-03-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-04-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-05-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-06-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-07-960.png",
+    "output/journalist_home/camera_surface_polish/camera-traverse-08-960.png"
+  ]
+}

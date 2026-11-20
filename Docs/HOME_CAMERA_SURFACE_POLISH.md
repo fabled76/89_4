@@ -1,0 +1,27 @@
+# Home — camera, room boundary and surface polish
+
+2026-11-20. Owner authorized this bounded follow-up. Continue the integrated JournalistHome; no new lab, scene, palette search or gameplay redesign. Preserve owner edits, R10 art, current Move Speed and Walk Animation Speed settings. Read JOURNALIST_HOME_START_HERE.md and the current handoffs before working.
+
+## Programmer — camera and boundary, then surface import
+
+Capture the current saved home before edits at the hero's left/centre/right positions. Inspect actual view width versus room bounds before choosing follow limits. Implement horizontal soft follow with an Inspector-adjustable central dead zone, smooth settling and bounded range where the existing composition allows it. Keep camera height, tilt and orthographic size stable; never follow gait bob. If the viewport exceeds room width, use a sensible centred fallback instead of reversed clamps or oscillation. Do not artificially widen the room, crop interaction props or zoom just to manufacture motion. Explain the actual useful travel range and provide a static/follow comparison if follow has little benefit.
+
+Bounds must remain valid at supported16:9 resolutions; reset/restart must frame the actor without a long catch-up pan. Reading and endpoint UI should remain stable. Preserve controls, contact shadow, authored light field and owner movement/cadence settings. Any migration of saved camera references must be task-scoped and reopening must preserve manual adjustments.
+
+Set an exterior/background color in the deep plum/blue family and create a subtle soft transition around the physical room's exposed boundaries. Prefer task-local inexpensive feathered layers/materials anchored to world room limits, with editable tint/opacity/width. Do not apply a black screen vignette as a substitute or blur the whole room/hero/UI. Do not paint the transition into furniture/character textures, close real window/door openings, darken important controls or reveal wall thickness glitches as camera moves. Coordinate draw order so the transition does not obscure the playable floor/feet. Optional weak stable texture modulation is acceptable; no visible animated grain/noise, full-screen realtime blur or mandatory bloom. Judge first without grain.
+
+The designer owns wall/floor image edits and will publish output/art/journalist_home_surface_polish01/READY.json. Until READY, do independent camera/edge work without changing those textures. After READY, import its pinned exports as home-owned assets/materials without modifying shared study sources. Keep physical UV scale/phase and per-surface tint ownership explicit; no duplicate baked color grade. Do not overwrite the house with a full-background render. Designer does not write the Unity scene.
+
+Verify actual engine left/centre/right framing, source light toggles, fade ordering, all interaction access, wall blocking/restart and no source/engine alpha errors. Run only checks relevant to modified camera/rendering. Provide matched current/polished960 frames and a short real Unity traversal or frame sequence. Commit camera/boundary and final surface import separately when coherent, with .meta and setup. No blanket staging, global render changes, push or repeat of unrelated full suites. Update PROGRAMMER_HOME and START_HERE briefly with the actual Inspector knobs and limits.
+
+## Environment designer — only wall and floor processing
+
+Use the actual home's current Stucco_Quiet.png and Wood_Quiet.png under Assets/_Game/Art/JournalistHome/Surfaces, their materials/source map and the latest room screenshot as references. Preserve imported/runtime originals. Produce versioned derivatives in output/art/journalist_home_surface_polish01/ without writing Assets, Unity materials or scene. Reuse the existing photo sources and provenance. No furniture/character redesign or texture library search.
+
+Reduce visually noisy high-frequency detail and local contrast while retaining larger wood/plaster variation and credible material character. Avoid uniformly blurred photos, flattened poster colors or loss of construction edges. Wood grain must remain wood, not a new pattern; wall should support the character rather than compete. Keep existing image dimensions, tileable seams where relevant and physical texture scale. Expose separate wall/floor settings; lower-wall wood may reuse a derivative with a documented material choice, not an unexplained global tint. Do not permanently bake room lamp/neon lighting or vignette into surface RGB.
+
+Deliver preferred processed PNGs, matched texture crops and a gameplay-size before/after mockup, actual editable master/recipe and provenance. State whether the master is a layered document or parameterized processing of a flat source. Compare character silhouette, material identity and detail hierarchy at960; no need for several alternative style packages. Include manifest with exact source/export hashes, suggested tint/tiling use and actual limitations, then READY only after all referenced files exist. Label mockups offline. Update ENVIRONMENT_HOME with the preferred source/edit/re-export steps. Programmer alone imports and checks Unity.
+
+## Success
+
+One more coherent editable home: deliberate framing, quiet colored exterior transition and less noisy wall/floor. All substantive objects remain sharp and readable; no camera motion just for its own sake. No new narrative facts, source-chain moves or extra scenes. Final aesthetic acceptance follows the matched in-engine comparison.
