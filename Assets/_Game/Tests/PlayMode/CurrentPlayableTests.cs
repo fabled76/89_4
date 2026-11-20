@@ -7,7 +7,6 @@ using UnityEngine.Localization.Settings;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 #if UNITY_EDITOR
-using UnityEditor;
 using UnityEditor.SceneManagement;
 #endif
 
@@ -20,17 +19,10 @@ namespace DeadAir.Tests
         private Rigidbody2D body;
         private bool hadPreference;
         private string preference;
-#if UNITY_EDITOR
-        private EditorBuildSettingsScene[] originalBuildScenes;
-#endif
         [UnitySetUp]
         public IEnumerator SetUp()
         {
             hadPreference = PlayerPrefs.HasKey(PrototypeText.LocalePreferenceKey); preference = PlayerPrefs.GetString(PrototypeText.LocalePreferenceKey);
-#if UNITY_EDITOR
-            originalBuildScenes = EditorBuildSettings.scenes;
-            EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene("Assets/_Game/Scenes/CurrentPrologue.unity", true), new EditorBuildSettingsScene("Assets/_Game/Scenes/CurrentMotel.unity", true) };
-#endif
             oldSettings = InputSystem.settings; settings = Object.Instantiate(oldSettings);
             settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
             settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
@@ -43,9 +35,6 @@ namespace DeadAir.Tests
             InputSystem.settings = oldSettings; Object.Destroy(settings);
             if (hadPreference) PlayerPrefs.SetString(PrototypeText.LocalePreferenceKey, preference); else PlayerPrefs.DeleteKey(PrototypeText.LocalePreferenceKey);
             PlayerPrefs.Save(); yield return null;
-#if UNITY_EDITOR
-            EditorBuildSettings.scenes = originalBuildScenes;
-#endif
         }
         private IEnumerator Press(Key key)
         {

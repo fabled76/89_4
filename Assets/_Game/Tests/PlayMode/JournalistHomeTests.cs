@@ -133,5 +133,51 @@ namespace DeadAir.Tests
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
             LogAssert.NoUnexpectedReceived();
         }
+
+        [UnityTest] public IEnumerator LanguageSettingsStayAboveHomeEndpoint()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+            yield return LocalizationSettings.InitializationOperation; yield return null;
+            controller = Object.FindFirstObjectByType<PrologueController>();
+            controller.Interact(PrologueInteraction.Phone); controller.Reader.Dismiss(true);
+            controller.Interact(PrologueInteraction.Case); controller.Reader.Dismiss(true);
+            controller.Interact(PrologueInteraction.Bag); controller.Reader.Dismiss(true);
+            controller.Interact(PrologueInteraction.Exit);
+            yield return Press(Key.F1);
+            var panel = GameObject.Find("LanguageSettingsPanel"); Assert.That(panel, Is.Not.Null);
+            Assert.That(panel.transform.GetSiblingIndex(), Is.EqualTo(panel.transform.parent.childCount - 1));
+            yield return Press(Key.Digit2); yield return null;
+            Assert.That(LocalizationSettings.SelectedLocale.Identifier.Code, Is.EqualTo("ru"));
+            Assert.That(PlayerPrefs.GetString(PrototypeText.LocalePreferenceKey), Is.EqualTo("ru"));
+            yield return CurrentRouteCapture.Save("home-endpoint-language", 1600);
+            yield return Press(Key.F1);
+            Assert.That(Object.FindFirstObjectByType<HomeMilestoneEndpoint>().IsOpen, Is.True);
+            LogAssert.NoUnexpectedReceived();
+        }
+
+        [UnityTest] public IEnumerator FacingMatchesActualHorizontalTravel()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+            yield return LocalizationSettings.InitializationOperation; yield return null;
+            var actor = Object.FindFirstObjectByType<HomeCharacterController>();
+            var rigidbody = actor.GetComponent<Rigidbody2D>();
+            var sprite = actor.GetComponentInChildren<SpriteRenderer>();
+            rigidbody.position = new Vector2(.1f, .91f);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return new WaitForSeconds(1.3f);
+            Assert.That(rigidbody.linearVelocity.x, Is.GreaterThan(.1f));
+            Assert.That(sprite.transform.localScale.x, Is.GreaterThan(0)); Assert.That(sprite.flipX, Is.False);
+            yield return CurrentRouteCapture.Save("home-facing-right", 1600);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return new WaitForSeconds(2);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A)); yield return new WaitForSeconds(2);
+            Assert.That(rigidbody.linearVelocity.x, Is.LessThan(-.1f));
+            Assert.That(sprite.transform.localScale.x, Is.LessThan(0)); Assert.That(sprite.flipX, Is.False);
+            yield return CurrentRouteCapture.Save("home-facing-left", 1600);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+            LogAssert.NoUnexpectedReceived();
+        }
     }
 }

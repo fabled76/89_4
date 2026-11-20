@@ -49,7 +49,12 @@ namespace DeadAir
         }
         private void Update()
         {
-            if (openKey.WasPressedThisFrame()) panel.SetActive(!panel.activeSelf);
+            if (openKey.WasPressedThisFrame())
+            {
+                panel.SetActive(!panel.activeSelf);
+                // Settings must remain readable above a document or the home endpoint overlay.
+                if (panel.activeSelf) panel.transform.SetAsLastSibling();
+            }
             if (!panel.activeSelf) return;
             if (englishKey.WasPressedThisFrame()) SelectLocale("en");
             if (russianKey.WasPressedThisFrame()) SelectLocale("ru");

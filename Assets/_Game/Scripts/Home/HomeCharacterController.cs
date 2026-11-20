@@ -101,7 +101,12 @@ namespace DeadAir
             if (motion == null || visual == null) return;
             var sprite = Clip.At(clock);
             if (sprite != null) visual.sprite = sprite;
-            visual.flipX = direction < 0;
+            // Mirror once through the visual transform. SpriteRenderer.flipX and the
+            // shared field's vertex flip otherwise cancel each other in this renderer.
+            visual.flipX = false;
+            var scale = visual.transform.localScale;
+            scale.x = Mathf.Abs(scale.x) * direction;
+            visual.transform.localScale = scale;
         }
     }
 }

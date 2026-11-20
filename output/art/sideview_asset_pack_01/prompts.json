@@ -1,0 +1,26 @@
+{
+  "method": "built-in image_gen",
+  "referenceRoom": "output/art/prologue_compact_check_05/working_room_plate.png",
+  "items": [
+    {
+      "id": "prologue_clean",
+      "prompt": "Use case precise-object-edit. Production clean background extraction from the SELECTED room variant05. Keep this exact1672x941composition and all static furniture/architecture/painterly texture/camera/palette unchanged. The game permits horizontal left-right movement ONLY. Do NOT add depth, rotate camera, rearrange bed, deepen floor or show a second side wall. Preserve existing shallow floor strip and the compact near-side-on room.\nREMOVE ONLY four movable interaction props from the image: 1 entire rotary telephone plus receiver AND its coiled cord from cabinet, 2 portable radio AND antenna from left of desk, 3 entire pale upright closed case envelope from right of desk, 4 entire travel bag plus handles from floor next to door. Reconstruct surfaces cleanly behind each removal: cabinet top, plain wall panel, desk top, existing floor grain. No residue, ghosts, cast shadows left by these props or extra objects. Keep desk, two blank sheets/pencil, cabinet, bed, existing window/curtains, lamp, door with raised knob, ceiling and floor exactly as they are. NO people, no footprint oval, no UI/text, no alternate radio state, no object outlines. Keep broad room lighting and furniture contact shadows, but no character shadow. This is one full opaque clean background for sprite assembly, not a new concept design. Exact proportions and object placements of source are approved for this asset pass."
+    },
+    {
+      "id": "phone",
+      "prompt": "Use case background-extraction. Isolate ONLY the ochre rotary telephone from the provided room image, including receiver on cradle and the entire dangling coiled cord on its left. Preserve this exact worn painterly design, warm material colors, slight view onto top surface and frontal game camera. One complete cutout centered large on truly TRANSPARENT background. No cabinet, wall, floor, window, other props, text, shadow plate, opaque backdrop or checkerboard pixels. Preserve natural telephone proportions. Cord hangs down left below base as in reference. Keep edges clean and alpha transparent outside object."
+    },
+    {
+      "id": "envelope",
+      "prompt": "Use case background-extraction. From reference room isolate only the closed tan paper envelope standing upright on right side of desk. One single plain envelope with triangular back flap, no stamps, text, signs or symbols. Preserve painterly warm ochre paper and frontal slightly elevated game camera. Render large centered isolated envelope, its full silhouette unobscured, on TRUE TRANSPARENT background. NO table, wall, floor, baked ground shadow, glow, vignette, gradient, colored haze, checkerboard or background pixels. Alpha must be zero everywhere beyond the paper edges. This is a compact interaction sprite."
+    },
+    {
+      "id": "bag",
+      "prompt": "Use case background-extraction. Isolate ONLY the modest worn ochre-brown leather travel bag next to the door in reference room. Preserve its two loop handles, rounded rectangular body, seams, subdued painterly worn leather, frontal slightly elevated game camera and exact silhouette. One bag alone large centered on actual TRANSPARENT background. No floor, wall, cabinet, feet, surrounding scene, contact shadow outside the bag, glow, haze, gradient, vignette, checkerboard, text or logos. Alpha zero outside object. Working game interaction sprite for warm painterly2D room."
+    },
+    {
+      "id": "motel",
+      "prompt": "Use case stylized-concept. Create one clean BACKGROUND ONLY for a painterly 2D motel corridor, art direction A. Reference1 supplies exact warm worn oatmeal/ochre plaster, tobacco wood wainscoting and muted restrained lighting. Recompose into a near SIDE-ON horizontal-scrolling game environment: ONLY left-right travel is possible. Landscape 16:9. Straight back wall fills frame left to right, no visible side walls, no corridor vanishing into depth, no corner returns. Low ceiling trim at y8percent. Wall-floor join horizontal at y81percent; shallow visible matte brown floor surface continues seamlessly to bottom, no black platform edge or cross-section. Floor grain mainly horizontal, restrained perspective. This short section will hold TWO normal motel doors, characters 40percent frame height, doors53percent frame height; leave wall EMPTY for separate doors and lamps. Two broad muted warm light pools already baked at x24percent and76percent, originating y20percent, absolutely identical for radioON andOFF. No doors, fixtures, people, objects, signage or text baked into background. Static dark tobacco wainscot from y60percent to81percent, worn warm plaster above. Close match material palette and painterly brushwork of reference. Ordinary safe motel, no spooky treatment. Clean full opaque game backdrop, no UI, no guides. The floor is only enough to show feet inside the corridor, not a deep traversable room."
+    }
+  ]
+}

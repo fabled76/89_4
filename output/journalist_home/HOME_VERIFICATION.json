@@ -19,7 +19,10 @@
   "captures": [
     "output/journalist_home/verified/home-blocked-1600.png",
     "output/journalist_home/verified/home-endpoint-en-1600.png",
+    "output/journalist_home/verified/home-endpoint-language-1600.png",
     "output/journalist_home/verified/home-endpoint-ru-1600.png",
+    "output/journalist_home/verified/home-facing-left-1600.png",
+    "output/journalist_home/verified/home-facing-right-1600.png",
     "output/journalist_home/verified/home-lights-off-en-1600.png",
     "output/journalist_home/verified/home-lights-off-ru-1600.png",
     "output/journalist_home/verified/home-phone-en-1600.png",
@@ -33,5 +36,13 @@
     "Audio playback references/state tested; no hearing-based acceptance",
     "Left motion is working mirrored right art; sparse authored turns remain",
     "Cabinet/door/curtain/exterior placeholders; borrowed props contain baked shading"
+  ],
+  "followupTests": [
+    "TestResults/home-facing-fixed.xml",
+    "TestResults/home-language-overlay.xml"
+  ],
+  "followupChecks": [
+    "Same home real D and A input: positive/negative velocity, one visual transform reflection, flipX false; right/left engine captures inspected",
+    "F1 settings renders above endpoint; Russian selection persists to preference"
   ]
 }

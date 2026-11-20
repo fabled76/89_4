@@ -1,0 +1,8 @@
+{
+  "status": "READY",
+  "scope": "Versioned source audit and furniture pin only. Missing separate home window/curtains/door and final camera validation remain explicitly pending.",
+  "map": "source_map_v01.json",
+  "map_sha256": "0142c2c6d162a0bd504c479bb707014c087ac164b934dfb2f8753449cfc71626",
+  "furniture_pin": "furniture_pin_v01.json",
+  "handoff": "Docs/Handoffs/ENVIRONMENT_HOME.md"
+}

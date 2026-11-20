@@ -1,0 +1,21 @@
+# JournalistHome
+
+Open `Assets/_Game/Scenes/JournalistHome.unity`, or choose **89.4 > Play Current Game**. Opening never rebuilds the room. Build Settings includes only this scene. Integration checkpoint: **92e808a**.
+
+Complete the phone call and read the case, prepare the travel bag, then use the exit. A/D walks horizontally and turns pages; E interacts; Esc cancels reading; Shift controls radio. F1 opens EN/RU settings (1/2); the preference persists. F5/F6 are local light review switches. R restarts after the home endpoint.
+
+Cancel and reopen documents freely. After packing, the bag can reopen the case. Departure ends this focused prototype; it does not enter the archived motel.
+
+Editing and source guides:
+
+- [Programmer: gameplay, scene wiring and verification](Handoffs/PROGRAMMER_HOME.md)
+- [ProBuilder: camera, geometry and furniture anchors](Handoffs/PROBUILDER_HOME.md)
+- [Environment: furniture/prop masters and exports](Handoffs/ENVIRONMENT_HOME.md)
+- [Character: frozen R09 masters, timing and registration](Handoffs/CHARACTER_HOME.md)
+- [Audio: REAPER media and runtime slots](Handoffs/AUDIO_HOME.md)
+
+Unity verification: full EN/RU input-driven route, cancellation/review, restart, wall blocking/idle, radio/audio state, light switches and saved-scene references passed. Actual frames: `output/journalist_home/verified/`. Proof: `output/journalist_home/HOME_VERIFICATION.json`. Follow-up checks confirm correct rendered facing for A/D and F1 above the endpoint. These checks used an isolated Unity copy; no standalone build or human audio audition is claimed.
+
+Historical material is **archived in place** to preserve GUIDs, scene strings, recipes and REAPER relative media. Inventory: `output/journalist_home/ARCHIVE_INVENTORY.json`; no physical moves/deletions. For the old connected route choose **89.4 > Archive > Play Historical Connected Route**. To test its departure, temporarily add `CurrentPrologue.unity` and `CurrentMotel.unity` to Build Profiles; restore home-only afterwards. The historical route PlayMode tests require that temporary historical build list before entering PlayMode.
+
+Known limits: placeholder cabinet/door/window dressing; prelit borrowed props; sparse turns and mirrored left motion. Next: review motion/interaction pacing here, replace the missing home props, and audition/balance existing audio.

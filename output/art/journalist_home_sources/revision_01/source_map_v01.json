@@ -1,0 +1,694 @@
+{
+  "version": "1.0.0",
+  "status": "SOURCE_AUDIT_READY_NOT_ALL_HOME_ART_READY",
+  "date": "2026-11-20",
+  "project_root": "D:\\UnityProjects\\89_4",
+  "scope": "Existing home sources only, plus pinned three-furniture candidates. No new art, raster cleanup, Unity edits, character changes or dependency moves.",
+  "items": [
+    {
+      "id": "telephone",
+      "status": "SEPARATE_LEGACY_RASTER_AVAILABLE_HOME_CAMERA_REVIEW_PENDING",
+      "master": {
+        "path": "output/art/sideview_asset_pack_01/sprites/telephone.png",
+        "sha256": "3503137e622cfb91e1336e9cdeabe97d0273f3443afd61a2ea111dd134dbcdad",
+        "bytes": 1938496,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 1071579,
+        "alpha_bounds_xyxy": [
+          241,
+          8,
+          1230,
+          1018
+        ]
+      },
+      "master_type": "Flat generated RGBA PNG; no layered painting source located",
+      "layered_master": null,
+      "export": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/telephone.png",
+        "sha256": "30acb3e294039abbd7cba23fb6915c205ea3728c6e82c265486e8070a3c764b6",
+        "bytes": 2066594,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          989,
+          1010
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 499487,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          989,
+          1010
+        ]
+      },
+      "existing_unity_export": {
+        "path": "Assets/_Game/Art/CurrentPlayable/telephone.png",
+        "sha256": "30acb3e294039abbd7cba23fb6915c205ea3728c6e82c265486e8070a3c764b6",
+        "bytes": 2066594,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          989,
+          1010
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 499487,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          989,
+          1010
+        ]
+      },
+      "existing_unity_meta": {
+        "path": "Assets/_Game/Art/CurrentPlayable/telephone.png.meta",
+        "sha256": "1696db5987964cb7ff2a3c3fed5f79bfa40ef22d660fbb5b98a419423131e49a",
+        "bytes": 3642
+      },
+      "existing_unity_guid": "6ab24faa3f72b06438b90df02031583d",
+      "guid_referenced_by_CurrentPrologue": true,
+      "export_equals_current_unity": true,
+      "master_to_export": {
+        "operation": "rectangular alpha-bounds crop, no resampling",
+        "crop_xywh": [
+          241,
+          8,
+          989,
+          1010
+        ],
+        "exact_RGBA_crop_comparison": true,
+        "tool": "output/art/sideview_asset_pack_01/tools/crop_exports.ps1",
+        "warning": "Historical tool exports the entire old pack to its old UnityImport directory. Do not run it as a home installer; copy only the chosen operation to a new revision."
+      },
+      "generation_prompts": {
+        "path": "output/art/sideview_asset_pack_01/prompts.json",
+        "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+        "bytes": 5049
+      },
+      "legacy_placement_only": {
+        "asset": "telephone",
+        "rect": [
+          365,
+          610,
+          160,
+          145
+        ],
+        "sortingOrder": 0,
+        "unityPosition": [
+          1.8541666666666667,
+          1.3541666666666667,
+          0
+        ],
+        "pixelsPerUnit": 1671.7241379310346,
+        "pivotOnFullPNG": [
+          0.5,
+          0.0
+        ],
+        "scale": [
+          1.1268784212544891,
+          1,
+          1
+        ]
+      },
+      "registration": "Legacy pivotOnFullPNG and scale belong to old orthographicSize2.25, 8x4.5 scene, feetY=.5. Not a new home slot contract. Do not infer semantic base from alpha-bottom, particularly telephone cord.",
+      "camera_and_separability_limits": "Noticeable elevated view and strong warm highlights; exact 12-degree compatibility NOT certified. Handset and cord are baked with base; cannot lift receiver independently. Legacy target rectangle stretched the image.",
+      "provenance": "Existing image_gen-generated cutout; no layered source, licensed external furniture photo or neutral albedo asserted. Retain original prompts and all old files."
+    },
+    {
+      "id": "radio_portable",
+      "status": "SEPARATE_LEGACY_RASTER_AVAILABLE_HOME_CAMERA_REVIEW_PENDING",
+      "master": {
+        "path": "output/art/sideview_asset_pack_01/sprites/radio_portable.png",
+        "sha256": "88cfc11cbbf9d470b7d7b3aed247fea48c3d67d4d59dbd80409d89620624efa0",
+        "bytes": 1225426,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1184,
+          1328
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 1288640,
+        "alpha_bounds_xyxy": [
+          348,
+          66,
+          824,
+          1267
+        ]
+      },
+      "master_type": "Flat generated RGBA PNG; no layered painting source located",
+      "layered_master": null,
+      "export": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/radio_portable.png",
+        "sha256": "faf2f12e125e2828812ff6d679be88ffa3b0fa268893c96dc47037aea80c556b",
+        "bytes": 912407,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          476,
+          1201
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 290987,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          476,
+          1201
+        ]
+      },
+      "existing_unity_export": {
+        "path": "Assets/_Game/Art/CurrentPlayable/radio_portable.png",
+        "sha256": "faf2f12e125e2828812ff6d679be88ffa3b0fa268893c96dc47037aea80c556b",
+        "bytes": 912407,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          476,
+          1201
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 290987,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          476,
+          1201
+        ]
+      },
+      "existing_unity_meta": {
+        "path": "Assets/_Game/Art/CurrentPlayable/radio_portable.png.meta",
+        "sha256": "2c7b72080fb6590b91d0c981d9dfd3ac4bcd98dd9f49eec373d5a91fbc8e8795",
+        "bytes": 3657
+      },
+      "existing_unity_guid": "71adb03dcf7bf68459a98fbf750cd804",
+      "guid_referenced_by_CurrentPrologue": true,
+      "export_equals_current_unity": true,
+      "master_to_export": {
+        "operation": "rectangular alpha-bounds crop, no resampling",
+        "crop_xywh": [
+          348,
+          66,
+          476,
+          1201
+        ],
+        "exact_RGBA_crop_comparison": true,
+        "tool": "output/art/sideview_asset_pack_01/tools/crop_exports.ps1",
+        "warning": "Historical tool exports the entire old pack to its old UnityImport directory. Do not run it as a home installer; copy only the chosen operation to a new revision."
+      },
+      "generation_prompts": {
+        "path": "output/art/sideview_asset_pack_01/prompts.json",
+        "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+        "bytes": 5049
+      },
+      "legacy_placement_only": {
+        "asset": "radio_portable",
+        "rect": [
+          639,
+          581,
+          48,
+          121
+        ],
+        "sortingOrder": 0,
+        "unityPosition": [
+          2.7625,
+          1.575,
+          0
+        ],
+        "pixelsPerUnit": 2382.1487603305786,
+        "pivotOnFullPNG": [
+          0.5,
+          0.0
+        ],
+        "scale": [
+          1.000902840475033,
+          1,
+          1
+        ]
+      },
+      "registration": "Legacy pivotOnFullPNG and scale belong to old orthographicSize2.25, 8x4.5 scene, feetY=.5. Not a new home slot contract. Do not infer semantic base from alpha-bottom, particularly telephone cord.",
+      "camera_and_separability_limits": "Near-front illustrated view; top/side not metrically calibrated. Antenna is baked with body. Warm surface shading remains; no automatic radio electricity or light rule.",
+      "provenance": "Existing image_gen-generated cutout; no layered source, licensed external furniture photo or neutral albedo asserted. Retain original prompts and all old files."
+    },
+    {
+      "id": "envelope",
+      "status": "SEPARATE_LEGACY_RASTER_AVAILABLE_HOME_CAMERA_REVIEW_PENDING",
+      "master": {
+        "path": "output/art/sideview_asset_pack_01/sprites/envelope.png",
+        "sha256": "9eb2777b7c8bbd1b5519b351d17735d0f4387ac8a079b1b7b20c11f3453fea19",
+        "bytes": 2204884,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 670930,
+        "alpha_bounds_xyxy": [
+          176,
+          152,
+          1360,
+          901
+        ]
+      },
+      "master_type": "Flat generated RGBA PNG; no layered painting source located",
+      "layered_master": null,
+      "export": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/envelope.png",
+        "sha256": "a0a17981a6a9c0221688d8ca56a20fb6fc6af9049474e034878eabae18757352",
+        "bytes": 1966349,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1184,
+          749
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 774,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          1184,
+          749
+        ]
+      },
+      "existing_unity_export": {
+        "path": "Assets/_Game/Art/CurrentPlayable/envelope.png",
+        "sha256": "a0a17981a6a9c0221688d8ca56a20fb6fc6af9049474e034878eabae18757352",
+        "bytes": 1966349,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1184,
+          749
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 774,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          1184,
+          749
+        ]
+      },
+      "existing_unity_meta": {
+        "path": "Assets/_Game/Art/CurrentPlayable/envelope.png.meta",
+        "sha256": "e2a98891bc6211f7c712be936d78c1e23226cca04b7e1054d4f56c2bdc87df3d",
+        "bytes": 3639
+      },
+      "existing_unity_guid": "9410f08b6d6579d44838665c638a50b7",
+      "guid_referenced_by_CurrentPrologue": true,
+      "export_equals_current_unity": true,
+      "master_to_export": {
+        "operation": "rectangular alpha-bounds crop, no resampling",
+        "crop_xywh": [
+          176,
+          152,
+          1184,
+          749
+        ],
+        "exact_RGBA_crop_comparison": true,
+        "tool": "output/art/sideview_asset_pack_01/tools/crop_exports.ps1",
+        "warning": "Historical tool exports the entire old pack to its old UnityImport directory. Do not run it as a home installer; copy only the chosen operation to a new revision."
+      },
+      "generation_prompts": {
+        "path": "output/art/sideview_asset_pack_01/prompts.json",
+        "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+        "bytes": 5049
+      },
+      "legacy_placement_only": {
+        "asset": "envelope",
+        "rect": [
+          1000,
+          637,
+          89,
+          59
+        ],
+        "sortingOrder": 0,
+        "unityPosition": [
+          4.352083333333334,
+          1.6,
+          0
+        ],
+        "pixelsPerUnit": 3046.7796610169494,
+        "pivotOnFullPNG": [
+          0.5,
+          0.0
+        ],
+        "scale": [
+          0.9542630554283097,
+          1,
+          1
+        ]
+      },
+      "registration": "Legacy pivotOnFullPNG and scale belong to old orthographicSize2.25, 8x4.5 scene, feetY=.5. Not a new home slot contract. Do not infer semantic base from alpha-bottom, particularly telephone cord.",
+      "camera_and_separability_limits": "Front-facing closed decorative envelope. No clue text baked. Slight legacy aspect correction must not be inherited silently.",
+      "provenance": "Existing image_gen-generated cutout; no layered source, licensed external furniture photo or neutral albedo asserted. Retain original prompts and all old files."
+    },
+    {
+      "id": "travel_bag",
+      "status": "SEPARATE_LEGACY_RASTER_AVAILABLE_HOME_CAMERA_REVIEW_PENDING",
+      "master": {
+        "path": "output/art/sideview_asset_pack_01/sprites/travel_bag.png",
+        "sha256": "ebe4bddd7676e06791df70f93c99a3c1d989949cd73fd40239419fb96841d281",
+        "bytes": 1905351,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 854732,
+        "alpha_bounds_xyxy": [
+          200,
+          59,
+          1317,
+          964
+        ]
+      },
+      "master_type": "Flat generated RGBA PNG; no layered painting source located",
+      "layered_master": null,
+      "export": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/travel_bag.png",
+        "sha256": "298c504c3fad94f0d8cc3133f3407fc81b4d8647a19bfe63318d86d634bd32a7",
+        "bytes": 1958916,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1117,
+          905
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 299405,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          1117,
+          905
+        ]
+      },
+      "existing_unity_export": {
+        "path": "Assets/_Game/Art/CurrentPlayable/travel_bag.png",
+        "sha256": "298c504c3fad94f0d8cc3133f3407fc81b4d8647a19bfe63318d86d634bd32a7",
+        "bytes": 1958916,
+        "format": "PNG",
+        "mode": "RGBA",
+        "canvas_px": [
+          1117,
+          905
+        ],
+        "alpha_range": [
+          0,
+          254
+        ],
+        "transparent_pixels": 299405,
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          1117,
+          905
+        ]
+      },
+      "existing_unity_meta": {
+        "path": "Assets/_Game/Art/CurrentPlayable/travel_bag.png.meta",
+        "sha256": "e7e30faea6db13c55adebc537138a72e3d3029583819dbf0ef7a5aa825f85809",
+        "bytes": 3648
+      },
+      "existing_unity_guid": "c9cb54b5bef8ff54aa37d908f325113d",
+      "guid_referenced_by_CurrentPrologue": true,
+      "export_equals_current_unity": true,
+      "master_to_export": {
+        "operation": "rectangular alpha-bounds crop, no resampling",
+        "crop_xywh": [
+          200,
+          59,
+          1117,
+          905
+        ],
+        "exact_RGBA_crop_comparison": true,
+        "tool": "output/art/sideview_asset_pack_01/tools/crop_exports.ps1",
+        "warning": "Historical tool exports the entire old pack to its old UnityImport directory. Do not run it as a home installer; copy only the chosen operation to a new revision."
+      },
+      "generation_prompts": {
+        "path": "output/art/sideview_asset_pack_01/prompts.json",
+        "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+        "bytes": 5049
+      },
+      "legacy_placement_only": {
+        "asset": "travel_bag",
+        "rect": [
+          1133,
+          807,
+          200,
+          153
+        ],
+        "sortingOrder": 0,
+        "unityPosition": [
+          5.1375,
+          0.5,
+          0
+        ],
+        "pixelsPerUnit": 1419.607843137255,
+        "pivotOnFullPNG": [
+          0.5,
+          0.0
+        ],
+        "scale": [
+          1.0590926910901635,
+          1,
+          1
+        ]
+      },
+      "registration": "Legacy pivotOnFullPNG and scale belong to old orthographicSize2.25, 8x4.5 scene, feetY=.5. Not a new home slot contract. Do not infer semantic base from alpha-bottom, particularly telephone cord.",
+      "camera_and_separability_limits": "Near-front illustrated view with some top visibility. Handle and body are one image. Sole/support point still needs final home placement review.",
+      "provenance": "Existing image_gen-generated cutout; no layered source, licensed external furniture photo or neutral albedo asserted. Retain original prompts and all old files."
+    },
+    {
+      "id": "window",
+      "status": "NOT_READY_AS_INDEPENDENT_HOME_SPRITE",
+      "master": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/home_base.png",
+        "sha256": "791a633e0fc1250ee507dc3d62a9c40d1371262a84f9aa4756e87f02a0d577f2",
+        "bytes": 1822354,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1670,
+          941
+        ]
+      },
+      "master_type": "Shared opaque flattened home background, not a separate or layered item source",
+      "export": null,
+      "layered_master": null,
+      "separability": "Baked with wall, lighting, trim and surrounding surfaces; rectangular cropping would leave opaque room patches and would not reconstruct occluded edges.",
+      "home_identity": "Retain the existing home window/curtain/wooden door appearance as reference. Do not substitute motel teal door, gas-station window or newer motel dressing.",
+      "generation_prompts": [
+        {
+          "path": "output/art/sideview_asset_pack_01/prompts.json",
+          "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+          "bytes": 5049
+        },
+        {
+          "path": "output/art/motel_arrival_trial/v03_floor_integration/prompts.json",
+          "sha256": "58dd4ac648c207e0bcc75b4d99fdbe1c5373e87c677e40f9348c769d2e7f9e4a",
+          "bytes": 4195
+        }
+      ],
+      "prior_home_reference": {
+        "path": "output/art/prologue_compact_check_05/working_room_plate.png",
+        "sha256": "224d11aa3997ba30b057c4e1bf392863347659aa7a76a19ee1e78f003ad93945",
+        "bytes": 2048506,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1672,
+          941
+        ]
+      },
+      "camera": "Illustrated near-side-on legacy home; no exact 12-degree calibration or independent hinge/header/rod registration.",
+      "next_step": "Needs a separately bounded home-specific extraction/edge reconstruction or an explicitly labelled placeholder by the shell owner. No new image produced in this audit."
+    },
+    {
+      "id": "curtains",
+      "status": "NOT_READY_AS_INDEPENDENT_HOME_SPRITE",
+      "master": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/home_base.png",
+        "sha256": "791a633e0fc1250ee507dc3d62a9c40d1371262a84f9aa4756e87f02a0d577f2",
+        "bytes": 1822354,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1670,
+          941
+        ]
+      },
+      "master_type": "Shared opaque flattened home background, not a separate or layered item source",
+      "export": null,
+      "layered_master": null,
+      "separability": "Baked with wall, lighting, trim and surrounding surfaces; rectangular cropping would leave opaque room patches and would not reconstruct occluded edges.",
+      "home_identity": "Retain the existing home window/curtain/wooden door appearance as reference. Do not substitute motel teal door, gas-station window or newer motel dressing.",
+      "generation_prompts": [
+        {
+          "path": "output/art/sideview_asset_pack_01/prompts.json",
+          "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+          "bytes": 5049
+        },
+        {
+          "path": "output/art/motel_arrival_trial/v03_floor_integration/prompts.json",
+          "sha256": "58dd4ac648c207e0bcc75b4d99fdbe1c5373e87c677e40f9348c769d2e7f9e4a",
+          "bytes": 4195
+        }
+      ],
+      "prior_home_reference": {
+        "path": "output/art/prologue_compact_check_05/working_room_plate.png",
+        "sha256": "224d11aa3997ba30b057c4e1bf392863347659aa7a76a19ee1e78f003ad93945",
+        "bytes": 2048506,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1672,
+          941
+        ]
+      },
+      "camera": "Illustrated near-side-on legacy home; no exact 12-degree calibration or independent hinge/header/rod registration.",
+      "next_step": "Needs a separately bounded home-specific extraction/edge reconstruction or an explicitly labelled placeholder by the shell owner. No new image produced in this audit."
+    },
+    {
+      "id": "door",
+      "status": "NOT_READY_AS_INDEPENDENT_HOME_SPRITE",
+      "master": {
+        "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/home_base.png",
+        "sha256": "791a633e0fc1250ee507dc3d62a9c40d1371262a84f9aa4756e87f02a0d577f2",
+        "bytes": 1822354,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1670,
+          941
+        ]
+      },
+      "master_type": "Shared opaque flattened home background, not a separate or layered item source",
+      "export": null,
+      "layered_master": null,
+      "separability": "Baked with wall, lighting, trim and surrounding surfaces; rectangular cropping would leave opaque room patches and would not reconstruct occluded edges.",
+      "home_identity": "Retain the existing home window/curtain/wooden door appearance as reference. Do not substitute motel teal door, gas-station window or newer motel dressing.",
+      "generation_prompts": [
+        {
+          "path": "output/art/sideview_asset_pack_01/prompts.json",
+          "sha256": "963f5f8c73cd69055696bb0d0eb22b73fadcaafefc73825765d0d388e56d99a9",
+          "bytes": 5049
+        },
+        {
+          "path": "output/art/motel_arrival_trial/v03_floor_integration/prompts.json",
+          "sha256": "58dd4ac648c207e0bcc75b4d99fdbe1c5373e87c677e40f9348c769d2e7f9e4a",
+          "bytes": 4195
+        }
+      ],
+      "prior_home_reference": {
+        "path": "output/art/prologue_compact_check_05/working_room_plate.png",
+        "sha256": "224d11aa3997ba30b057c4e1bf392863347659aa7a76a19ee1e78f003ad93945",
+        "bytes": 2048506,
+        "format": "PNG",
+        "mode": "RGB",
+        "canvas_px": [
+          1672,
+          941
+        ]
+      },
+      "camera": "Illustrated near-side-on legacy home; no exact 12-degree calibration or independent hinge/header/rod registration.",
+      "next_step": "Needs a separately bounded home-specific extraction/edge reconstruction or an explicitly labelled placeholder by the shell owner. No new image produced in this audit."
+    }
+  ],
+  "furniture_pin": {
+    "path": "output/art/journalist_home_sources/revision_01/furniture_pin_v01.json",
+    "sha256": "8fbbf413eeae4dc0d0ba8ffbef69a910fc094551a4a68fea659bb346ce5cc2f8",
+    "bytes": 10617
+  },
+  "legacy_camera": {
+    "position": [
+      4,
+      2.25,
+      -10
+    ],
+    "orthographicSize": 2.25,
+    "view": [
+      8,
+      4.5
+    ]
+  },
+  "legacy_floor": {
+    "feet_world_y": 0.5,
+    "reference_canvas": [
+      1920,
+      1080
+    ]
+  },
+  "new_home_camera": "Pending ProBuilder JournalistHome shell contract. The batch furniture is preprojected at12 degrees, density263.4146341463415. If home camera differs, disclose mismatch; no anisotropic fitting.",
+  "current_home_legacy_plate": {
+    "path": "output/art/motel_arrival_trial/v03_floor_integration/runtime/home_base.png",
+    "sha256": "791a633e0fc1250ee507dc3d62a9c40d1371262a84f9aa4756e87f02a0d577f2",
+    "bytes": 1822354,
+    "format": "PNG",
+    "mode": "RGB",
+    "canvas_px": [
+      1670,
+      941
+    ]
+  },
+  "existing_unity_home_plate": {
+    "path": "Assets/_Game/Art/CurrentPlayable/home_base.png",
+    "sha256": "791a633e0fc1250ee507dc3d62a9c40d1371262a84f9aa4756e87f02a0d577f2",
+    "bytes": 1822354,
+    "format": "PNG",
+    "mode": "RGB",
+    "canvas_px": [
+      1670,
+      941
+    ]
+  },
+  "cleanup_decision": "No demonstrated alpha-edge defect requiring pixel edits at this audit. Existing heavy warm shading and telephone top-view are lighting/projection limits, not fixable by truthful alpha cleanup. Preserve originals; inspect with final home camera and accepted light field before commissioning local changes.",
+  "archive_disposition": "Preserve dependencies in place. Historical home plate/studies remain reference sources, not runtime background recommendation. Only programmer may perform verified dependency-aware archival.",
+  "handoff": "Docs/Handoffs/ENVIRONMENT_HOME.md"
+}
