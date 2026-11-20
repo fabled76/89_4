@@ -1,0 +1,88 @@
+{
+  "version": "HOME_SURFACES_01",
+  "ownership": {
+    "PNG": "Existing average pigment and quiet photographic material structure, no room tint/light/edge fade baked. Mean channel values preserved.",
+    "material": "KEEP existing _Tint values below; no second coral grade or wood recolour. No adjustments to character/props/materials by designer.",
+    "light": "Existing per-renderer SharedLightField owns lighting; no new light effect supplied.",
+    "lower_wall": "Reuse the exact same wood export as floor; KEEP separate darker Wood_LowerWall tint. This is deliberate material assignment, not an extra baked derivative."
+  },
+  "shader": "Assets/_Game/Shaders/SpriteLightLab/SharedLightField.shader",
+  "shader_note": "Current shader samples _MainTex * _Tint then authored illumination. Serialized _BaseMap/_BaseColor are retained compatibility properties; _Saturation/_Contrast on wall are not used by this shader. Do not infer a working control merely from serialized leftovers. Programmer should wire applicable _MainTex and keep compatible _BaseMap in sync.",
+  "materials": [
+    {
+      "material": "Assets/_Game/Data/JournalistHome/Materials/Warm_Plaster.mat",
+      "snapshot": "source/current_materials/Warm_Plaster.mat",
+      "snapshot_sha256": "591a2b435792a7a075aca10f284c37cdcead82a1df69ef0534db92d6acfae6e2",
+      "suggested_export": "exports/Stucco_HomePolish01.png",
+      "tint_RGBA_KEEP": [
+        0.8352941,
+        0.70980394,
+        0.62745106,
+        1.0
+      ],
+      "_UvTransform_KEEP": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "keep_UV_mesh_and_phase": true,
+      "do_not_change_other_material_knobs": true
+    },
+    {
+      "material": "Assets/_Game/Data/JournalistHome/Materials/Wood_Floor.mat",
+      "snapshot": "source/current_materials/Wood_Floor.mat",
+      "snapshot_sha256": "9b2225cf28c0bedafde75f8f21782de91722fe93180c362ee6201927c1c584a0",
+      "suggested_export": "exports/Wood_HomePolish01.png",
+      "tint_RGBA_KEEP": [
+        0.8431372,
+        0.7411765,
+        0.6509804,
+        1.0
+      ],
+      "_UvTransform_KEEP": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "keep_UV_mesh_and_phase": true,
+      "do_not_change_other_material_knobs": true
+    },
+    {
+      "material": "Assets/_Game/Data/JournalistHome/Materials/Wood_LowerWall.mat",
+      "snapshot": "source/current_materials/Wood_LowerWall.mat",
+      "snapshot_sha256": "d25ccc52fa7f67fda48f7e6f891f9ec07e528aa82309a334ef9a823acc7dc9cf",
+      "suggested_export": "exports/Wood_HomePolish01.png",
+      "tint_RGBA_KEEP": [
+        0.5882353,
+        0.462745,
+        0.36470586,
+        1.0
+      ],
+      "_UvTransform_KEEP": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "keep_UV_mesh_and_phase": true,
+      "do_not_change_other_material_knobs": true
+    }
+  ],
+  "import_suggestion": {
+    "type": "Default",
+    "sRGB": true,
+    "wrap": "Repeat",
+    "mipmaps": true,
+    "max_size": 2048,
+    "compression": "Uncompressed for comparison",
+    "dimensions_px": [
+      2048,
+      2048
+    ],
+    "physical_repeat_m": 2,
+    "note": "Preserve actual current world-UV /2 mapping, phase and orientation; no new tiling multiplier."
+  },
+  "agreement": "Designer proposal is intentionally compatible with the captured current material tints/UVs. Programmer owns import/scene and verifies any later owner changes; no cross-thread approval or engine test claimed."
+}

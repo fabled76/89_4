@@ -1,5 +1,5 @@
 {
-  "phase": "CAMERA_BOUNDARY_PASS_SURFACES_PENDING_READY",
+  "phase": "CAMERA_AND_SURFACES_PASS",
   "scene": "Assets/_Game/Scenes/JournalistHome.unity",
   "beforeSceneSHA256": "f77a50cbdcc9e01d5003c33890e3b82ef4ea659df135a6292c4867a16094210a",
   "cameraSceneSHA256": "e859527f48a7866374ce5a0fa1512ad948adb386e55b3fdfc63bfca9c58fbf90",
@@ -58,5 +58,53 @@
     "output/journalist_home/camera_surface_polish/camera-traverse-06-960.png",
     "output/journalist_home/camera_surface_polish/camera-traverse-07-960.png",
     "output/journalist_home/camera_surface_polish/camera-traverse-08-960.png"
-  ]
+  ],
+  "finalSceneSHA256": "134b94e57b99c32e901799f2a764739a6d75aad846a7eb69ded3c5d47321585a",
+  "surfaceDelivery": "HOME_SURFACES_01",
+  "surfaceManifestSHA256": "83c20085ef58dd3d02ec74791a507220b7b34208fc998f4451e0b8f2d61ac8a9",
+  "finalTest": "TestResults/home-camera-surface-final.xml",
+  "finalPassed": 3,
+  "finalFailed": 0,
+  "materialAssignments": [
+    {
+      "material": "Warm_Plaster",
+      "oldGUID": "5d783629979a5aa42a1326a13fd0c95d",
+      "newGUID": "3ce0fce77e340d94f8770ecf97b2c691"
+    },
+    {
+      "material": "Wood_Floor",
+      "oldGUID": "485e51e2707422b46ac5915ac3065157",
+      "newGUID": "3ffc66c74e1ee2f408b250e86d732038"
+    },
+    {
+      "material": "Wood_LowerWall",
+      "oldGUID": "e9cc01fa91610354fa7e2dc412af6103",
+      "newGUID": "368340d6d634a3c479048129ca0999f4"
+    }
+  ],
+  "parallelOwnerEdits": "Latest props V02 merged before final before/after capture; scene publication changes only three material GUIDs. Pre-existing R10, light, camera zoom and movement/cadence edits retained.",
+  "finalCaptures": [
+    "output/journalist_home/camera_surface_polish/final/camera-after--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-after-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-after-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-endpoint-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-lights-off-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-static-centre-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-00-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-01-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-02-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-03-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-04-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-05-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-06-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-07-960.png",
+    "output/journalist_home/camera_surface_polish/final/camera-traverse-08-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-after--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-after-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-after-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-before--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-before-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/final/surface-before-2.8-960.png"
+  ],
+  "materialContract": "Separate home-owned clones; original materials/images unchanged. _Tint and _UvTransform retained; wood shared by floor/lower wall with distinct existing tints; Repeat/mips/sRGB/2048/uncompressed."
 }

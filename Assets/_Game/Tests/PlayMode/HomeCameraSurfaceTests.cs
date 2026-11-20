@@ -8,6 +8,7 @@ using UnityEngine.Localization.Settings;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 #if UNITY_EDITOR
+using UnityEditor;
 using UnityEditor.SceneManagement;
 #endif
 
@@ -118,6 +119,51 @@ namespace DeadAir.Tests
             yield return Press(Key.R); yield return new WaitForSeconds(.2f);
             Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(Home));
             Assert.That(Mathf.Abs(Camera.main.transform.position.x), Is.LessThan(.1f), "Restart snaps to the starting dead zone without a catch-up pan.");
+            LogAssert.NoUnexpectedReceived();
+        }
+
+        [UnityTest] public IEnumerator ProcessedSurfacesKeepOriginalTintAndUV()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Home, new LoadSceneParameters(LoadSceneMode.Single));
+            foreach (string name in new[] { "Warm_Plaster", "Wood_Floor", "Wood_LowerWall" })
+            {
+                const string folder = "Assets/_Game/Data/JournalistHome/Materials/";
+                var original = AssetDatabase.LoadAssetAtPath<Material>(folder + name + ".mat");
+                var processed = AssetDatabase.LoadAssetAtPath<Material>(folder + "SurfacePolish01/" + name + "_Polish01.mat");
+                Assert.That(processed.shader, Is.EqualTo(original.shader));
+                Assert.That(processed.GetColor("_Tint"), Is.EqualTo(original.GetColor("_Tint")));
+                Assert.That(processed.GetVector("_UvTransform"), Is.EqualTo(original.GetVector("_UvTransform")));
+                var texture = (Texture2D)processed.GetTexture("_MainTex"); Assert.That(texture.width, Is.EqualTo(2048)); Assert.That(texture.height, Is.EqualTo(2048));
+                var importer = (TextureImporter)AssetImporter.GetAtPath(AssetDatabase.GetAssetPath(texture));
+                Assert.That(importer.sRGBTexture && importer.mipmapEnabled, Is.True); Assert.That(importer.wrapMode, Is.EqualTo(TextureWrapMode.Repeat));
+                bool used = false;
+                foreach (var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
+                foreach (var material in renderer.sharedMaterials) { Assert.That(material, Is.Not.EqualTo(original)); used |= material == processed; }
+                Assert.That(used, Is.True, name + " replacement is assigned to actual room renderers.");
+            }
+#endif
+            yield return null; LogAssert.NoUnexpectedReceived();
+        }
+
+        [UnityTest] public IEnumerator CaptureCurrentSurfaceComparison()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Home, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+            yield return LocalizationSettings.InitializationOperation; yield return null;
+            var actor = Object.FindFirstObjectByType<HomeCharacterController>(); actor.enabled = false;
+            var body = actor.GetComponent<Rigidbody2D>(); var camera = Camera.main;
+            var follow = camera.GetComponent<HomeCameraFollow>(); follow.enabled = false; camera.aspect = 16f / 9;
+            bool polished = false;
+            foreach (var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
+            foreach (var material in renderer.sharedMaterials) if (material != null && material.name.EndsWith("_Polish01")) polished = true;
+            foreach (float x in new[] { -2.8f, 0, 2.8f })
+            {
+                body.position = new Vector2(x, body.position.y); yield return new WaitForFixedUpdate(); yield return null;
+                var p = camera.transform.position; var limits = follow.CameraLimits; p.x = Mathf.Clamp(x, limits.x, limits.y); camera.transform.position = p;
+                yield return CurrentRouteCapture.Save("surface-" + (polished ? "after-" : "before-") + x.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture), 960);
+            }
             LogAssert.NoUnexpectedReceived();
         }
     }

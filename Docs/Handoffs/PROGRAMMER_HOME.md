@@ -10,4 +10,4 @@ Owner controls:
 
 Unity6000.3.8f1 checks: matched960 before/after, static/follow comparison, real A/D traversal, camera clamps/fallback, five interaction accesses, light toggles, wall blocking, endpoint/restart. Current R10 and owner light/material edits were used unchanged in an isolated project. No standalone build or human audio audition.
 
-Evidence: `output/journalist_home/camera_surface_polish/verification.json`. Surface processing/import is a separate READY-gated stage. [Source/edit index](../JOURNALIST_HOME_START_HERE.md).
+Evidence: `output/journalist_home/camera_surface_polish/verification.json`. READY **HOME_SURFACES_01** is imported: `Data/JournalistHome/Materials/SurfacePolish01/` owns the rendered wall/floor/lower-wall materials. Their `_Tint` and `_UvTransform` preserve existing values; originals remain available. Source recipe: `output/art/journalist_home_surface_polish01/`. [Source/edit index](../JOURNALIST_HOME_START_HERE.md).
