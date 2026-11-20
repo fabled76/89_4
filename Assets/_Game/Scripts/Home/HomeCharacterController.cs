@@ -10,6 +10,8 @@ namespace DeadAir
         public enum MotionPhase { Idle, Walk, ExitTurn }
         [SerializeField] private HomeCharacterMotion motion;
         [SerializeField] private SpriteRenderer visual;
+        [SerializeField, Min(.05f), Tooltip("Walk frame cadence multiplier. Lower values slow the legs without changing movement speed.")]
+        private float walkAnimationSpeed = .5f;
         private Rigidbody2D body;
         private PlayerController2D movement;
         private MotionPhase phase;
@@ -58,7 +60,7 @@ namespace DeadAir
                 if (starting) Enter(MotionPhase.Walk);
                 // The player owns velocity. Advance gait only by distance physics actually covered.
                 float authoredSpeed = motion.walk.endRootMetres / motion.walk.Duration;
-                clock = Mathf.Repeat(clock + (starting ? 0 : travelled / authoredSpeed), motion.walk.Duration);
+                clock = Mathf.Repeat(clock + (starting ? 0 : travelled / authoredSpeed * Mathf.Max(.05f, walkAnimationSpeed)), motion.walk.Duration);
             }
             else
             {

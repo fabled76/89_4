@@ -2,7 +2,7 @@
 
 Checkpoint **92e808a** integrates the released shell (9312e78 / 5ca1393), frozen **CHARACTER_HOME_R09_V1** and b90e107 shared lighting. Open `Assets/_Game/Scenes/JournalistHome.unity`; **89.4 > Play Current Game** opens this saved scene without regeneration. It is the sole active build scene.
 
-Move Speed defaults to2; release stops immediately. Walk A/D; E interacts; A/D reads; Esc cancels; Shift toggles radio; F1 opens language selection (1 EN / 2 RU). F5/F6 independently toggle warm/window light for review. Finish phone and case, pack the bag, then use the exit. The endpoint offers R restart; it never loads the historical motel. Packed case text remains accessible through the bag.
+Move Speed=2; Walk Animation Speed=0.5; release stops immediately. Walk A/D; E interacts; A/D reads; Esc cancels; Shift toggles radio; F1 opens language selection (1 EN / 2 RU). F5/F6 independently toggle warm/window light for review. Finish phone and case, pack the bag, then use the exit. The endpoint offers R restart; it never loads the historical motel. Packed case text remains accessible through the bag.
 
 Owner editing:
 1. Move furniture by its FootAnchor; keep local contact children together. Camera: `Architecture/Camera`.

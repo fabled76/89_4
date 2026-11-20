@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "scene": "Assets/_Game/Scenes/JournalistHome.unity",
-  "sceneSHA256": "adcdb8ac5ed0ced30ed555b0560db8768d08cc10b1078b13cacc7eef1b921e42",
+  "sceneSHA256": "ea7f4bfe8559dca5d34413c62c4f5c72c9ad367ff315bd7f4a4226952c11fedd",
   "unity": "6000.3.8f1",
   "validation": "Current movement scripts and saved home tested in isolated Unity copy. Owner Editor left open.",
   "playmode": "TestResults/home-responsive-movement.xml",
@@ -45,7 +45,7 @@
     "Same home real D and A input: positive/negative velocity, one visual transform reflection, flipX false; right/left engine captures inspected",
     "F1 settings renders above endpoint; Russian selection persists to preference"
   ],
-  "previousSceneSHA256": "59f70cf3c59ba084364c5621dac59496531a8b4e5cc12b1bd686f15f03bcbb53",
+  "previousSceneSHA256": "adcdb8ac5ed0ced30ed555b0560db8768d08cc10b1078b13cacc7eef1b921e42",
   "movementVerification": {
     "result": "PASS",
     "passed": 4,
@@ -58,5 +58,15 @@
     "stop": "Zero horizontal velocity after first fixed update following key release; no displacement during .6s settle",
     "cadence": "Actual-distance-driven walk; entry/exit stepping retained as source only",
     "editmodeNote": "Previous EditMode wiring check unchanged except scene speed; updated saved scene reloaded by all four current PlayMode tests."
+  },
+  "cadenceVerification": {
+    "result": "PASS",
+    "test": "TestResults/home-walk-cadence.xml",
+    "defaultMultiplier": 0.5,
+    "checkedMultipliers": [
+      1,
+      0.35
+    ],
+    "behavior": "Fewer rendered sprite changes at lower cadence; body velocity stays 2 m/s. Prior full route verification is recorded separately."
   }
 }

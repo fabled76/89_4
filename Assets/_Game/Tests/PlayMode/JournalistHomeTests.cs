@@ -214,5 +214,42 @@ namespace DeadAir.Tests
 #endif
             LogAssert.NoUnexpectedReceived();
         }
+
+        [UnityTest] public IEnumerator WalkCadenceCanSlowWithoutChangingMovementSpeed()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+            yield return LocalizationSettings.InitializationOperation; yield return null;
+            var actor = Object.FindFirstObjectByType<HomeCharacterController>();
+            var rigidbody = actor.GetComponent<Rigidbody2D>();
+            var sprite = actor.GetComponentInChildren<SpriteRenderer>();
+            var frames = new System.Collections.Generic.HashSet<Sprite>();
+            int normalChanges = 0, slowChanges = 0;
+#if UNITY_EDITOR
+            var data = new SerializedObject(actor);
+            Assert.That(data.FindProperty("walkAnimationSpeed").floatValue, Is.EqualTo(.5f));
+            foreach (float cadence in new[] { 1f, .35f })
+            {
+                data.Update(); data.FindProperty("walkAnimationSpeed").floatValue = cadence; data.ApplyModifiedPropertiesWithoutUndo();
+                rigidbody.position = new Vector2(-1, .91f);
+                InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return null;
+                frames.Clear(); Sprite previous = null; int changes = 0;
+                for (int i = 0; i < 22; i++)
+                {
+                    yield return new WaitForFixedUpdate(); yield return null;
+                    Assert.That(rigidbody.linearVelocity.x, Is.EqualTo(2).Within(.01f));
+                    frames.Add(sprite.sprite);
+                    if (previous != null && sprite.sprite != previous) changes++;
+                    previous = sprite.sprite;
+                }
+                Assert.That(frames.Count, Is.GreaterThan(1));
+                if (cadence == 1) normalChanges = changes; else slowChanges = changes;
+                InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return null; yield return new WaitForSeconds(.4f);
+            }
+            Assert.That(slowChanges, Is.LessThan(normalChanges * .7f), "Lower cadence must visibly reduce sprite frame changes at the same body speed.");
+#endif
+            LogAssert.NoUnexpectedReceived();
+        }
     }
 }

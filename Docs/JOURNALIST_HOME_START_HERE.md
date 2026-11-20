@@ -21,3 +21,5 @@ Historical material is **archived in place** to preserve GUIDs, scene strings, r
 Known limits: placeholder cabinet/door/window dressing; prelit borrowed props; sparse turns and mirrored left motion. Next: review motion/interaction pacing here, replace the missing home props, and audition/balance existing audio.
 
 Movement tuning: select `Actor/PlayerBody` > `PlayerController2D` > **Move Speed** (default **2 m/s**). It responds immediately to Inspector changes, including during Play. Play-mode edits are temporary. Release stops horizontal physics on the next fixed step; the exit turn settles in place. The original entry/exit stepping clips remain in the pinned asset but are unused by this responsive controller. Walk cadence follows actual distance, so blocked movement does not keep stepping.
+
+Leg cadence: `Actor/PlayerBody` > `HomeCharacterController` > **Walk Animation Speed**. Default **0.5** halves the distance-based frame cadence; try **0.35** for slower legs or **1** for the original cadence. It does not change Move Speed or idle timing. Tune outside Play to retain the value.
