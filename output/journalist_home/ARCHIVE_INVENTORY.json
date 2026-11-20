@@ -19502,7 +19502,7 @@
       ],
       "destination": "Assets/_Game/Editor/JournalistHomeIntegration.cs",
       "physical_move": false,
-      "bytes": 16212
+      "bytes": 16414
     },
     {
       "path": "Assets/_Game/Editor/LocalizationSceneInstaller.cs",
@@ -20102,7 +20102,7 @@
       ],
       "destination": "Assets/_Game/Scenes/JournalistHome.unity",
       "physical_move": false,
-      "bytes": 394869
+      "bytes": 409293
     },
     {
       "path": "Assets/_Game/Scenes/MotelArrival_Trial.unity",
@@ -20733,7 +20733,7 @@
       "dependencies": [],
       "destination": "Assets/_Game/Scripts/Home/HomeCharacterController.cs",
       "physical_move": false,
-      "bytes": 5478
+      "bytes": 4010
     },
     {
       "path": "Assets/_Game/Scripts/Home/HomeCharacterMotion.cs",
@@ -21074,7 +21074,7 @@
       "dependencies": [],
       "destination": "Assets/_Game/Scripts/Player/PlayerController2D.cs",
       "physical_move": false,
-      "bytes": 1684
+      "bytes": 1346
     },
     {
       "path": "Assets/_Game/Scripts/Prologue/PrologueAudio.cs",
@@ -21634,7 +21634,7 @@
       ],
       "destination": "Assets/_Game/Tests/PlayMode/JournalistHomeTests.cs",
       "physical_move": false,
-      "bytes": 11484
+      "bytes": 13849
     },
     {
       "path": "Assets/_Game/Tests/PlayMode/LocalizationFlowTests.cs",
@@ -24458,7 +24458,7 @@
       "dependencies": [],
       "destination": "Docs/Handoffs/PROGRAMMER_HOME.md",
       "physical_move": false,
-      "bytes": 1977
+      "bytes": 2029
     },
     {
       "path": "Docs/JOURNALIST_HOME_CONSOLIDATION.md",
@@ -24478,7 +24478,7 @@
       "dependencies": [],
       "destination": "Docs/JOURNALIST_HOME_START_HERE.md",
       "physical_move": false,
-      "bytes": 2374
+      "bytes": 2864
     },
     {
       "path": "Docs/LOCALIZATION.md",
@@ -57717,7 +57717,7 @@
       ],
       "destination": "output/journalist_home/HOME_VERIFICATION.json",
       "physical_move": false,
-      "bytes": 2499
+      "bytes": 3075
     },
     {
       "path": "output/journalist_home/OWNERSHIP.json",
@@ -57987,7 +57987,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-blocked-1600.png",
       "physical_move": false,
-      "bytes": 882478
+      "bytes": 882751
     },
     {
       "path": "output/journalist_home/verified/home-endpoint-en-1600.png",
@@ -57999,7 +57999,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-endpoint-en-1600.png",
       "physical_move": false,
-      "bytes": 382490
+      "bytes": 380931
     },
     {
       "path": "output/journalist_home/verified/home-endpoint-ru-1600.png",
@@ -58011,7 +58011,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-endpoint-ru-1600.png",
       "physical_move": false,
-      "bytes": 375559
+      "bytes": 373655
     },
     {
       "path": "output/journalist_home/verified/home-lights-off-en-1600.png",
@@ -58047,7 +58047,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-phone-en-1600.png",
       "physical_move": false,
-      "bytes": 878625
+      "bytes": 877979
     },
     {
       "path": "output/journalist_home/verified/home-phone-ru-1600.png",
@@ -58059,7 +58059,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-phone-ru-1600.png",
       "physical_move": false,
-      "bytes": 873302
+      "bytes": 872626
     },
     {
       "path": "output/journalist_home/verified/home-start-en-1600.png",
@@ -58095,7 +58095,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-walk-1600.png",
       "physical_move": false,
-      "bytes": 883515
+      "bytes": 886446
     },
     {
       "path": "output/sprite_room_probuilder/FURNITURE_BATCH01_HANDOFF.md",
@@ -58281,7 +58281,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-endpoint-language-1600.png",
       "physical_move": false,
-      "bytes": 380990
+      "bytes": 381029
     },
     {
       "path": "output/journalist_home/verified/home-facing-left-1600.png",
@@ -58293,7 +58293,7 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-facing-left-1600.png",
       "physical_move": false,
-      "bytes": 883581
+      "bytes": 881105
     },
     {
       "path": "output/journalist_home/verified/home-facing-right-1600.png",
@@ -58305,9 +58305,9 @@
       "dependencies": [],
       "destination": "output/journalist_home/verified/home-facing-right-1600.png",
       "physical_move": false,
-      "bytes": 887982
+      "bytes": 886026
     }
   ],
   "runtimeCheckpoint": "92e808a",
-  "followup": "A/D visual-transform facing fix and F1 overlay; no scene, asset GUID or source-path relocation"
+  "followup": "Responsive Move Speed default 2; immediate input/release physics; in-place settle. No GUID/source-path relocation."
 }

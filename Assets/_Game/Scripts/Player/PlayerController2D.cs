@@ -9,12 +9,8 @@ namespace DeadAir
         [SerializeField, Min(0f)] private float moveSpeed = 4f;
         private Rigidbody2D body;
         private InputAction move;
-        private bool hasMotionOverride;
-        private float motionVelocity;
+        public float MoveSpeed => Mathf.Max(0, moveSpeed);
         public float HorizontalInput => isActiveAndEnabled && move != null ? move.ReadValue<float>() : 0;
-        // Optional local animation driver; existing scenes retain their original input/physics path.
-        public void SetMotionVelocity(float velocity) { hasMotionOverride = true; motionVelocity = velocity; }
-        public void ClearMotionVelocity() => hasMotionOverride = false;
 
         private void Awake()
         {
@@ -28,13 +24,12 @@ namespace DeadAir
         private void FixedUpdate()
         {
             // Preserve vertical physics; walking never teleports through a wall.
-            body.linearVelocity = new Vector2(hasMotionOverride ? motionVelocity : move.ReadValue<float>() * moveSpeed, body.linearVelocity.y);
+            body.linearVelocity = new Vector2(move.ReadValue<float>() * MoveSpeed, body.linearVelocity.y);
         }
 
         private void OnDisable()
         {
             move.Disable();
-            ClearMotionVelocity();
             body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
         }
 

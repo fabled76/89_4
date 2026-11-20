@@ -13102,7 +13102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
-  moveSpeed: 0.72
+  moveSpeed: 2
 --- !u!1 &2008933034
 GameObject:
   m_ObjectHideFlags: 0

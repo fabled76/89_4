@@ -59,7 +59,7 @@ namespace DeadAir.Tests
             var direction = x > body.position.x ? Key.D : Key.A;
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(direction));
             float timeout = Time.realtimeSinceStartup + 14;
-            while (Mathf.Abs(body.position.x - x) > .035f && Time.realtimeSinceStartup < timeout)
+            while ((x - body.position.x) * (direction == Key.D ? 1 : -1) > .035f && Time.realtimeSinceStartup < timeout)
             {
                 if (!capturedWalk && body.GetComponent<HomeCharacterController>().Phase == HomeCharacterController.MotionPhase.Walk)
                 { capturedWalk = true; yield return CurrentRouteCapture.Save("home-walk", 1600); }
@@ -167,16 +167,51 @@ namespace DeadAir.Tests
             var rigidbody = actor.GetComponent<Rigidbody2D>();
             var sprite = actor.GetComponentInChildren<SpriteRenderer>();
             rigidbody.position = new Vector2(.1f, .91f);
-            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return new WaitForSeconds(1.3f);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return new WaitForSeconds(.3f);
             Assert.That(rigidbody.linearVelocity.x, Is.GreaterThan(.1f));
             Assert.That(sprite.transform.localScale.x, Is.GreaterThan(0)); Assert.That(sprite.flipX, Is.False);
             yield return CurrentRouteCapture.Save("home-facing-right", 1600);
             InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return new WaitForSeconds(2);
-            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A)); yield return new WaitForSeconds(2);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A)); yield return new WaitForSeconds(.3f);
             Assert.That(rigidbody.linearVelocity.x, Is.LessThan(-.1f));
             Assert.That(sprite.transform.localScale.x, Is.LessThan(0)); Assert.That(sprite.flipX, Is.False);
             yield return CurrentRouteCapture.Save("home-facing-left", 1600);
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+            LogAssert.NoUnexpectedReceived();
+        }
+
+        [UnityTest] public IEnumerator InspectorSpeedControlsVelocityAndReleaseStopsImmediately()
+        {
+#if UNITY_EDITOR
+            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+            yield return LocalizationSettings.InitializationOperation; yield return null;
+            var actor = Object.FindFirstObjectByType<HomeCharacterController>();
+            var movement = actor.GetComponent<PlayerController2D>();
+            var rigidbody = actor.GetComponent<Rigidbody2D>();
+            rigidbody.position = new Vector2(0, .91f);
+            Assert.That(movement.MoveSpeed, Is.EqualTo(2), "Saved home must use the new usable default.");
+#if UNITY_EDITOR
+            void Speed(float speed) { var s = new SerializedObject(movement); s.FindProperty("moveSpeed").floatValue = speed; s.ApplyModifiedPropertiesWithoutUndo(); }
+            Speed(1);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return null;
+            for (int i = 0; i < 5; i++) yield return new WaitForFixedUpdate();
+            Assert.That(rigidbody.linearVelocity.x, Is.EqualTo(1).Within(.01f));
+            Speed(3);
+            for (int i = 0; i < 5; i++) yield return new WaitForFixedUpdate();
+            Assert.That(rigidbody.linearVelocity.x, Is.EqualTo(3).Within(.01f));
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return null;
+            yield return new WaitForFixedUpdate();
+            Assert.That(rigidbody.linearVelocity.x, Is.Zero.Within(.001f));
+            float stoppedX = rigidbody.position.x;
+            yield return new WaitForSeconds(.6f);
+            Assert.That(rigidbody.position.x, Is.EqualTo(stoppedX).Within(.002f), "Settling animation must never keep translating.");
+            Assert.That(actor.Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle));
+            Speed(2);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A)); yield return null; yield return new WaitForFixedUpdate();
+            Assert.That(rigidbody.linearVelocity.x, Is.EqualTo(-2).Within(.01f), "Direction change responds on the next physics step.");
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+#endif
             LogAssert.NoUnexpectedReceived();
         }
     }

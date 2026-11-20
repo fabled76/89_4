@@ -54,7 +54,7 @@ namespace DeadAir.Editor
             body.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
             var box = player.AddComponent<BoxCollider2D>(); box.size = new Vector2(.64f, 1.8f);
             box.sharedMaterial = AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>("Assets/_Game/Data/CorridorPlayer.physicsMaterial2D");
-            var movement = player.AddComponent<PlayerController2D>(); Number(movement, "moveSpeed", .72f);
+            var movement = player.AddComponent<PlayerController2D>(); Number(movement, "moveSpeed", 2f);
             var interaction = player.AddComponent<InteractionController>(); Number(interaction, "radius", .55f);
             var animated = player.AddComponent<HomeCharacterController>(); Ref(animated, "motion", motion); Ref(animated, "visual", visual);
             visual.sortingOrder = 100;

@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "scene": "Assets/_Game/Scenes/JournalistHome.unity",
-  "sceneSHA256": "59f70cf3c59ba084364c5621dac59496531a8b4e5cc12b1bd686f15f03bcbb53",
+  "sceneSHA256": "adcdb8ac5ed0ced30ed555b0560db8768d08cc10b1078b13cacc7eef1b921e42",
   "unity": "6000.3.8f1",
-  "validation": "Isolated copy of current Assets/Packages/ProjectSettings; integrated scene and referenced task assets copied back byte-for-byte. Owner Editor left open.",
-  "playmode": "TestResults/home-integrated-playmode.xml",
+  "validation": "Current movement scripts and saved home tested in isolated Unity copy. Owner Editor left open.",
+  "playmode": "TestResults/home-responsive-movement.xml",
   "editmode": "TestResults/home-integrated-editmode.xml",
   "checks": [
     "A/D real-input walk and rejected arrows/W/S",
@@ -44,5 +44,19 @@
   "followupChecks": [
     "Same home real D and A input: positive/negative velocity, one visual transform reflection, flipX false; right/left engine captures inspected",
     "F1 settings renders above endpoint; Russian selection persists to preference"
-  ]
+  ],
+  "previousSceneSHA256": "59f70cf3c59ba084364c5621dac59496531a8b4e5cc12b1bd686f15f03bcbb53",
+  "movementVerification": {
+    "result": "PASS",
+    "passed": 4,
+    "failed": 0,
+    "defaultSpeed": 2,
+    "inspectorSpeedChecks": [
+      1,
+      3
+    ],
+    "stop": "Zero horizontal velocity after first fixed update following key release; no displacement during .6s settle",
+    "cadence": "Actual-distance-driven walk; entry/exit stepping retained as source only",
+    "editmodeNote": "Previous EditMode wiring check unchanged except scene speed; updated saved scene reloaded by all four current PlayMode tests."
+  }
 }
