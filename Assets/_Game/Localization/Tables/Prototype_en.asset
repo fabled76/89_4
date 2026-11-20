@@ -763,6 +763,15 @@ MonoBehaviour:
     m_Localized: 'WORKING audio: announcement and receiver texture; music break pending.'
     m_Metadata:
       m_Items: []
+  - m_Id: 2411986163732480
+    m_Localized: Home prologue prototype complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2411986251812864
+    m_Localized: "You answered the call, reviewed the case and packed for departure.\nR
+      \u2014 restart    F1 \u2014 language"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

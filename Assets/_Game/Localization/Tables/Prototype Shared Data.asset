@@ -603,6 +603,14 @@ MonoBehaviour:
     m_Key: current.audio.caption
     m_Metadata:
       m_Items: []
+  - m_Id: 2411986163732480
+    m_Key: home.endpoint.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2411986251812864
+    m_Key: home.endpoint.body
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

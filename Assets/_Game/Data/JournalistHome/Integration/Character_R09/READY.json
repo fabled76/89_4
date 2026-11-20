@@ -1,0 +1,10 @@
+{
+  "delivery_id": "CHARACTER_HOME_R09_V1",
+  "status": "READY_FOR_HOME_INTEGRATION",
+  "manifest": "manifest.json",
+  "manifest_sha256": "659f63209a9e991002c4b4c3d180d53851fe18ae9987a2819bebfe37cb5e4dce",
+  "character_pngs": 34,
+  "export_repairs": [],
+  "runtime_import_glob": "runtime/character/*.png",
+  "live_shadow": "single programmer oval; evidence/contact is disabled"
+}

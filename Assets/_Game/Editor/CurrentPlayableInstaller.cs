@@ -26,7 +26,7 @@ namespace DeadAir.Editor
         }
         private static Manifest manifest;
 
-        [MenuItem("89.4/Play Current Game")]
+        [MenuItem("89.4/Archive/Play Historical Connected Route")]
         public static void Play()
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode || !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
@@ -259,3 +259,4 @@ namespace DeadAir.Editor
         { var data = new SerializedObject(target); data.FindProperty(field).stringValue = value; data.ApplyModifiedPropertiesWithoutUndo(); }
     }
 }
+

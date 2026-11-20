@@ -1,0 +1,137 @@
+using System.Collections;
+using DeadAir.Studies;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.Localization.Settings;
+using UnityEngine.SceneManagement;
+using UnityEngine.TestTools;
+#if UNITY_EDITOR
+using UnityEditor;
+using UnityEditor.SceneManagement;
+#endif
+
+namespace DeadAir.Tests
+{
+    public sealed class JournalistHomeTests
+    {
+        const string Scene = "Assets/_Game/Scenes/JournalistHome.unity";
+        Keyboard keyboard;
+        InputSettings original, settings;
+        Rigidbody2D body;
+        PrologueController controller;
+        bool capturedWalk;
+        bool hadLocale; string locale;
+#if UNITY_EDITOR
+        EditorBuildSettingsScene[] buildScenes;
+#endif
+        [UnitySetUp] public IEnumerator Setup()
+        {
+            hadLocale = PlayerPrefs.HasKey(PrototypeText.LocalePreferenceKey); locale = PlayerPrefs.GetString(PrototypeText.LocalePreferenceKey);
+            original = InputSystem.settings; settings = Object.Instantiate(original);
+            settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+            settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+            InputSystem.settings = settings; keyboard = InputSystem.AddDevice<Keyboard>();
+#if UNITY_EDITOR
+            buildScenes = EditorBuildSettings.scenes; EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(Scene, true) };
+#endif
+            yield return null;
+        }
+        [UnityTearDown] public IEnumerator Cleanup()
+        {
+            if (keyboard != null && keyboard.added) InputSystem.RemoveDevice(keyboard);
+            InputSystem.settings = original; Object.Destroy(settings);
+            if (hadLocale) PlayerPrefs.SetString(PrototypeText.LocalePreferenceKey, locale); else PlayerPrefs.DeleteKey(PrototypeText.LocalePreferenceKey);
+            PlayerPrefs.Save();
+#if UNITY_EDITOR
+            EditorBuildSettings.scenes = buildScenes;
+#endif
+            yield return null;
+        }
+        IEnumerator Press(Key key)
+        {
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(key)); yield return null; yield return null;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return null; yield return null;
+        }
+        IEnumerator Walk(float x)
+        {
+            var direction = x > body.position.x ? Key.D : Key.A;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(direction));
+            float timeout = Time.realtimeSinceStartup + 14;
+            while (Mathf.Abs(body.position.x - x) > .035f && Time.realtimeSinceStartup < timeout)
+            {
+                if (!capturedWalk && body.GetComponent<HomeCharacterController>().Phase == HomeCharacterController.MotionPhase.Walk)
+                { capturedWalk = true; yield return CurrentRouteCapture.Save("home-walk", 1600); }
+                yield return null;
+            }
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return null;
+            Assert.That(body.position.x, Is.EqualTo(x).Within(.12f), "A/D must actually walk to the object.");
+            Assert.That(body.position.y - .91f, Is.InRange(-.025f, .04f), "Foot anchor stays on floorY0.");
+        }
+        IEnumerator Read()
+        {
+            yield return Press(Key.E); Assert.That(controller.Reader.IsOpen, Is.True);
+            int pages = controller.Reader.ActiveDocument != null ? controller.Reader.ActiveDocument.PageCount : 1;
+            for (int i = 0; i < pages; i++) yield return Press(Key.D);
+            Assert.That(controller.Reader.IsOpen, Is.False);
+        }
+        [UnityTest] public IEnumerator CompleteHomeInBothLocalesAndRestart()
+        {
+            foreach (string code in new[] { "en", "ru" })
+            {
+#if UNITY_EDITOR
+                yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene, new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+                yield return LocalizationSettings.InitializationOperation;
+                LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.GetLocale(code); yield return null; yield return null;
+                controller = Object.FindFirstObjectByType<PrologueController>();
+                body = Object.FindFirstObjectByType<HomeCharacterController>().GetComponent<Rigidbody2D>();
+                yield return new WaitForSeconds(.2f);
+                Assert.That(Object.FindObjectsByType<LabContactOval>(FindObjectsSortMode.None).Length, Is.EqualTo(1));
+                var audio = Object.FindFirstObjectByType<PrologueAudio>();
+                Assert.That(audio.Broadcast.clip, Is.Not.Null); Assert.That(audio.Broadcast.isPlaying, Is.True);
+                var radio = Object.FindFirstObjectByType<RadioController>();
+                yield return Press(Key.LeftShift); Assert.That(radio.IsOn, Is.False); Assert.That(audio.Broadcast.isPlaying, Is.False);
+                yield return Press(Key.LeftShift); Assert.That(radio.IsOn, Is.True);
+                var field = Object.FindFirstObjectByType<LabLightField>();
+                Assert.That(field.targets.Length, Is.GreaterThan(20));
+                yield return CurrentRouteCapture.Save("home-start-" + code, 1600);
+                yield return Press(Key.F5); yield return Press(Key.F6); field.Apply();
+                Assert.That(field.warm.isOn || field.neon.isOn, Is.False);
+                yield return CurrentRouteCapture.Save("home-lights-off-" + code, 1600);
+                yield return Press(Key.F5); yield return Press(Key.F6); field.Apply();
+                // Early departure is recoverable; then cancel and reopen the real phone.
+                yield return Walk(2.45f); yield return Read(); Assert.That(controller.DepartureStarted, Is.False);
+                yield return Walk(-1.25f); yield return Press(Key.E); Assert.That(controller.Reader.IsOpen, Is.True);
+                yield return Press(Key.Escape); Assert.That(controller.CallCompleted, Is.False);
+                yield return Read(); Assert.That(controller.CallCompleted, Is.True);
+                yield return CurrentRouteCapture.Save("home-phone-" + code, 1600);
+                yield return Walk(.22f); yield return Read(); Assert.That(controller.CaseReviewed, Is.True);
+                yield return Walk(1.1f); yield return Read(); Assert.That(controller.BagPrepared, Is.True);
+                // The packed bag retains access to mandatory case text.
+                yield return Read();
+                yield return Walk(2.45f); yield return Press(Key.E);
+                Assert.That(controller.DepartureStarted, Is.True);
+                Assert.That(Object.FindFirstObjectByType<HomeMilestoneEndpoint>().IsOpen, Is.True);
+                Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(Scene));
+                yield return CurrentRouteCapture.Save("home-endpoint-" + code, 1600);
+                yield return Press(Key.R); yield return new WaitForSeconds(.5f);
+                controller = Object.FindFirstObjectByType<PrologueController>();
+                Assert.That(controller.DepartureStarted || controller.CallCompleted || controller.BagPrepared, Is.False);
+                Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(Scene));
+                LogAssert.NoUnexpectedReceived();
+            }
+            body = Object.FindFirstObjectByType<HomeCharacterController>().GetComponent<Rigidbody2D>();
+            float start = body.position.x;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.RightArrow, Key.W, Key.S));
+            yield return new WaitForSeconds(.3f); Assert.That(body.position.x, Is.EqualTo(start).Within(.01f));
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return new WaitForSeconds(6);
+            Assert.That(body.position.x, Is.LessThan(3.12f), "2D boundary blocks the actor.");
+            Assert.That(body.GetComponent<HomeCharacterController>().Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle), "Blocked body must not cycle walk frames.");
+            yield return CurrentRouteCapture.Save("home-blocked", 1600);
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+            LogAssert.NoUnexpectedReceived();
+        }
+    }
+}

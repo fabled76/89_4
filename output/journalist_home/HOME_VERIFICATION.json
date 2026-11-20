@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "sceneSHA256": "59f70cf3c59ba084364c5621dac59496531a8b4e5cc12b1bd686f15f03bcbb53",
+  "unity": "6000.3.8f1",
+  "validation": "Isolated copy of current Assets/Packages/ProjectSettings; integrated scene and referenced task assets copied back byte-for-byte. Owner Editor left open.",
+  "playmode": "TestResults/home-integrated-playmode.xml",
+  "editmode": "TestResults/home-integrated-editmode.xml",
+  "checks": [
+    "A/D real-input walk and rejected arrows/W/S",
+    "EN/RU full phone/case/packing/departure route",
+    "cancel/reopen phone; packed bag case review",
+    "Shift radio/audio switching",
+    "F5/F6 shared light toggles",
+    "R reload without motel load",
+    "blocked body settles to idle",
+    "reopen saved scene, 32 clip frames/34 PNGs, native PPU, single oval, required audio references"
+  ],
+  "captures": [
+    "output/journalist_home/verified/home-blocked-1600.png",
+    "output/journalist_home/verified/home-endpoint-en-1600.png",
+    "output/journalist_home/verified/home-endpoint-ru-1600.png",
+    "output/journalist_home/verified/home-lights-off-en-1600.png",
+    "output/journalist_home/verified/home-lights-off-ru-1600.png",
+    "output/journalist_home/verified/home-phone-en-1600.png",
+    "output/journalist_home/verified/home-phone-ru-1600.png",
+    "output/journalist_home/verified/home-start-en-1600.png",
+    "output/journalist_home/verified/home-start-ru-1600.png",
+    "output/journalist_home/verified/home-walk-1600.png"
+  ],
+  "limits": [
+    "Not an interactive owner Editor playthrough or standalone player build",
+    "Audio playback references/state tested; no hearing-based acceptance",
+    "Left motion is working mirrored right art; sparse authored turns remain",
+    "Cabinet/door/curtain/exterior placeholders; borrowed props contain baked shading"
+  ]
+}

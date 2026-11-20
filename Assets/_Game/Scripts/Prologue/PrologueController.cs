@@ -19,6 +19,7 @@ namespace DeadAir
         [SerializeField] private SpriteRenderer caseFolder;
         [SerializeField] private SpriteRenderer bag;
         [SerializeField] private GameObject journeyPrefab;
+        [SerializeField, Tooltip("Optional focused-home endpoint. Null preserves the historical connected journey.")] private HomeMilestoneEndpoint homeEndpoint;
         [SerializeField] private TMP_Text objective;
         [SerializeField] private TMP_Text controls;
         [SerializeField] private TMP_Text prompt;
@@ -92,6 +93,10 @@ namespace DeadAir
             if (DepartureStarted) return;
             DepartureStarted = true; radio.SetPower(false);
             movement.enabled = false; interactor.enabled = false; radioInput.enabled = false;
+            if (homeEndpoint != null)
+            {
+                homeEndpoint.Show(); Notify(); return;
+            }
             var languages = GetComponent<LanguageSettingsPanel>();
             if (languages != null) languages.enabled = false;
             var journey = Instantiate(journeyPrefab).GetComponent<PrologueJourney>();
