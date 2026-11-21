@@ -1,0 +1,7 @@
+# Home contact shadows — 2026-11-21
+
+Open the saved JournalistHome scene, preserving newer unsaved owner edits. Select `Furniture/Desk_FootAnchor/ContactShadow_Procedural` (also Chair and Bed). **HomeFurnitureContactShadow**: `Opacity` controls darkening, `Radius` is horizontal half-width, `Depth Radius` is floor-depth half-width, `Local Floor Offset` registers the patch relative to FootAnchor (Y0.008 avoids floor overlap). These component fields override the material opacity via a property block. Tune outside Play to persist. Disable the new object's MeshRenderer/GameObject or set Opacity0 for comparison.
+
+Original `ContactShadow_Local` SpriteRenderers are disabled, not deleted; do not enable both shadows. No light-source, furniture-transform, camera or photoasset edits. Materials and quad: `Assets/_Game/Data/JournalistHome/ContactShadows01/`. Existing lightweight ContactOval shader, no generated imagery or realtime cast lighting.
+
+Actual Unity960: `off960.png` / `on960.png` at the same actor/camera/light position; `anchor-moved960.png` tests moving the desk0.25m with its shadow; `original-png960.png` shows the old support. Test: HomeFurnitureShadowTests passed. Saved current camera2.5 and owner lighting/post/foreground retained. Verification used an isolated copy; no standalone build or primary Editor playthrough. A/D movement and E interactions remain unchanged. See verification.json for actual rendered darkening.
