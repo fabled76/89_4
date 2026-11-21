@@ -32,3 +32,6 @@ Desk lamp leak fixed: `Lighting/HomeLightingV2/Blockers/Desk_Tabletop_Blocker` r
 
 
 Blocker capacity now32 (C#+shader, still8 lights), leaving room beyond the saved16 for window mullions. No scene rewrite/duplicate divider. Place/map HomeLightBlocker under field.Blocker Root; for a window divider use Floor Shadow Only off, Only Source empty and opacity1. Geometry-linked bounds follow the MeshFilter; otherwise edit Local Size. HomeLightField context menu → Log Lighting Capacity; Clear removes old Console history. Actual32nd-slot window render, overflow33/recovery, legacy16-array migration, desk/character regressions and reopen proof: `output/journalist_home/blocker_capacity01/`. [Exact setup](../HOME_LIGHTING_V2_SETUP.md).
+
+
+Open-Editor repair verified: the old desk proxy had returned in the actual Editor/saved scene. Assets > Refresh, then **89.4 > Home Lighting > Repair Desk Tabletop Blocker** now repairs the loaded scene (old/new name accepted), preserves current authoring edits, records Undo and saves. No reopen/rebuild/auto-migration. Applied in the primary Editor and Ctrl+S confirmed; current light colours, camera, R10 and owner's window divider retained (17 blockers). Proof: `output/journalist_home/desk_spot_check02/`.
