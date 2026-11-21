@@ -1,13 +1,16 @@
 # JournalistHome — programmer handoff
 
-Open `Assets/_Game/Scenes/JournalistHome.unity` or **89.4 > Play Current Game**. The saved scene is never regenerated on open. Phone → case → packing → exit ends the home milestone; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6 review source lights.
+Open `Assets/_Game/Scenes/JournalistHome.unity` or **89.4 > Play Current Game**. Opening never regenerates the room. Reopen the saved scene to load this integration; keep any newer unsaved edits first.
+
+Phone → case → packing → exit; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6 review source lights.
 
 Owner controls:
-1. `Actor/PlayerBody`: **Move Speed** and **Walk Animation Speed** remain owner settings. R10 PNGs and the pinned motion asset are preserved.
-2. `Architecture/Camera/HomeCamera_12deg_8x4.5m`: **HomeCameraFollow** target, **Room Horizontal Limits**, **Dead Zone Half Width**, **Smooth Time**. The legacy object name does not describe the current owner zoom: size1.5, tilt12°. At16:9 useful camera travel is≈2.03m; wider views use a centred fallback. Only X follows.
-3. `Architecture/BoundaryTransition_WorldAnchored`: **HomeBoundaryFade** tint, opacity, feather width and room bounds. Tint also owns camera exterior color. Default plum-blue#29233D, feather0.22m; keep the front edge clear of feet. No blur/grain/screen vignette.
-4. Furniture moves by FootAnchor. Lights remain under Lighting; one actor oval is retained. Audio sources remain under Audio/Prologue.
+1. `Actor/PlayerBody`: **Move Speed**, **Walk Animation Speed**. Current R10, movement/cadence and contact shadow preserved.
+2. `Architecture/Camera/HomeCamera_12deg_8x4.5m`: **HomeCameraFollow** limits, dead zone and smooth time. Legacy name is misleading: current owner ortho **2**, tilt12°. At16:9 camera travel is only≈0.249m; wider views centre automatically. Height never follows gait.
+3. `Architecture/Ceiling_RearReveal01`: editable ProBuilder rear upper reveal; own mesh/material in `Data/JournalistHome/Foreground01/`. Centre(0,2.73,1.35), size(7.36,0.06,0.6), bottom joins wallY2.7.
+4. `Architecture/BoundaryTransition_WorldAnchored`: **HomeBoundaryFade** opacity0.70, side feather0.30m, top0.38m, floor0.12m, tint#29233D; room bounds include ceiling. Zero per-edge width inherits side width. World anchored; optional per interior, do not auto-add outdoors. Existing owner post effects remain unchanged.
+5. `Foreground/CabinetEdge_Foreground01`: private URP2D unlit material, sorting300, world anchor(3.73,0,-4.5), size0.6×2.4m. Keep X≥3.43 to protect hero/exit; intentionally narrow cropped edge. Parent transform retained. Old wardrobe/carton disabled, originals retained.
 
-Unity6000.3.8f1: matched960 captures, traversal, clamps/fallback, interaction access, light toggles, blocking and restart passed. Current R10 and owner light/material edits were used unchanged in an isolated project. No standalone build or human audio audition.
+Current owner-selected surface assignments are preserved; R02 materials remain available, not forcibly reassigned. Furniture moves by FootAnchor; source lights remain under Lighting.
 
-Evidence: `output/journalist_home/camera_surface_polish/verification.json`. READY **HOME_SURFACES_02** now uses `Materials/SurfacePolish02/`. Contract scales: floor boards0.30m, lower-wall courses0.2833m; material `_UvTransform` differs deliberately. `_Tint` is preserved once. Source recipe: `output/art/journalist_home_surface_polish01/revision_02/`. Actual warm, white-ambient neutral and original dim views: `output/journalist_home/camera_surface_polish/revision02/`. Three PlayMode checks and saved-scene reopening passed. Existing coral light still oranges R10; no hero/global-grade/furniture replacement. [Source/edit index](../JOURNALIST_HOME_START_HERE.md).
+Unity6000.3.8f1 isolated current-project copy: three PlayMode checks passed (traversal, camera extremes, interactions, panels, endpoint/restart, light toggles, ceiling/alpha/order/contact); saved-scene EditMode reopening passed. No standalone build or primary Editor playthrough claimed. Proof and matched960 frames: `output/journalist_home/foreground01/verification.json`, `after/`. Source/recipe: `output/art/journalist_home_foreground01/`. [Source/edit index](../JOURNALIST_HOME_START_HERE.md).

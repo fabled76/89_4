@@ -1,0 +1,10 @@
+{
+  "status": "READY",
+  "delivery_id": "HOME_FOREGROUND_01",
+  "manifest": "manifest_v01.json",
+  "manifest_sha256": "41b67f02e8ce207a3d983b9b397399125f9175fb9bac67f60015e2ce052499cd",
+  "asset": "sprites/cabinet_edge.png",
+  "contract_sha256": "d003745d7f2f0210e5b34b58e9b06adc93b52c859ffddf6760ad177e1346b1ce",
+  "handoff": "HANDOFF.md",
+  "meaning": "One preferred RIGHT-edge asset registered to programmer slot; offline proof complete, actual Unity import/travel checks pending"
+}

@@ -1,0 +1,56 @@
+{
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "framingSource": "Current saved scene; no Unity Editor window was open at inspection. Do not reset camera.",
+  "capture": "output/journalist_home/foreground01/current960.png",
+  "cleanCapture": "output/journalist_home/foreground01/clean960.png",
+  "cameraPosition": {
+    "x": 0.050000011920928955,
+    "y": 3.299117088317871,
+    "z": -9.781476020812988
+  },
+  "cameraEuler": {
+    "x": 12.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "orthographicSize": 2.0,
+  "viewportWidth": 7.111111164093018,
+  "cameraXLimits": {
+    "x": -0.12444448471069336,
+    "y": 0.12444448471069336
+  },
+  "preferredObject": "ONE cropped near-camera wardrobe/cabinet side at the RIGHT edge. No left counterweight required.",
+  "canvasPixels": {
+    "x": 256,
+    "y": 1024
+  },
+  "pixelsPerUnit": 426.6666564941406,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.0
+  },
+  "worldCanvasSize": {
+    "x": 0.6000000238418579,
+    "y": 2.4000000953674316
+  },
+  "worldFootAnchor": {
+    "x": 3.7300000190734863,
+    "y": 0.0,
+    "z": -4.5
+  },
+  "spriteRotationX": 12.0,
+  "opaqueContourMinimumWorldX": 3.430000066757202,
+  "sortingOrder": 300,
+  "protectedArea": "All foreground alpha stays within the canvas world X>=3.43. Preserve hero path X[-3.08,3.08], silhouette margin0.32m, feet/contact and phone/case/bag/exit. Canvas clips off right and bottom; never move it inward to show the whole object.",
+  "alphaAndColour": "Dark plum/brown, opaque interior, softly feathered contour. Restrained coherent cabinet form; no rectangle, bright rim, transparent fog body or symmetric frame. Supply versioned RGBA PNG, source/mask recipe and READY.",
+  "layering": "Private unlit material; in front of actor/fade, behind overlay UI. Orthographic world anchoring; no fabricated parallax for the tiny current camera range.",
+  "savedSceneSHA256": "bbbfdb20368b2269479b3745b82ac4dac7a55e3239da70f714212d63e48ec31e",
+  "status": "CURRENT_CAPTURE_AND_SLOT_READY_FOR_DESIGNER",
+  "optionalSecondObject": "Not requested: the right-edge cropped wardrobe/cabinet is preferred. Existing carton box is an experiment, not a second art requirement.",
+  "existingWardrobeSource": "Assets/_Game/Art/JournalistHome/wardrobe_background.png",
+  "existingForegroundObjects": [
+    "Foreground/wardrobe_background_0",
+    "Foreground/carton_box"
+  ],
+  "note": "Preferred RIGHT-edge slot supersedes provisional left-side art preparation; preserve source, adapt crop/mirror in a new version if needed."
+}
