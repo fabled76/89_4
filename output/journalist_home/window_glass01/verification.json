@@ -1,0 +1,23 @@
+{
+  "scene_sha256": "a7c8f45ccdc00c3a3032a8c0c2364effb5cfa80310ef1eca24987d134b476408",
+  "unity": "6000.3.8f1",
+  "playmode": "1 passed; saved scene loaded in isolated project",
+  "frames": [
+    "window-glass-before-960.png",
+    "window-glass-after-960.png"
+  ],
+  "primary_editor": "Add Window Glass invoked in loaded JournalistHome, saved without reload; no dirty marker",
+  "limitations": "Static artistic highlight; no scene reflection/refraction; no standalone build tested",
+  "new_scene_blocks": [
+    229743932,
+    229743933,
+    232226125,
+    232226126,
+    232226127,
+    232226128,
+    835377679,
+    835377680,
+    835377681,
+    835377682
+  ]
+}
