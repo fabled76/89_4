@@ -1,0 +1,43 @@
+{
+  "task": "HOME_LIGHTING_V2",
+  "baseline_commit": "f327c93 plus preserved subsequent owner edits",
+  "unity": "6000.3.8f1 / URP17.3.0, existing Universal2D pass/depth/material blend preserved; no renderer/package upgrade",
+  "scene_sha256": "6cbe113ec3cfe84b07589e700c8b63d5e44fd9de5fbd4f95ba76e254a24bd773",
+  "verification": "Actual isolated Unity copy: engine renders, quantitative pixel differences, A/D input traverse, five E interactions/cancel, endpoint/restart, source lifecycle and saved reopening. Not a primary Editor playthrough or standalone build.",
+  "tests": {
+    "play": {
+      "result": "Passed",
+      "total": "2",
+      "passed": "2",
+      "failed": "0",
+      "start-time": "2026-11-21 18:06:31Z"
+    },
+    "reopen": {
+      "result": "Passed",
+      "total": "1",
+      "passed": "1",
+      "failed": "0",
+      "start-time": "2026-11-21 18:09:23Z"
+    }
+  },
+  "field": {
+    "active_lights": 3,
+    "source_samples": 12,
+    "live_boxes": 15,
+    "receivers": 36,
+    "limits": "8 active lights,16 boxes;4 samples per rectangle or soft point/spot. Worst current bound180 ray-box tests per lit fragment; early range/cone/slab exits.",
+    "cost": "lights=3,samples=12,blockers=15,receivers=36; max8lights/16boxes;4samples per soft/rectangle source; CPU Apply mean over100 calls=0.095ms (Editor, not GPU/FPS)"
+  },
+  "preserved": "Camera2.5 and all camera components, R10/controller speed/cadence, postfx, furniture transforms, floor/UV/tints, foreground, contacts, interaction setup. Latest edits to disabled legacy source retained. No new raster art.",
+  "technique": "World-space segment/OBB intersection in task-owned shader, live MeshFilter bounds/transform for each solid wall/header/ceiling. Door/window gaps left open. Rectangle four spatial emitter samples, not enlarged radial light. Spot inner/outer cone follows transform.forward. Coarse desk proxy casts onto flagged floor receiver from Movable_Point only.",
+  "limits": [
+    "Artist-directed light units and four-tap penumbra can show bands; not physical area integration or mobile/GPU performance certification.",
+    "Billboard double-sided facing/optional inherited curvature; no character volume/self-shadow, animated caster or automatic sprite-alpha occluder.",
+    "Mesh bounds must represent ONE solid box segment. Concave meshes need split explicit blockers; closed door sprite needs an explicit leaf blocker if it must block light.",
+    "One coarse desk envelope floor cast proof, not per-leg accurate geometry. Contacts remain independent art-directed support.",
+    "UI in screenshots is temporarily cloned to camera by existing capture helper; owner postfx can fringe screenshot text. Live scene canvases remain Overlay."
+  ],
+  "runtime_commit": "0d41e39",
+  "commit_scope": "Integration stages only V2 scene changes plus required existing V02 receiver leaves/PNG dependencies. Other owner camera/art/lighting edits remain in the working scene, not blanket-staged.",
+  "legacy_shader_sha256": "9873e15d4d88d34d03a97117ebab2397b27e1d6cb898b8d8d03d0104aa9a0d55"
+}

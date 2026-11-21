@@ -1,0 +1,1 @@
+lights=3,samples=12,blockers=15,receivers=36; max8lights/16boxes;4samples per soft/rectangle source; CPU Apply mean over100 calls=0.095ms (Editor, not GPU/FPS)

@@ -2,7 +2,7 @@
 
 Open `Assets/_Game/Scenes/JournalistHome.unity` or **89.4 > Play Current Game**. Opening never regenerates the room. Reopen the saved scene to load this integration; keep any newer unsaved edits first.
 
-Phone → case → packing → exit; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6 review source lights.
+Phone → case → packing → exit; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6/F7 review desk/window/point lights (V2).
 
 Owner controls:
 1. `Actor/PlayerBody`: **Move Speed**, **Walk Animation Speed**. Current R10, movement/cadence and contact shadow preserved.
@@ -20,3 +20,6 @@ Source-policy transition — 2026-11-21, [Art Bible v0.7](../ART_BIBLE.md): new 
 
 
 Contact-shadow fix (2026-11-21): select `Furniture/{Desk,Chair,Bed}_FootAnchor/ContactShadow_Procedural` → **HomeFurnitureContactShadow** → **Opacity**, **Radius**, **Depth Radius**, **Local Floor Offset** (Y0.008). New own materials/quad: `Data/JournalistHome/ContactShadows01/`; existing ContactOval shader. Old PNG SpriteRenderers disabled to prevent doubled shadows. FootAnchor carries the new patch. Latest owner camera is now2.5; current scene and owner foreground/light edits supersede earlier framing snapshots above. One scoped PlayMode test passed, with actual same-position on/off and desk-move captures: `output/journalist_home/contact_shadow01/`. No new image generation or photoasset replacement.
+
+
+Lighting V2 supersedes the old Warm/Neon field: `Lighting/HomeLightingV2` → Ambient/Receivers; Sources → HomeLightSource type, range, angles, extent, shadow softness. F5 desk Spot /F6 window Rectangle /F7 movable Point. Blockers read live solid MeshFilter bounds, preserving structural apertures; Desk_StaticProxy_FloorOnly casts onto flagged floor from Movable_Point only. Legacy fields disabled; original materials/settings retained. Actor/furniture contacts unchanged. Limit8lights/16boxes; current3/15 with12 emitter samples. [Exact add/aim/block/receive/cast and recovery guide](../HOME_LIGHTING_V2_SETUP.md). Actual window/spot/cast/movement frames and scoped PlayMode+reopen proof: `output/journalist_home/lighting_v2/`. Billboard-facing lighting is approximate; no volumetric character/self-shadow. No new art or pipeline upgrade.

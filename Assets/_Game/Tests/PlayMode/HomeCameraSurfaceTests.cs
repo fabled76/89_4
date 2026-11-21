@@ -1,5 +1,6 @@
 using System.Collections;
 using System.IO;
+using System.Linq;
 using DeadAir.Studies;
 using NUnit.Framework;
 using UnityEngine;
@@ -98,6 +99,17 @@ namespace DeadAir.Tests
             }
             InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return new WaitForSeconds(.5f);
             Assert.That(body.position.x, Is.LessThan(3.12f)); Assert.That(actor.Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle));
+            float rightX = body.position.x;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A));
+            for (int i = 0; i < 3; i++)
+            {
+                yield return new WaitForSeconds(.4f);
+                yield return CurrentRouteCapture.Save("camera-traverse-left-" + i.ToString("00"), 960);
+            }
+            Assert.That(body.position.x, Is.LessThan(rightX - .5f), "Actual A input traverses the new lighting in reverse.");
+            var actorVisual = actor.transform.GetComponentsInChildren<SpriteRenderer>().Single(r => r.name == "Visual_StaticIdle_ReplaceWithPinnedClips");
+            Assert.That(actorVisual.transform.localScale.x, Is.LessThan(0), "Left-facing R10 mirrors once.");
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return new WaitForSeconds(.3f);
             Directory.CreateDirectory("TestResults/HomeCamera"); File.WriteAllText("TestResults/HomeCamera/traversal.csv", csv.ToString());
             var interactor = actor.GetComponent<InteractionController>(); var controller = Object.FindFirstObjectByType<PrologueController>();
             foreach (var pair in new[] { (-1.25f, "Telephone_Interaction"), (-.65f, "DeskRadio_Interaction"), (.22f, "CaseFolder_Interaction"), (1.1f, "TravelBag_Interaction"), (2.45f, "Exit_Interaction") })

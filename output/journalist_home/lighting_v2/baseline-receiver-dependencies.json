@@ -1,0 +1,34 @@
+{
+  "purpose": "Required pre-existing receiver dependencies only; no new art generated, recoloured or imported from a designer-in-progress batch.",
+  "category": "Existing V02 legacy dependencies; exact per-file categories below. No asset is reclassified as photographic by shader processing.",
+  "files": [
+    {
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/cabinet.png",
+      "sha256": "d7e7697a7255a874041b332fb7dd6910fe81bb7969c66a0a3797a5985785288d",
+      "source_category": "GENERATED",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION",
+      "reason": "Runtime matches generated export hash."
+    },
+    {
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/curtains.png",
+      "sha256": "f0cfd4024af4a5f90bb4402e34b7b084d4977cd0315cd283ee1be1939d26bfa1",
+      "source_category": "GENERATED",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION",
+      "reason": "Runtime matches generated export hash."
+    },
+    {
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/door.png",
+      "sha256": "7423ff949f506631ab70c89e5485f5bd0d975fa63367533f42cac289b11c2589",
+      "source_category": "GENERATED",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION",
+      "reason": "Runtime matches generated export hash."
+    },
+    {
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/window.png",
+      "sha256": "2dcbb23e17d91c834a060a70542201ec9fed46d5a01a8637a5fdd545a3d8ffcc",
+      "source_category": "GENERATED",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION",
+      "reason": "Runtime matches generated export hash."
+    }
+  ]
+}
