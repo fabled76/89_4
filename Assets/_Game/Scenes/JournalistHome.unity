@@ -7798,7 +7798,7 @@ GameObject:
   - component: {fileID: 813224251}
   - component: {fileID: 813224250}
   m_Layer: 0
-  m_Name: Desk_StaticProxy_FloorOnly
+  m_Name: Desk_Tabletop_Blocker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7844,11 +7844,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  volume: 0
   geometry: {fileID: 0}
-  localCentre: {x: 0, y: 0.45, z: 0}
-  localSize: {x: 1.35, y: 0.84, z: 0.42}
-  floorShadowOnly: 1
-  onlySource: {fileID: 801571072}
+  localCentre: {x: 0, y: 0.82, z: 0}
+  localSize: {x: 1.35, y: 0.1, z: 0.9}
+  floorShadowOnly: 0
+  onlySource: {fileID: 0}
+  ignoreReceiver: {fileID: 337430649}
+  ownSurfaceBandDepth: 0.2
+  shadowOpacity: 1
+  maximumFloorReach: 0
 --- !u!1 &816048988
 GameObject:
   m_ObjectHideFlags: 0

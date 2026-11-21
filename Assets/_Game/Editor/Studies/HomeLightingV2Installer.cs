@@ -55,13 +55,14 @@ namespace DeadAir.Editor.Studies
                 }
             }
             field.receivers = receivers.ToArray();
-            var caster = new GameObject("Desk_StaticProxy_FloorOnly").AddComponent<HomeLightBlocker>();
+            var caster = new GameObject("Desk_Tabletop_Blocker").AddComponent<HomeLightBlocker>();
             caster.transform.SetParent(blockers,false);
-            // A disclosed coarse table envelope, not detailed 3D furniture. Its floor projection follows one source.
-            caster.geometry = null; caster.floorShadowOnly = true; caster.onlySource = point;
-            caster.localSize = new Vector3(1.35f,.84f,.42f);
+            // One thin tabletop proxy, not a solid volume filling the open space between legs.
+            caster.geometry = null; caster.floorShadowOnly = false;
+            caster.localSize = new Vector3(1.35f,.10f,.90f);
             var anchor = GameObject.Find("Furniture/Desk_FootAnchor").transform;
-            caster.transform.SetParent(anchor,false); caster.localCentre = new Vector3(0,.45f,0);
+            caster.transform.SetParent(anchor,false); caster.localCentre = new Vector3(0,.82f,0);
+            caster.ignoreReceiver = anchor.Find("Visual").GetComponent<Renderer>();
             // Keep proxy discovery under Blockers while following the anchor through an explicit live reference.
             var follower = caster.gameObject.AddComponent<HomeShadowProxyAnchor>(); follower.anchor = anchor;
             caster.transform.SetParent(blockers,true); follower.Apply();

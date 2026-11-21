@@ -21,6 +21,7 @@ namespace DeadAir
         private readonly Matrix4x4[] inverseBoxes = new Matrix4x4[MaxBlockers];
         private readonly Vector4[] blockerInfo = new Vector4[MaxBlockers];
         private readonly Vector4[] blockerLimits = new Vector4[MaxBlockers];
+        private readonly Vector4[] blockerOwnSurface = new Vector4[MaxBlockers];
         private MaterialPropertyBlock properties;
         private bool warned;
         private void OnEnable() => Apply();
@@ -60,9 +61,16 @@ namespace DeadAir
                 if (ActiveBlockerCount == MaxBlockers) { OverCapacity = true; break; }
                 var volume = blocker.UnitToWorld;
                 inverseBoxes[ActiveBlockerCount] = volume.inverse;
-                blockerInfo[ActiveBlockerCount] = new Vector4(blocker.floorShadowOnly ? 1 : 0, sourceIndex, (float)blocker.volume, 0);
+                int ignoredReceiver = 0;
+                if (blocker.ignoreReceiver != null && receivers != null)
+                    for (int r = 0; r < receivers.Length; r++)
+                        if (receivers[r] != null && receivers[r].Target == blocker.ignoreReceiver) { ignoredReceiver = r + 1; break; }
+                blockerInfo[ActiveBlockerCount] = new Vector4(blocker.floorShadowOnly ? 1 : 0, sourceIndex, (float)blocker.volume, ignoredReceiver);
                 var foot = volume.MultiplyPoint3x4(new Vector3(0, -.5f, 0));
                 blockerLimits[ActiveBlockerCount] = new Vector4(foot.x, foot.z, Mathf.Max(0, blocker.maximumFloorReach), Mathf.Clamp01(blocker.shadowOpacity));
+                var up = ((Vector3)volume.GetColumn(1)).normalized;
+                var top = volume.MultiplyPoint3x4(new Vector3(0, .5f, 0));
+                blockerOwnSurface[ActiveBlockerCount] = new Vector4(up.x, up.y, up.z, Vector3.Dot(top, up) - Mathf.Max(0, blocker.ownSurfaceBandDepth));
                 ActiveBlockerCount++;
             }
             if (OverCapacity && !warned) Debug.LogWarning("Home lighting capacity exceeded: first8 lights/16 blockers only. Split or reduce the scene.", this);
@@ -74,8 +82,10 @@ namespace DeadAir
             if (receivers == null) return;
             if (properties == null) properties = new MaterialPropertyBlock();
             Color rgb = ambientColor.linear;
+            int receiverIndex = 0;
             foreach (var receiver in receivers)
             {
+                receiverIndex++;
                 if (receiver == null || receiver.Target == null) continue;
                 var target = receiver.Target; target.GetPropertyBlock(properties);
                 properties.SetVector("_HomeAmbient", new Vector4(rgb.r * ambient, rgb.g * ambient, rgb.b * ambient, 0));
@@ -83,12 +93,14 @@ namespace DeadAir
                 properties.SetFloat("_HomeBlockerCount", receiver.receivesShadows ? blockerCount : 0);
                 properties.SetFloat("_HomeUnlit", receiver.isActiveAndEnabled && receiver.receivesLight ? 0 : 1);
                 properties.SetFloat("_HomeFloor", receiver.floorReceiver ? 1 : 0);
+                properties.SetFloat("_HomeReceiverIndex", receiverIndex);
                 var sprite = target as SpriteRenderer;
                 properties.SetVector("_LabSpriteFlip", new Vector4(sprite != null && sprite.flipX ? -1 : 1, sprite != null && sprite.flipY ? -1 : 1, 0, 0));
                 properties.SetVectorArray("_HomePositions", positions); properties.SetVectorArray("_HomeColors", colors);
                 properties.SetVectorArray("_HomeDirections", directions); properties.SetVectorArray("_HomeRights", rights); properties.SetVectorArray("_HomeUps", ups); properties.SetVectorArray("_HomeSettings", settings);
                 properties.SetMatrixArray("_HomeInverseBoxes", inverseBoxes); properties.SetVectorArray("_HomeBlockerInfo", blockerInfo);
                 properties.SetVectorArray("_HomeBlockerLimits", blockerLimits);
+                properties.SetVectorArray("_HomeBlockerOwnSurface", blockerOwnSurface);
                 target.SetPropertyBlock(properties);
             }
         }

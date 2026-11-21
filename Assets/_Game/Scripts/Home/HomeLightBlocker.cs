@@ -14,6 +14,10 @@ namespace DeadAir
         public bool floorShadowOnly;
         [Tooltip("Optional single source for this prop proxy. Null blocks every source.")]
         public HomeLightSource onlySource;
+        [Tooltip("Own billboard whose upper surface band is exempt from false self-shadow. Lower parts and other receivers still get occlusion.")]
+        public Renderer ignoreReceiver;
+        [Min(0), Tooltip("Metres below proxy top exempted on its own billboard; keep this band around the painted tabletop, not the legs.")]
+        public float ownSurfaceBandDepth = .2f;
         [Range(0, 1)] public float shadowOpacity = 1;
         [Min(0), Tooltip("Floor shadow reach from volume foot in metres; zero is unlimited. Final quarter fades out.")]
         public float maximumFloorReach;

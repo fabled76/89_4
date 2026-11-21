@@ -66,7 +66,7 @@ namespace DeadAir.Tests
             Assert.That(Difference("lighting-v2-spot-left","lighting-v2-spot-right"),Is.GreaterThan(.05f),"Rotating the spot must move the beam.");
             spot.transform.rotation=originalRotation;spot.isOn=false;
             var point=lights.Single(l=>l.shape==HomeLightSource.Shape.Point);point.isOn=true;
-            var caster=blockers.Single(b=>b.floorShadowOnly && b.onlySource==point); caster.enabled=false;field.Apply();
+            var caster=field.blockerRoot.Find("Desk_Tabletop_Blocker").GetComponent<HomeLightBlocker>(); caster.enabled=false;field.Apply();
             yield return CurrentRouteCapture.Save("lighting-v2-cast-off",960);
             caster.enabled=true;field.Apply();yield return CurrentRouteCapture.Save("lighting-v2-cast-on",960);
             Assert.That(Difference("lighting-v2-cast-off","lighting-v2-cast-on"),Is.GreaterThan(.001f),"The selected prop must cast an actual source-dependent shadow.");

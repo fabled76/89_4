@@ -38,11 +38,12 @@ Shader "DeadAir/Home/LightingV2"
             CBUFFER_END
             // Per-renderer data: no global field, old Warm/Neon contribution or screen-space mask.
             float4 _HomeAmbient;
-            float _HomeLightCount, _HomeBlockerCount, _HomeUnlit, _HomeFloor;
+            float _HomeLightCount, _HomeBlockerCount, _HomeUnlit, _HomeFloor, _HomeReceiverIndex;
             float4 _HomePositions[8], _HomeColors[8], _HomeDirections[8], _HomeRights[8], _HomeUps[8], _HomeSettings[8];
             float4x4 _HomeInverseBoxes[16];
             float4 _HomeBlockerInfo[16];
             float4 _HomeBlockerLimits[16];
+            float4 _HomeBlockerOwnSurface[16];
             float4 _LabSpriteFlip;
             struct A { float3 positionOS:POSITION; float3 normal:NORMAL; float2 uv:TEXCOORD0; half4 color:COLOR; UNITY_VERTEX_INPUT_INSTANCE_ID };
             struct V { float4 positionCS:SV_POSITION; float3 world:TEXCOORD0; float2 uv:TEXCOORD1; float3 normal:TEXCOORD2; float3 right:TEXCOORD3; float3 up:TEXCOORD4; half4 tint:COLOR; };
@@ -67,6 +68,8 @@ Shader "DeadAir/Home/LightingV2"
                 float visibility = 1;
                 [loop] for (int j = 0; j < (int)_HomeBlockerCount; j++)
                 {
+                    if (_HomeBlockerInfo[j].w > 0 && abs(_HomeBlockerInfo[j].w - _HomeReceiverIndex) < .1)
+                        if (dot(receiver,_HomeBlockerOwnSurface[j].xyz) >= _HomeBlockerOwnSurface[j].w) continue;
                     if (_HomeBlockerInfo[j].x > .5 && _HomeFloor < .5) continue;
                     if (_HomeBlockerInfo[j].y >= 0 && abs(_HomeBlockerInfo[j].y - lightIndex) > .1) continue;
                     float3 origin = mul(_HomeInverseBoxes[j], float4(source, 1)).xyz;

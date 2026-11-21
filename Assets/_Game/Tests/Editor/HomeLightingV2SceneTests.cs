@@ -28,7 +28,9 @@ namespace DeadAir.Tests
                 Assert.That(receiver.transform.IsChildOf(GameObject.Find("Foreground").transform),Is.False);
             }
             foreach(var blocker in field.blockerRoot.GetComponentsInChildren<HomeLightBlocker>())
-                Assert.That(blocker.geometry!=null || (blocker.floorShadowOnly && (blocker.onlySource!=null || (blocker.volume==HomeLightBlocker.Volume.Ellipsoid && blocker.GetComponent<HomeShadowProxyAnchor>()!=null))),Is.True,blocker.name);
+                Assert.That(blocker.geometry!=null || blocker.GetComponent<HomeShadowProxyAnchor>()!=null,Is.True,blocker.name);
+            var tabletop=field.blockerRoot.Find("Desk_Tabletop_Blocker").GetComponent<HomeLightBlocker>();
+            Assert.That(tabletop.onlySource,Is.Null);Assert.That(tabletop.floorShadowOnly,Is.False);Assert.That(tabletop.ignoreReceiver,Is.Not.Null);
             Assert.That(Object.FindObjectsByType<Canvas>(FindObjectsSortMode.None).All(c=>c.renderMode==RenderMode.ScreenSpaceOverlay),Is.True);
         }
     }
