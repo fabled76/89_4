@@ -42,6 +42,7 @@ Shader "DeadAir/Home/LightingV2"
             float4 _HomePositions[8], _HomeColors[8], _HomeDirections[8], _HomeRights[8], _HomeUps[8], _HomeSettings[8];
             float4x4 _HomeInverseBoxes[16];
             float4 _HomeBlockerInfo[16];
+            float4 _HomeBlockerLimits[16];
             float4 _LabSpriteFlip;
             struct A { float3 positionOS:POSITION; float3 normal:NORMAL; float2 uv:TEXCOORD0; half4 color:COLOR; UNITY_VERTEX_INPUT_INSTANCE_ID };
             struct V { float4 positionCS:SV_POSITION; float3 world:TEXCOORD0; float2 uv:TEXCOORD1; float3 normal:TEXCOORD2; float3 right:TEXCOORD3; float3 up:TEXCOORD4; half4 tint:COLOR; };
@@ -63,6 +64,7 @@ Shader "DeadAir/Home/LightingV2"
             }
             float Visibility(float3 source, float3 receiver, int lightIndex)
             {
+                float visibility = 1;
                 [loop] for (int j = 0; j < (int)_HomeBlockerCount; j++)
                 {
                     if (_HomeBlockerInfo[j].x > .5 && _HomeFloor < .5) continue;
@@ -70,18 +72,38 @@ Shader "DeadAir/Home/LightingV2"
                     float3 origin = mul(_HomeInverseBoxes[j], float4(source, 1)).xyz;
                     float3 endpoint = mul(_HomeInverseBoxes[j], float4(receiver, 1)).xyz;
                     float3 delta = endpoint - origin;
-                    // Parallel rays outside a slab cannot intersect it. Finite safe divisor avoids 0*INF.
-                    if (any((abs(delta) < .000001) & (abs(origin) > .5))) continue;
-                    float3 safeDelta = float3(delta.x >= 0 ? max(delta.x,.000001) : min(delta.x,-.000001),
-                        delta.y >= 0 ? max(delta.y,.000001) : min(delta.y,-.000001),
-                        delta.z >= 0 ? max(delta.z,.000001) : min(delta.z,-.000001));
-                    float3 first = (-.5 - origin) / safeDelta, last = (.5 - origin) / safeDelta;
-                    float3 lo = min(first,last), hi = max(first,last);
-                    float enter = max(lo.x, max(lo.y,lo.z)), exit = min(hi.x,min(hi.y,hi.z));
-                    // Bias only near the receiver; the receiver's own boundary must not shadow itself.
-                    if (exit > max(enter,.0001) && enter < .998 && exit > .0001) return 0;
+                    if (_HomeBlockerInfo[j].z > .5)
+                    {
+                        float a = dot(delta,delta), b = dot(origin,delta), c = dot(origin,origin) - .25;
+                        float discriminant = b*b - a*c;
+                        if (discriminant < 0 || a < .000001) continue;
+                        float root = sqrt(discriminant);
+                        float enter = (-b-root)/a, exit = (-b+root)/a;
+                        if (exit <= max(enter,.0001) || enter >= .998 || exit <= .0001) continue;
+                    }
+                    else
+                    {
+                        // Parallel rays outside a slab cannot intersect it. Finite safe divisor avoids 0*INF.
+                        if (any((abs(delta) < .000001) & (abs(origin) > .5))) continue;
+                        float3 safeDelta = float3(delta.x >= 0 ? max(delta.x,.000001) : min(delta.x,-.000001),
+                            delta.y >= 0 ? max(delta.y,.000001) : min(delta.y,-.000001),
+                            delta.z >= 0 ? max(delta.z,.000001) : min(delta.z,-.000001));
+                        float3 first = (-.5 - origin) / safeDelta, last = (.5 - origin) / safeDelta;
+                        float3 lo = min(first,last), hi = max(first,last);
+                        float enter = max(lo.x, max(lo.y,lo.z)), exit = min(hi.x,min(hi.y,hi.z));
+                        // Bias only near the receiver; the receiver's own boundary must not shadow itself.
+                        if (!(exit > max(enter,.0001) && enter < .998 && exit > .0001)) continue;
+                    }
+                    float amount = _HomeBlockerLimits[j].w;
+                    if (_HomeBlockerInfo[j].x > .5 && _HomeBlockerLimits[j].z > 0)
+                    {
+                        float reach = _HomeBlockerLimits[j].z;
+                        amount *= 1 - smoothstep(reach*.75,reach,distance(receiver.xz,_HomeBlockerLimits[j].xy));
+                    }
+                    visibility *= 1 - amount;
+                    if (visibility < .001) return 0;
                 }
-                return 1;
+                return visibility;
             }
             float3 LocalLight(float3 p, float3 n, int i)
             {

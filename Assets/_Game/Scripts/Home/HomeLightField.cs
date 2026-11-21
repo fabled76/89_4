@@ -20,6 +20,7 @@ namespace DeadAir
         private readonly Vector4[] positions = new Vector4[MaxLights], colors = new Vector4[MaxLights], directions = new Vector4[MaxLights], rights = new Vector4[MaxLights], ups = new Vector4[MaxLights], settings = new Vector4[MaxLights];
         private readonly Matrix4x4[] inverseBoxes = new Matrix4x4[MaxBlockers];
         private readonly Vector4[] blockerInfo = new Vector4[MaxBlockers];
+        private readonly Vector4[] blockerLimits = new Vector4[MaxBlockers];
         private MaterialPropertyBlock properties;
         private bool warned;
         private void OnEnable() => Apply();
@@ -57,8 +58,11 @@ namespace DeadAir
                 int sourceIndex = blocker.onlySource != null ? sources.IndexOf(blocker.onlySource) : -1;
                 if (blocker.onlySource != null && (sourceIndex < 0 || sourceIndex >= ActiveLightCount)) continue;
                 if (ActiveBlockerCount == MaxBlockers) { OverCapacity = true; break; }
-                inverseBoxes[ActiveBlockerCount] = blocker.UnitToWorld.inverse;
-                blockerInfo[ActiveBlockerCount] = new Vector4(blocker.floorShadowOnly ? 1 : 0, sourceIndex, 0, 0);
+                var volume = blocker.UnitToWorld;
+                inverseBoxes[ActiveBlockerCount] = volume.inverse;
+                blockerInfo[ActiveBlockerCount] = new Vector4(blocker.floorShadowOnly ? 1 : 0, sourceIndex, (float)blocker.volume, 0);
+                var foot = volume.MultiplyPoint3x4(new Vector3(0, -.5f, 0));
+                blockerLimits[ActiveBlockerCount] = new Vector4(foot.x, foot.z, Mathf.Max(0, blocker.maximumFloorReach), Mathf.Clamp01(blocker.shadowOpacity));
                 ActiveBlockerCount++;
             }
             if (OverCapacity && !warned) Debug.LogWarning("Home lighting capacity exceeded: first8 lights/16 blockers only. Split or reduce the scene.", this);
@@ -84,6 +88,7 @@ namespace DeadAir
                 properties.SetVectorArray("_HomePositions", positions); properties.SetVectorArray("_HomeColors", colors);
                 properties.SetVectorArray("_HomeDirections", directions); properties.SetVectorArray("_HomeRights", rights); properties.SetVectorArray("_HomeUps", ups); properties.SetVectorArray("_HomeSettings", settings);
                 properties.SetMatrixArray("_HomeInverseBoxes", inverseBoxes); properties.SetVectorArray("_HomeBlockerInfo", blockerInfo);
+                properties.SetVectorArray("_HomeBlockerLimits", blockerLimits);
                 target.SetPropertyBlock(properties);
             }
         }

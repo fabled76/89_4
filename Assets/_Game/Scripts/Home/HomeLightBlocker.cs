@@ -5,13 +5,18 @@ namespace DeadAir
     [ExecuteAlways]
     public sealed class HomeLightBlocker : MonoBehaviour
     {
-        [Tooltip("Live mesh bounds/transform of ONE solid architectural segment. Leave null for a manual proxy box. Never span an opening.")]
+        public enum Volume { Box, Ellipsoid }
+        public Volume volume;
+        [Tooltip("Live mesh bounds/transform of ONE solid architectural segment. Leave null for a manual proxy volume. Never span an opening.")]
         public MeshFilter geometry;
         public Vector3 localCentre = Vector3.zero;
         public Vector3 localSize = Vector3.one;
         public bool floorShadowOnly;
         [Tooltip("Optional single source for this prop proxy. Null blocks every source.")]
         public HomeLightSource onlySource;
+        [Range(0, 1)] public float shadowOpacity = 1;
+        [Min(0), Tooltip("Floor shadow reach from volume foot in metres; zero is unlimited. Final quarter fades out.")]
+        public float maximumFloorReach;
 
         public Matrix4x4 UnitToWorld
         {
@@ -27,7 +32,9 @@ namespace DeadAir
         {
             var old = Gizmos.matrix; Gizmos.matrix = UnitToWorld;
             Gizmos.color = floorShadowOnly ? Color.yellow : Color.cyan;
-            Gizmos.DrawWireCube(Vector3.zero, Vector3.one); Gizmos.matrix = old;
+            if (volume == Volume.Ellipsoid) Gizmos.DrawWireSphere(Vector3.zero, .5f);
+            else Gizmos.DrawWireCube(Vector3.zero, Vector3.one);
+            Gizmos.matrix = old;
         }
     }
 }
