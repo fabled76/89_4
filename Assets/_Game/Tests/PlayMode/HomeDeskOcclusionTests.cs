@@ -41,7 +41,7 @@ namespace DeadAir.Tests
             field.Apply();yield return CurrentRouteCapture.Save("desk-spot-fixed-down",960);
             var properties=new MaterialPropertyBlock();ownRenderer.GetPropertyBlock(properties);
             float index=properties.GetFloat("_HomeReceiverIndex");Assert.That(index,Is.GreaterThan(0));
-            Assert.That(properties.GetVectorArray("_HomeBlockerInfo").Any(b=>Mathf.Abs(b.w-index)<.1f),Is.True,"Own billboard has an explicit exemption, not a global shadow disable.");
+            Assert.That(properties.GetVectorArray("_HomeOcclusionMetadata").Any(b=>Mathf.Abs(b.w-index)<.1f),Is.True,"Own billboard has an explicit exemption, not a global shadow disable.");
             // Other receivers still evaluate the tabletop blocker; the same moving FootAnchor carries it.
             var follower=tabletop.GetComponent<HomeShadowProxyAnchor>();var initial=follower.anchor.position;
             follower.anchor.position+=Vector3.right*.2f;follower.Apply();

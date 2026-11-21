@@ -29,7 +29,7 @@ namespace DeadAir.Tests
             var proxy=field.blockerRoot.Find("Character_DynamicFloorShadow").GetComponent<HomeLightBlocker>();
             var follower=proxy.GetComponent<HomeShadowProxyAnchor>();follower.Apply();field.Apply();
             Assert.That(proxy.volume,Is.EqualTo(HomeLightBlocker.Volume.Ellipsoid));Assert.That(proxy.floorShadowOnly,Is.True);
-            Assert.That(proxy.onlySource,Is.Null);Assert.That(field.ActiveBlockerCount,Is.EqualTo(16));Assert.That(field.OverCapacity,Is.False);
+            Assert.That(proxy.onlySource,Is.Null);Assert.That(field.ActiveBlockerCount,Is.InRange(16,HomeLightField.MaxBlockers));Assert.That(field.OverCapacity,Is.False);
             Assert.That(Object.FindObjectsByType<DeadAir.Studies.LabContactOval>(FindObjectsSortMode.None).Length,Is.EqualTo(1));
             Assert.That(Object.FindObjectsByType<HomeFurnitureContactShadow>(FindObjectsSortMode.None).Length,Is.EqualTo(3));
             var lights=field.sourceRoot.GetComponentsInChildren<HomeLightSource>();
@@ -50,7 +50,7 @@ namespace DeadAir.Tests
             Assert.That(proxy.GetComponent<Renderer>(),Is.Null,"Hidden analytic volume, not a visible second character.");
             Directory.CreateDirectory("TestResults/HomeCharacterShadow");
             var foot=Camera.main.WorldToViewportPoint(follower.anchor.position);
-            File.WriteAllText("TestResults/HomeCharacterShadow/knobs.txt",$"Opacity={proxy.shadowOpacity},reach={proxy.maximumFloorReach},volume={proxy.localSize}; foot after0.5m move viewport={foot}; default max16blocks; original actor/furniture contacts retained.");
+            File.WriteAllText("TestResults/HomeCharacterShadow/knobs.txt",$"Opacity={proxy.shadowOpacity},reach={proxy.maximumFloorReach},volume={proxy.localSize}; foot after0.5m move viewport={foot}; max{HomeLightField.MaxBlockers}blocks; original actor/furniture contacts retained.");
             LogAssert.NoUnexpectedReceived();
         }
     }

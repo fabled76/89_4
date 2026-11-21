@@ -1,0 +1,55 @@
+{
+  "task": "Home blocker capacity32",
+  "unity": "6000.3.8f1",
+  "limits": {
+    "old_blockers": 16,
+    "new_blockers": 32,
+    "lights_unchanged": 8
+  },
+  "scene": "No primary scene edits or duplicate divider. Saved snapshot had16; actual owner unsaved divider not available from files, so a temporary centre-window box tested in the32nd slot.",
+  "main_scene_byte_unchanged_since_start": true,
+  "main_scene_sha256": "48bd66914fee74b34c8eb0a93c716511d0321d74f88f9d76495730947d6e82b0",
+  "tests": {
+    "play": {
+      "result": "Passed",
+      "total": "3",
+      "passed": "3",
+      "failed": "0",
+      "start-time": "2026-11-21 19:07:54Z"
+    },
+    "reopen": {
+      "result": "Passed",
+      "total": "1",
+      "passed": "1",
+      "failed": "0",
+      "start-time": "2026-11-21 19:10:33Z"
+    }
+  },
+  "proof": "Fill31 slots with saved blockers plus harmless far-away test volumes;32nd thin window divider changes actual Unity render;33rd warns; disable/remove restores capacity. Legacy16-array keys injected into a live renderer, new32-slot upload and unrelated float preserved. Desk and character shadow regressions passed; saved scene reopening passed.",
+  "temporary_divider": {
+    "position": [
+      -0.2,
+      1.775,
+      1.6
+    ],
+    "size": [
+      0.14,
+      1.15,
+      0.22
+    ],
+    "saved": false
+  },
+  "render_check": {
+    "region_xyxy": [
+      80,
+      100,
+      880,
+      440
+    ],
+    "signed_mean_RGB_darkening_with32nd_blocker": 1.242265931372549,
+    "threshold_pass": 0.1
+  },
+  "cost": "GPU loop uses active count only: one added divider adds one intersection candidate per emitter sample (current12 samples \u2192 bound204 at17 versus192 at16). Buffer capacity larger; no GPU/mobile FPS certification.",
+  "migration": "Fresh private HomeOcclusion array keys avoid Unity MaterialPropertyBlock first-length cap without clearing unrelated values. Official reference linked in lighting guide.",
+  "verification_limit": "Actual isolated Unity copy; primary Editor unsaved placement and standalone build not validated."
+}

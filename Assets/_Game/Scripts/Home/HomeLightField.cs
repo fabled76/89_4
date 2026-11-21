@@ -6,7 +6,7 @@ namespace DeadAir
     [ExecuteAlways, DefaultExecutionOrder(100)]
     public sealed class HomeLightField : MonoBehaviour
     {
-        public const int MaxLights = 8, MaxBlockers = 16;
+        public const int MaxLights = 8, MaxBlockers = 32;
         [ColorUsage(false)] public Color ambientColor = Color.white;
         [Range(0, 2)] public float ambient = .22f;
         public Transform sourceRoot, blockerRoot;
@@ -27,6 +27,12 @@ namespace DeadAir
         private void OnEnable() => Apply();
         private void LateUpdate() => Apply();
         private void OnDisable() => WriteReceivers(0, 0);
+        [ContextMenu("Log Lighting Capacity")]
+        private void LogLightingCapacity()
+        {
+            Apply();
+            Debug.Log($"Home lighting: {ActiveLightCount}/{MaxLights} lights, {ActiveBlockerCount}/{MaxBlockers} blockers evaluated; overflow={OverCapacity}.", this);
+        }
 
         public void Apply()
         {
@@ -73,7 +79,7 @@ namespace DeadAir
                 blockerOwnSurface[ActiveBlockerCount] = new Vector4(up.x, up.y, up.z, Vector3.Dot(top, up) - Mathf.Max(0, blocker.ownSurfaceBandDepth));
                 ActiveBlockerCount++;
             }
-            if (OverCapacity && !warned) Debug.LogWarning("Home lighting capacity exceeded: first8 lights/16 blockers only. Split or reduce the scene.", this);
+            if (OverCapacity && !warned) Debug.LogWarning($"Home lighting capacity exceeded: up to {MaxLights} active lights/{MaxBlockers} blockers are evaluated. Disable or consolidate excess volumes.", this);
             warned = OverCapacity;
             WriteReceivers(ActiveLightCount, ActiveBlockerCount);
         }
@@ -98,9 +104,10 @@ namespace DeadAir
                 properties.SetVector("_LabSpriteFlip", new Vector4(sprite != null && sprite.flipX ? -1 : 1, sprite != null && sprite.flipY ? -1 : 1, 0, 0));
                 properties.SetVectorArray("_HomePositions", positions); properties.SetVectorArray("_HomeColors", colors);
                 properties.SetVectorArray("_HomeDirections", directions); properties.SetVectorArray("_HomeRights", rights); properties.SetVectorArray("_HomeUps", ups); properties.SetVectorArray("_HomeSettings", settings);
-                properties.SetMatrixArray("_HomeInverseBoxes", inverseBoxes); properties.SetVectorArray("_HomeBlockerInfo", blockerInfo);
-                properties.SetVectorArray("_HomeBlockerLimits", blockerLimits);
-                properties.SetVectorArray("_HomeBlockerOwnSurface", blockerOwnSurface);
+                // Fresh keys avoid inheriting a fixed16-element MPB array across an Editor reload.
+                properties.SetMatrixArray("_HomeOcclusionWorldToUnit", inverseBoxes); properties.SetVectorArray("_HomeOcclusionMetadata", blockerInfo);
+                properties.SetVectorArray("_HomeOcclusionLimits", blockerLimits);
+                properties.SetVectorArray("_HomeOcclusionSelfSurface", blockerOwnSurface);
                 target.SetPropertyBlock(properties);
             }
         }

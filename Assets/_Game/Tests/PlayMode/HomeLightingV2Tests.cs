@@ -92,7 +92,7 @@ namespace DeadAir.Tests
             camera.transform.position=cameraPosition;follow.enabled=true;
             Directory.CreateDirectory("TestResults/HomeLightingV2");
             var timer=System.Diagnostics.Stopwatch.StartNew(); for(int i=0;i<100;i++)field.Apply();timer.Stop();
-            File.WriteAllText("TestResults/HomeLightingV2/counts.txt",$"lights={field.ActiveLightCount},samples={field.SourceSampleCount},blockers={field.ActiveBlockerCount},receivers={field.receivers.Length}; max8lights/16boxes;4samples per soft/rectangle source; CPU Apply mean over100 calls={timer.Elapsed.TotalMilliseconds/100:0.000}ms (Editor, not GPU/FPS)");
+            File.WriteAllText("TestResults/HomeLightingV2/counts.txt",$"lights={field.ActiveLightCount},samples={field.SourceSampleCount},blockers={field.ActiveBlockerCount},receivers={field.receivers.Length}; max{HomeLightField.MaxLights}lights/{HomeLightField.MaxBlockers}blockers;4samples per soft/rectangle source; CPU Apply mean over100 calls={timer.Elapsed.TotalMilliseconds/100:0.000}ms (Editor, not GPU/FPS)");
             LogAssert.NoUnexpectedReceived();
         }
         static float Difference(string first,string second)

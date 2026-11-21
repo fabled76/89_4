@@ -40,10 +40,11 @@ Shader "DeadAir/Home/LightingV2"
             float4 _HomeAmbient;
             float _HomeLightCount, _HomeBlockerCount, _HomeUnlit, _HomeFloor, _HomeReceiverIndex;
             float4 _HomePositions[8], _HomeColors[8], _HomeDirections[8], _HomeRights[8], _HomeUps[8], _HomeSettings[8];
-            float4x4 _HomeInverseBoxes[16];
-            float4 _HomeBlockerInfo[16];
-            float4 _HomeBlockerLimits[16];
-            float4 _HomeBlockerOwnSurface[16];
+            #define HOME_MAX_BLOCKERS 32
+            float4x4 _HomeOcclusionWorldToUnit[HOME_MAX_BLOCKERS];
+            float4 _HomeOcclusionMetadata[HOME_MAX_BLOCKERS];
+            float4 _HomeOcclusionLimits[HOME_MAX_BLOCKERS];
+            float4 _HomeOcclusionSelfSurface[HOME_MAX_BLOCKERS];
             float4 _LabSpriteFlip;
             struct A { float3 positionOS:POSITION; float3 normal:NORMAL; float2 uv:TEXCOORD0; half4 color:COLOR; UNITY_VERTEX_INPUT_INSTANCE_ID };
             struct V { float4 positionCS:SV_POSITION; float3 world:TEXCOORD0; float2 uv:TEXCOORD1; float3 normal:TEXCOORD2; float3 right:TEXCOORD3; float3 up:TEXCOORD4; half4 tint:COLOR; };
@@ -68,14 +69,14 @@ Shader "DeadAir/Home/LightingV2"
                 float visibility = 1;
                 [loop] for (int j = 0; j < (int)_HomeBlockerCount; j++)
                 {
-                    if (_HomeBlockerInfo[j].w > 0 && abs(_HomeBlockerInfo[j].w - _HomeReceiverIndex) < .1)
-                        if (dot(receiver,_HomeBlockerOwnSurface[j].xyz) >= _HomeBlockerOwnSurface[j].w) continue;
-                    if (_HomeBlockerInfo[j].x > .5 && _HomeFloor < .5) continue;
-                    if (_HomeBlockerInfo[j].y >= 0 && abs(_HomeBlockerInfo[j].y - lightIndex) > .1) continue;
-                    float3 origin = mul(_HomeInverseBoxes[j], float4(source, 1)).xyz;
-                    float3 endpoint = mul(_HomeInverseBoxes[j], float4(receiver, 1)).xyz;
+                    if (_HomeOcclusionMetadata[j].w > 0 && abs(_HomeOcclusionMetadata[j].w - _HomeReceiverIndex) < .1)
+                        if (dot(receiver,_HomeOcclusionSelfSurface[j].xyz) >= _HomeOcclusionSelfSurface[j].w) continue;
+                    if (_HomeOcclusionMetadata[j].x > .5 && _HomeFloor < .5) continue;
+                    if (_HomeOcclusionMetadata[j].y >= 0 && abs(_HomeOcclusionMetadata[j].y - lightIndex) > .1) continue;
+                    float3 origin = mul(_HomeOcclusionWorldToUnit[j], float4(source, 1)).xyz;
+                    float3 endpoint = mul(_HomeOcclusionWorldToUnit[j], float4(receiver, 1)).xyz;
                     float3 delta = endpoint - origin;
-                    if (_HomeBlockerInfo[j].z > .5)
+                    if (_HomeOcclusionMetadata[j].z > .5)
                     {
                         float a = dot(delta,delta), b = dot(origin,delta), c = dot(origin,origin) - .25;
                         float discriminant = b*b - a*c;
@@ -97,11 +98,11 @@ Shader "DeadAir/Home/LightingV2"
                         // Bias only near the receiver; the receiver's own boundary must not shadow itself.
                         if (!(exit > max(enter,.0001) && enter < .998 && exit > .0001)) continue;
                     }
-                    float amount = _HomeBlockerLimits[j].w;
-                    if (_HomeBlockerInfo[j].x > .5 && _HomeBlockerLimits[j].z > 0)
+                    float amount = _HomeOcclusionLimits[j].w;
+                    if (_HomeOcclusionMetadata[j].x > .5 && _HomeOcclusionLimits[j].z > 0)
                     {
-                        float reach = _HomeBlockerLimits[j].z;
-                        amount *= 1 - smoothstep(reach*.75,reach,distance(receiver.xz,_HomeBlockerLimits[j].xy));
+                        float reach = _HomeOcclusionLimits[j].z;
+                        amount *= 1 - smoothstep(reach*.75,reach,distance(receiver.xz,_HomeOcclusionLimits[j].xy));
                     }
                     visibility *= 1 - amount;
                     if (visibility < .001) return 0;
