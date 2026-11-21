@@ -1,0 +1,13 @@
+{
+  "status": "READY",
+  "delivery_id": "HOME_SURFACES_02",
+  "manifest": "manifest_v02.json",
+  "manifest_sha256": "d44e4d60e99b3c63826df055120608adc43f4fb436ce6921b1bd43422a839280",
+  "exports": [
+    "exports/Stucco_HomeR02.png",
+    "exports/Wood_WideBoardsR02.png"
+  ],
+  "color_tiling_contract": "source/color_and_tiling_contract.json",
+  "handoff": "HANDOFF.md",
+  "meaning": "One preferred larger/simpler material set; per-material UV changes required, no scene edits by designer. Actual R02 engine comparison pending."
+}

@@ -1,0 +1,173 @@
+{
+  "delivery_id": "HOME_SURFACES_02",
+  "materials": [
+    {
+      "material_reference": "Assets/_Game/Data/JournalistHome/Materials/SurfacePolish01/Warm_Plaster_Polish01.mat",
+      "snapshot": {
+        "file": "source/materials/Warm_Plaster_Polish01.mat",
+        "sha256": "a3eb60632dff6bdf0804a17bd293afecad3408aa245e99bc97e88d4bf5ca0ae3",
+        "bytes": 1932
+      },
+      "new_texture": "exports/Stucco_HomeR02.png",
+      "KEEP_Tint_RGBA": [
+        0.8352941,
+        0.70980394,
+        0.62745106,
+        1.0
+      ],
+      "SET_UvTransform": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "do_not_apply_baked_tint_again": true
+    },
+    {
+      "material_reference": "Assets/_Game/Data/JournalistHome/Materials/SurfacePolish01/Wood_Floor_Polish01.mat",
+      "snapshot": {
+        "file": "source/materials/Wood_Floor_Polish01.mat",
+        "sha256": "53a27469155e9f319b23d881fe025b2fcb8ecef46dadb227e2e76c7710a9cf2e",
+        "bytes": 1862
+      },
+      "new_texture": "exports/Wood_WideBoardsR02.png",
+      "KEEP_Tint_RGBA": [
+        0.8431372,
+        0.7411765,
+        0.6509804,
+        1.0
+      ],
+      "SET_UvTransform": [
+        0.8333333333333334,
+        0.8333333333333334,
+        0,
+        0
+      ],
+      "do_not_apply_baked_tint_again": true
+    },
+    {
+      "material_reference": "Assets/_Game/Data/JournalistHome/Materials/SurfacePolish01/Wood_LowerWall_Polish01.mat",
+      "snapshot": {
+        "file": "source/materials/Wood_LowerWall_Polish01.mat",
+        "sha256": "561e8c6e2e071af0ecd44c3f68c26a560c37a0cea7318b6ed0f5082541d4d2dc",
+        "bytes": 1865
+      },
+      "new_texture": "exports/Wood_WideBoardsR02.png",
+      "KEEP_Tint_RGBA": [
+        0.5882353,
+        0.462745,
+        0.36470586,
+        1.0
+      ],
+      "SET_UvTransform": [
+        0.8333333333333334,
+        0.8823529411764706,
+        0,
+        0
+      ],
+      "do_not_apply_baked_tint_again": true
+    }
+  ],
+  "swatches": [
+    {
+      "role": "plaster base pigment / proposed export mean",
+      "RGB8": [
+        228,
+        225,
+        217
+      ],
+      "hex": "#E4E1D9",
+      "applied_to": "PNG mean; not a second material multiplier"
+    },
+    {
+      "role": "natural wood base pigment / proposed export mean",
+      "RGB8": [
+        118,
+        88,
+        59
+      ],
+      "hex": "#76583B",
+      "applied_to": "PNG mean, less orange than original [117.74,76.88,39.37]"
+    },
+    {
+      "role": "wall tint / keep current",
+      "hex": "#D5B5A0",
+      "applied_to": "material _Tint once"
+    },
+    {
+      "role": "floor tint / keep current",
+      "hex": "#D7BDA6",
+      "applied_to": "material _Tint once"
+    },
+    {
+      "role": "lower wood tint / keep current",
+      "hex": "#96765D",
+      "applied_to": "material _Tint once, independent darker assignment"
+    },
+    {
+      "role": "tobacco protagonist reference, NOT a recolour instruction",
+      "hex": "#705037",
+      "applied_to": "reference only; R10 files fixed"
+    },
+    {
+      "role": "ivory neutral desk/bedding reference",
+      "hex": "#DCD0BD",
+      "applied_to": "reference only; furniture fixed"
+    },
+    {
+      "role": "burgundy cloth accent reference",
+      "hex": "#7C4258",
+      "applied_to": "reference only; upholstery fixed"
+    },
+    {
+      "role": "muted teal accent reference",
+      "hex": "#507F80",
+      "applied_to": "reference only, no new tint applied"
+    },
+    {
+      "role": "exterior boundary plum-blue reference",
+      "hex": "#29233D",
+      "applied_to": "existing programmer boundary, not texture RGB"
+    }
+  ],
+  "ownership": {
+    "base": "Preferred PNG pigment/texture only",
+    "tint": "One material _Tint multiplication, KEEP captured current values",
+    "light": "Existing runtime field only; no lamp/neon/vignette in PNG",
+    "UV": "Keep geometry worldUV/2; set shader _UvTransform explicitly, do not rely on ignored _MainTex_ST"
+  },
+  "geometry": "Lower wall has no individual board divisions;8 image courses + declared repeat supply .283333m height. No geometric relief/shadow/collision claim.",
+  "floor": {
+    "repeat_m": [
+      2.4,
+      2.4
+    ],
+    "courses": 8,
+    "board_width_m": 0.3,
+    "long_axis": "world X",
+    "width_axis": "world Z",
+    "projected_spacing_px_at_960": 11.227231304159003
+  },
+  "lower_wall": {
+    "repeat_m": [
+      2.4,
+      2.2666666666666666
+    ],
+    "courses": 8,
+    "board_height_m": 0.2833333333333333,
+    "course_count_in_85cm_wainscot": 3,
+    "projected_height_px_at_960": 49.88552763742409
+  },
+  "wall": {
+    "repeat_m": [
+      2,
+      2
+    ],
+    "plaster_large_form_target_m": [
+      0.2,
+      0.4
+    ],
+    "note": "Authored target size, not a measured geometry dimension."
+  },
+  "harmony": "Muted coral/ivory field and less orange natural wood support fixed tobacco/ivory/burgundy. No new palette, global LUT or purple cast; swatches are role references, not all colours must be painted into each room."
+}

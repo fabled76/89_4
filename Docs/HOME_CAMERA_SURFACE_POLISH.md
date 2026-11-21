@@ -25,3 +25,7 @@ Deliver preferred processed PNGs, matched texture crops and a gameplay-size befo
 ## Success
 
 One more coherent editable home: deliberate framing, quiet colored exterior transition and less noisy wall/floor. All substantive objects remain sharp and readable; no camera motion just for its own sake. No new narrative facts, source-chain moves or extra scenes. Final aesthetic acceptance follows the matched in-engine comparison.
+
+## Owner clarification — larger material features
+
+Supersedes the earlier requirement to preserve physical texture scale for these three surfaces. Floor boards and lower-wall wood must become larger and less detailed; plaster needs larger quiet irregularities with no fine noise, matching the R10 character's level of simplification. The designer supplies versioned derivatives and explicit per-surface UV/physical board-width settings. The programmer applies that published contract after its new READY; no independent stretching or overwriting original images. Floor and lower-wall wood may share an image while using different material tiling. Camera/boundary scope and existing owner edits remain unchanged.

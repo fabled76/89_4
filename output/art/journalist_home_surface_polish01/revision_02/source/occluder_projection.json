@@ -1,0 +1,1048 @@
+{
+  "source_scene": "Assets\\_Game\\Scenes\\JournalistHome.unity",
+  "camera": "12deg, ortho1.5; captures warmX0, ambientX1.013333",
+  "warm": [
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_Header",
+      "kind": "polygon",
+      "points": [
+        [
+          826.5,
+          32.51527830315743
+        ],
+        [
+          1015.5,
+          32.51527830315743
+        ],
+        [
+          1015.5,
+          42.815570883649514
+        ],
+        [
+          826.5,
+          42.815570883649514
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Actor/PlayerBody/Hero_FootAnchor_Static_R10/Visual_StaticIdle_ReplaceWithPinnedClips",
+      "kind": "alpha",
+      "points": [
+        [
+          349.5000067968747,
+          160.59855110200849
+        ],
+        [
+          610.4999932031253,
+          160.59855110200849
+        ],
+        [
+          349.5000067968747,
+          508.598533048233
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Character_R10\\idle_00.png"
+      ]
+    },
+    {
+      "name": "Furniture/Desk_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          305.1666695518518,
+          299.41952196582287
+        ],
+        [
+          564.8333304481482,
+          299.41952196582287
+        ],
+        [
+          305.1666695518518,
+          470.9361848561117
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\desk.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_2.95",
+      "kind": "polygon",
+      "points": [
+        [
+          1006.5,
+          36.03660966579912
+        ],
+        [
+          1015.5,
+          36.03660966579912
+        ],
+        [
+          1015.5,
+          430.16202077423657
+        ],
+        [
+          1006.5,
+          430.16202077423657
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/LowerWall_Cap_2.925",
+      "kind": "polygon",
+      "points": [
+        [
+          1006.4999964,
+          275.92730874576495
+        ],
+        [
+          1110.0000036000001,
+          275.92730874576495
+        ],
+        [
+          1110.0000036000001,
+          283.5866028042758
+        ],
+        [
+          1006.4999964,
+          283.5866028042758
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_1.95",
+      "kind": "polygon",
+      "points": [
+        [
+          826.5,
+          36.03660966579912
+        ],
+        [
+          835.5,
+          36.03660966579912
+        ],
+        [
+          835.5,
+          430.16202077423657
+        ],
+        [
+          826.5,
+          430.16202077423657
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/TravelBag_FootAnchor_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          637.4999980910079,
+          412.0922984216723
+        ],
+        [
+          718.5000019089921,
+          412.0922984216723
+        ],
+        [
+          637.4999980910079,
+          477.6441506909771
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\travel_bag.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Skirting_-3.5",
+      "kind": "polygon",
+      "points": [
+        [
+          -150.0,
+          412.8190654684611
+        ],
+        [
+          835.5,
+          412.8190654684611
+        ],
+        [
+          835.5,
+          429.78777973076467
+        ],
+        [
+          -150.0,
+          429.78777973076467
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Skirting_2.925",
+      "kind": "polygon",
+      "points": [
+        [
+          1006.4999964,
+          412.8190654684611
+        ],
+        [
+          1110.0000036000001,
+          412.8190654684611
+        ],
+        [
+          1110.0000036000001,
+          429.78777973076467
+        ],
+        [
+          1006.4999964,
+          429.78777973076467
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/DeskRadio_Base_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          347.69999943107564,
+          250.16507927054747
+        ],
+        [
+          378.3000005689243,
+          250.16507927054747
+        ],
+        [
+          347.69999943107564,
+          327.5794247944946
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\radio.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Window_RealDepth_Sill",
+      "kind": "polygon",
+      "points": [
+        [
+          286.5,
+          214.54440846546495
+        ],
+        [
+          601.5,
+          214.54440846546495
+        ],
+        [
+          601.5,
+          232.81430249490737
+        ],
+        [
+          286.5,
+          232.81430249490737
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/OutsideView_NeutralPlane_NoGeography",
+      "kind": "alpha",
+      "points": [
+        [
+          219.0,
+          -37.69823677290151
+        ],
+        [
+          669.0,
+          -37.69823677290151
+        ],
+        [
+          219.0,
+          226.401615425226
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\Studies\\SpriteRoom\\Textures\\Exterior_Temporary_NotCanon.png"
+      ]
+    },
+    {
+      "name": "Furniture/Chair_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          385.8000010933333,
+          322.0527787239784
+        ],
+        [
+          484.1999989066667,
+          322.0527787239784
+        ],
+        [
+          385.8000010933333,
+          488.10277506796314
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\chair.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/LowerWall_Cap_-3.5",
+      "kind": "polygon",
+      "points": [
+        [
+          -150.0,
+          275.92730874576495
+        ],
+        [
+          835.5,
+          275.92730874576495
+        ],
+        [
+          835.5,
+          283.5866028042758
+        ],
+        [
+          -150.0,
+          283.5866028042758
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/CaseFolder_Base_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          490.8,
+          317.7377202629226
+        ],
+        [
+          548.4,
+          317.7377202629226
+        ],
+        [
+          490.8,
+          328.5309406041147
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\envelope.png"
+      ]
+    },
+    {
+      "name": "Furniture/Chair_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          385.8000010933333,
+          322.0527801339151
+        ],
+        [
+          484.1999989066667,
+          322.0527801339151
+        ],
+        [
+          385.8000010933333,
+          488.10277647789985
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\chair_contact.png"
+      ]
+    },
+    {
+      "name": "Props/ExitDoor_LeafAnchor_MISSING_ART/Door_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          835.4646576924852,
+          39.401906690865786
+        ],
+        [
+          1008.5513423075149,
+          39.401906690865786
+        ],
+        [
+          835.4646576924852,
+          432.6201623298123
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\door.png"
+      ]
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/Curtains_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          238.44000685776462,
+          8.771376664550644
+        ],
+        [
+          616.4399931422354,
+          8.771376664550644
+        ],
+        [
+          238.44000685776462,
+          263.40348907298795
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\curtains.png"
+      ]
+    },
+    {
+      "name": "Furniture/Bed_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          -153.81666258185192,
+          278.0573956688274
+        ],
+        [
+          213.81666258185192,
+          278.0573956688274
+        ],
+        [
+          -153.81666258185192,
+          476.2240579723482
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\bed_contact.png"
+      ]
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/WindowFrame_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          286.5000027787579,
+          13.963872679476651
+        ],
+        [
+          601.4999972212421,
+          13.963872679476651
+        ],
+        [
+          286.5000027787579,
+          231.62414458058683
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\window.png"
+      ]
+    },
+    {
+      "name": "Props/Telephone_BodyBase_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          211.3936147264326,
+          295.0547172469322
+        ],
+        [
+          286.99361970831103,
+          295.0547172469322
+        ],
+        [
+          211.3936147264326,
+          372.4606531709087
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\telephone.png"
+      ]
+    },
+    {
+      "name": "Furniture/Bed_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          -153.81666258185192,
+          278.0573942588906
+        ],
+        [
+          213.81666258185192,
+          278.0573942588906
+        ],
+        [
+          -153.81666258185192,
+          476.2240565624115
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\bed.png"
+      ]
+    },
+    {
+      "name": "Furniture/TelephoneCabinet_FootAnchor_MISSING_ART/Cabinet_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          213.99668650791193,
+          335.9907244941736
+        ],
+        [
+          296.00331349208807,
+          335.9907244941736
+        ],
+        [
+          213.99668650791193,
+          452.99072306410125
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\cabinet.png"
+      ]
+    },
+    {
+      "name": "Furniture/Desk_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          305.1666695518518,
+          299.4195233757596
+        ],
+        [
+          564.8333304481482,
+          299.4195233757596
+        ],
+        [
+          305.1666695518518,
+          470.93618626604837
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\desk_contact.png"
+      ]
+    }
+  ],
+  "ambient": [
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_Header",
+      "kind": "polygon",
+      "points": [
+        [
+          644.10006,
+          32.51527830315743
+        ],
+        [
+          833.10006,
+          32.51527830315743
+        ],
+        [
+          833.10006,
+          42.815570883649514
+        ],
+        [
+          644.10006,
+          42.815570883649514
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Actor/PlayerBody/Hero_FootAnchor_Static_R10/Visual_StaticIdle_ReplaceWithPinnedClips",
+      "kind": "alpha",
+      "points": [
+        [
+          608.1000667968747,
+          160.59855110200849
+        ],
+        [
+          869.1000532031253,
+          160.59855110200849
+        ],
+        [
+          608.1000667968747,
+          508.598533048233
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Character_R10\\idle_00.png"
+      ]
+    },
+    {
+      "name": "Furniture/Desk_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          122.76672955185177,
+          299.41952196582287
+        ],
+        [
+          382.4333904481482,
+          299.41952196582287
+        ],
+        [
+          122.76672955185177,
+          470.9361848561117
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\desk.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_2.95",
+      "kind": "polygon",
+      "points": [
+        [
+          824.10006,
+          36.03660966579912
+        ],
+        [
+          833.10006,
+          36.03660966579912
+        ],
+        [
+          833.10006,
+          430.16202077423657
+        ],
+        [
+          824.10006,
+          430.16202077423657
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/LowerWall_Cap_2.925",
+      "kind": "polygon",
+      "points": [
+        [
+          824.1000564,
+          275.92730874576495
+        ],
+        [
+          927.6000635999999,
+          275.92730874576495
+        ],
+        [
+          927.6000635999999,
+          283.5866028042758
+        ],
+        [
+          824.1000564,
+          283.5866028042758
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Exit_Trim_1.95",
+      "kind": "polygon",
+      "points": [
+        [
+          644.10006,
+          36.03660966579912
+        ],
+        [
+          653.10006,
+          36.03660966579912
+        ],
+        [
+          653.10006,
+          430.16202077423657
+        ],
+        [
+          644.10006,
+          430.16202077423657
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/TravelBag_FootAnchor_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          455.1000580910079,
+          412.0922984216723
+        ],
+        [
+          536.1000619089921,
+          412.0922984216723
+        ],
+        [
+          455.1000580910079,
+          477.6441506909771
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\travel_bag.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Skirting_-3.5",
+      "kind": "polygon",
+      "points": [
+        [
+          -332.39994,
+          412.8190654684611
+        ],
+        [
+          653.10006,
+          412.8190654684611
+        ],
+        [
+          653.10006,
+          429.78777973076467
+        ],
+        [
+          -332.39994,
+          429.78777973076467
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Skirting_2.925",
+      "kind": "polygon",
+      "points": [
+        [
+          824.1000564,
+          412.8190654684611
+        ],
+        [
+          927.6000635999999,
+          412.8190654684611
+        ],
+        [
+          927.6000635999999,
+          429.78777973076467
+        ],
+        [
+          824.1000564,
+          429.78777973076467
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/DeskRadio_Base_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          165.30005943107568,
+          250.16507927054747
+        ],
+        [
+          195.9000605689243,
+          250.16507927054747
+        ],
+        [
+          165.30005943107568,
+          327.5794247944946
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\radio.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/Window_RealDepth_Sill",
+      "kind": "polygon",
+      "points": [
+        [
+          104.10005999999998,
+          214.54440846546495
+        ],
+        [
+          419.10006,
+          214.54440846546495
+        ],
+        [
+          419.10006,
+          232.81430249490737
+        ],
+        [
+          104.10005999999998,
+          232.81430249490737
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/OutsideView_NeutralPlane_NoGeography",
+      "kind": "alpha",
+      "points": [
+        [
+          36.600059999999985,
+          -37.69823677290151
+        ],
+        [
+          486.60006,
+          -37.69823677290151
+        ],
+        [
+          36.600059999999985,
+          226.401615425226
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\Studies\\SpriteRoom\\Textures\\Exterior_Temporary_NotCanon.png"
+      ]
+    },
+    {
+      "name": "Furniture/Chair_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          203.4000610933333,
+          322.0527787239784
+        ],
+        [
+          301.80005890666666,
+          322.0527787239784
+        ],
+        [
+          203.4000610933333,
+          488.10277506796314
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\chair.png"
+      ]
+    },
+    {
+      "name": "Architecture/Architectural_Trim/LowerWall_Cap_-3.5",
+      "kind": "polygon",
+      "points": [
+        [
+          -332.39994,
+          275.92730874576495
+        ],
+        [
+          653.10006,
+          275.92730874576495
+        ],
+        [
+          653.10006,
+          283.5866028042758
+        ],
+        [
+          -332.39994,
+          283.5866028042758
+        ]
+      ],
+      "files": []
+    },
+    {
+      "name": "Props/CaseFolder_Base_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          308.40006,
+          317.7377202629226
+        ],
+        [
+          366.00005999999996,
+          317.7377202629226
+        ],
+        [
+          308.40006,
+          328.5309406041147
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\envelope.png"
+      ]
+    },
+    {
+      "name": "Furniture/Chair_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          203.4000610933333,
+          322.0527801339151
+        ],
+        [
+          301.80005890666666,
+          322.0527801339151
+        ],
+        [
+          203.4000610933333,
+          488.10277647789985
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\chair_contact.png"
+      ]
+    },
+    {
+      "name": "Props/ExitDoor_LeafAnchor_MISSING_ART/Door_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          653.0647176924851,
+          39.401906690865786
+        ],
+        [
+          826.1514023075149,
+          39.401906690865786
+        ],
+        [
+          653.0647176924851,
+          432.6201623298123
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\door.png"
+      ]
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/Curtains_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          56.0400668577646,
+          8.771376664550644
+        ],
+        [
+          434.04005314223537,
+          8.771376664550644
+        ],
+        [
+          56.0400668577646,
+          263.40348907298795
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\curtains.png"
+      ]
+    },
+    {
+      "name": "Furniture/Bed_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          -336.21660258185193,
+          278.0573956688274
+        ],
+        [
+          31.416722581851957,
+          278.0573956688274
+        ],
+        [
+          -336.21660258185193,
+          476.2240579723482
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\bed_contact.png"
+      ]
+    },
+    {
+      "name": "Props/Window_SeparateFrameAndCurtains_MISSING_ART/WindowFrame_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          104.10006277875789,
+          13.963872679476651
+        ],
+        [
+          419.1000572212421,
+          13.963872679476651
+        ],
+        [
+          104.10006277875789,
+          231.62414458058683
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\window.png"
+      ]
+    },
+    {
+      "name": "Props/Telephone_BodyBase_LegacyPrelit/Visual_CompatibilityPending",
+      "kind": "alpha",
+      "points": [
+        [
+          28.99367472643263,
+          295.0547172469322
+        ],
+        [
+          104.59367970831102,
+          295.0547172469322
+        ],
+        [
+          28.99367472643263,
+          372.4606531709087
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\telephone.png"
+      ]
+    },
+    {
+      "name": "Furniture/Bed_FootAnchor/Visual",
+      "kind": "alpha",
+      "points": [
+        [
+          -336.21660258185193,
+          278.0573942588906
+        ],
+        [
+          31.416722581851957,
+          278.0573942588906
+        ],
+        [
+          -336.21660258185193,
+          476.2240565624115
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\bed.png"
+      ]
+    },
+    {
+      "name": "Furniture/TelephoneCabinet_FootAnchor_MISSING_ART/Cabinet_Artwork_V02",
+      "kind": "alpha",
+      "points": [
+        [
+          31.59674650791186,
+          335.9907244941736
+        ],
+        [
+          113.60337349208805,
+          335.9907244941736
+        ],
+        [
+          31.59674650791186,
+          452.99072306410125
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Props_V02\\cabinet.png"
+      ]
+    },
+    {
+      "name": "Furniture/Desk_FootAnchor/ContactShadow_Local",
+      "kind": "alpha",
+      "points": [
+        [
+          122.76672955185177,
+          299.4195233757596
+        ],
+        [
+          382.4333904481482,
+          299.4195233757596
+        ],
+        [
+          122.76672955185177,
+          470.93618626604837
+        ]
+      ],
+      "files": [
+        "Assets\\_Game\\Art\\JournalistHome\\Furniture\\desk_contact.png"
+      ]
+    }
+  ]
+}

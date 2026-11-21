@@ -1,0 +1,115 @@
+{
+  "result": "PASS",
+  "unity": "6000.3.8f1",
+  "delivery": "HOME_SURFACES_02",
+  "manifestSHA256": "d44e4d60e99b3c63826df055120608adc43f4fb436ce6921b1bd43422a839280",
+  "scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "beforeSceneSHA256": "a0154b717e1ea4d92cef22da57353f42da2f9400684cf1a3511f6cee86cdefcb",
+  "sceneSHA256": "00f1762435cc6f8548d5ff5aab24bc37f6cc98a12c3036fc041f311a8f3a3445",
+  "playmode": "TestResults/home-surface02-final.xml",
+  "playmodePassed": 3,
+  "editmode": "TestResults/home-surface02-reopen.xml",
+  "editmodePassed": 1,
+  "materialAssignments": [
+    {
+      "material": "Warm_Plaster",
+      "previousGUIDs": [
+        "5d783629979a5aa42a1326a13fd0c95d",
+        "3ce0fce77e340d94f8770ecf97b2c691"
+      ],
+      "newGUID": "cc3bd0287e537b143b5caa9571b1eb0e",
+      "replacedReferences": 8
+    },
+    {
+      "material": "Wood_Floor",
+      "previousGUIDs": [
+        "485e51e2707422b46ac5915ac3065157",
+        "3ffc66c74e1ee2f408b250e86d732038"
+      ],
+      "newGUID": "edd67845b7e7bba4db83298855924b43",
+      "replacedReferences": 1
+    },
+    {
+      "material": "Wood_LowerWall",
+      "previousGUIDs": [
+        "e9cc01fa91610354fa7e2dc412af6103",
+        "368340d6d634a3c479048129ca0999f4"
+      ],
+      "newGUID": "2356ff81322669c4fa5863a64ac40d51",
+      "replacedReferences": 4
+    }
+  ],
+  "scale": {
+    "floor_UvTransform": [
+      0.8333333333333334,
+      0.8333333333333334,
+      0,
+      0
+    ],
+    "lower_wall_UvTransform": [
+      0.8333333333333334,
+      0.8823529411764706,
+      0,
+      0
+    ],
+    "wall_UvTransform": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "floor_repeat_m": [
+      2.4,
+      2.4
+    ],
+    "lower_wall_repeat_m": [
+      2.4,
+      2.2666666666666666
+    ],
+    "floor_board_width_m": 0.3,
+    "lower_wall_board_height_m": 0.2833333333333333,
+    "wall_trowel_feature_size_m": [
+      0.2,
+      0.4
+    ]
+  },
+  "ownership": "Actual currently assigned original materials were cloned; current _Tint and shader/light response preserved. PNG pigment + one material tint; only published shader UV scale changed. Mesh UV/geometry unchanged. Prior surfaces and source images kept.",
+  "neutralReference": "Diagnostic runtime-only white ambient=1; authored warm/fill disabled. Original ambient-only darkness captured separately. All source lighting restored; scene lighting unchanged.",
+  "paletteReview": [
+    "Palette C retained: restrained brown wood, cream plaster/bedding, tobacco R10, burgundy seat, plum-blue boundary.",
+    "New broad planes are quieter; no concrete furniture colour mismatch requiring replacement was observed in matched neutral frames.",
+    "Existing coral/warm field visibly pushes the fixed hero orange; no character recolour, light rewrite or global LUT was applied.",
+    "Original dim ambient still reduces trouser/wood separation; this is shown rather than corrected with a hidden grade.",
+    "Baked shading in artwork and the unlit exterior photo remains; diagnostic neutral is not a PBR calibration."
+  ],
+  "preserved": [
+    "R10 PNGs and motion references",
+    "owner movement/cadence settings",
+    "camera/deadzone/clamp and world boundary",
+    "light settings, radio, interactions, UI and home endpoint"
+  ],
+  "verificationLimit": "Isolated current-project copy; published scene bytes equal tested saved scene after only three material GUID groups were replaced. No standalone build or owner interactive Editor session.",
+  "before": [
+    "output/journalist_home/camera_surface_polish/revision02/before/surface--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/before/surface-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/before/surface-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/before/surface-ambient-only-reference-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/before/surface-neutral-reference-960.png"
+  ],
+  "after": [
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-00-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-01-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-02-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-03-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-04-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-05-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-06-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-07-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/camera-traverse-08-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/surface--2.8-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/surface-0.0-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/surface-2.8-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/surface-ambient-only-reference-960.png",
+    "output/journalist_home/camera_surface_polish/revision02/after/surface-neutral-reference-960.png"
+  ]
+}

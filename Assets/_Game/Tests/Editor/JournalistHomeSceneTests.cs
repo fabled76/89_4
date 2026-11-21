@@ -17,7 +17,8 @@ namespace DeadAir.Tests
             var objects = roots.SelectMany(r => r.GetComponentsInChildren<Transform>(true)).ToArray();
             foreach (var item in objects) Assert.That(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(item.gameObject), Is.Zero, item.name);
             var camera = roots.SelectMany(r => r.GetComponentsInChildren<Camera>(true)).Single();
-            Assert.That(camera.orthographicSize, Is.EqualTo(2.25f));
+            Assert.That(camera.orthographicSize, Is.GreaterThan(0), "Preserve the owner's editable zoom.");
+            Assert.That(camera.GetComponent<HomeCameraFollow>(), Is.Not.Null);
             Assert.That(camera.transform.eulerAngles.x, Is.EqualTo(12).Within(.001f));
             Assert.That(roots.SelectMany(r => r.GetComponentsInChildren<AudioListener>(true)).Count(), Is.EqualTo(1));
             var motion = AssetDatabase.LoadAssetAtPath<HomeCharacterMotion>("Assets/_Game/Data/JournalistHome/Integration/HomeCharacterMotion.asset");
@@ -32,7 +33,14 @@ namespace DeadAir.Tests
             Assert.That(motion.walk.endRootMetres / motion.walk.Duration, Is.EqualTo(.72f).Within(.0001f));
             var field = roots.SelectMany(r => r.GetComponentsInChildren<LabLightField>(true)).Single();
             Assert.That(field.warm != null && field.neon != null, Is.True);
-            foreach (var target in field.targets) Assert.That(target.sharedMaterial.shader.name, Is.EqualTo("DeadAir/Studies/SpriteLightLab/SharedLightField"), target.name);
+            foreach (var target in field.targets)
+            {
+                // The owner's outside photograph intentionally stays unlit; room and actor use the field.
+                string shader = target.sharedMaterial.shader.name;
+                if (target.name == "OutsideView_NeutralPlane_NoGeography")
+                    Assert.That(shader, Is.EqualTo("DeadAir/Studies/SpriteLightLab/SharedLightField").Or.EqualTo("Universal Render Pipeline/Unlit"), target.name);
+                else Assert.That(shader, Is.EqualTo("DeadAir/Studies/SpriteLightLab/SharedLightField"), target.name);
+            }
             Assert.That(roots.SelectMany(r => r.GetComponentsInChildren<LabContactOval>(true)).Count(), Is.EqualTo(1));
             var audio = roots.SelectMany(r => r.GetComponentsInChildren<PrologueAudio>(true)).Single();
             foreach (string name in new[] { "ambience", "broadcast", "ring", "receiver", "switchSource", "hangupSource" })
