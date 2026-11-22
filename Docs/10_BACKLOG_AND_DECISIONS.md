@@ -1,5 +1,19 @@
 # Backlog, Decision Log & Risk Register
 
+## Latest approved direction — 2026-11-15
+
+`MOTEL_FIRST_NIGHT_V02.md` supersedes the 2026-11-14 arrival tutorial: radio packed/OFF, human conversation, return to room to check broadcast, return carrying receiver to an empty corridor. No observed disappearance flag or proven signal relation. Morning inquiry is approved as direction; exact contradiction and later radio discovery remain to design. Bag inventory is a WORKING proposal, not an authorization for a full system. Preserve prior trials and their reports; update scoped v02 handoffs.
+
+## Approved arrival revision — 2026-11-14
+
+Check-in/own room and professional radio listening precede a human-first corridor exchange. OFF exposes ordinary movement; checking the broadcast with ON suppresses the person. This supersedes the earlier locked scare-first staging. Substantive testimony remains a later voluntary, evidence-led encounter. Build a separate trial through the first disappearance; see `MOTEL_ARRIVAL_FIRST_CONTACT.md`. Ledger access/identification, night-worker biography and exact dialogue remain unresolved or WORKING. Preserve existing playable scenes and the completed prologue/audio work.
+
+## Approved follow-up — 2026-11-14
+
+**LOCKED:** Dangerous supernatural contact resolves in place. Preserve physical position and completed physical progress; do not respawn or reload a checkpoint. Perception/recent-observation consequences must be recoverable and must not invalidate knowledge retained by the player. The voluntary motel witness contact delivers testimony without a mandatory setback. Exact consequences remain OPEN; brief settling-period presentation is WORKING. See Narrative Bible section 6.1.
+
+**OPEN:** Radio-ON automatic saving/anchoring and quit/resume behavior are a separate discussion, not approved persistence requirements. No gameplay implementation is authorized by this documentation update.
+
 ## LOCKED: foundational decision (2026-11-13)
 Player can avoid most danger with radio ON but cannot obtain the entire truth that way. A seemingly hostile figure disappears when radio ON; motel records identify it as a witness, incentivizing intentional return under OFF risk. This is the strongest confirmed playable beat. Do **not** invert its meaning without deliberate redesign.
 

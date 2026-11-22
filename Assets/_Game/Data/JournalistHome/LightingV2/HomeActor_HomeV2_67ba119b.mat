@@ -34,7 +34,7 @@ Material:
     - _Curvature: 1.25
     - _IsSprite: 5
     - _LightContrast: 1
-    - _LightSaturation: 3
+    - _LightSaturation: 1
     - _Saturation: 1.5
     - _ZTest: 8
     - _ZWrite: 0

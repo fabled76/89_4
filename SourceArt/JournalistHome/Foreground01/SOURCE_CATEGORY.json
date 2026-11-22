@@ -1,0 +1,21 @@
+{
+  "policy": "ART_BIBLE0.7 owner source policy2026-11-21",
+  "date": "2026-11-21",
+  "categories": [
+    "PHOTO",
+    "GENERATED",
+    "MIXED",
+    "UNKNOWN"
+  ],
+  "meaning": "PHOTO requires actual documented photographic source. Deterministic filters, ORA layers, owner paintover and cropping do not erase generated origin. Old READY is technical delivery only, not approval under new source policy.",
+  "assets": [
+    {
+      "file": "output/art/journalist_home_foreground01/sprites/cabinet_edge.png",
+      "sha256": "045ea802239d753ff5dbad509c2267b31fcb03e605e2899bd7639cc7afbba0ab",
+      "source_category": "GENERATED",
+      "reason": "Derived from imagegen wardrobe/edge output; alpha mask, geometric crop extension and colour processing are not a real-photo source.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    }
+  ],
+  "preservation": "No previous manifest, READY, image, Unity asset or dependency moved/overwritten."
+}

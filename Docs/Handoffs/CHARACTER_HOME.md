@@ -1,13 +1,11 @@
-# Character home — CHARACTER_HOME_R09_V1
+# Character home — temporary R10 reference
 
-Frozen working delivery: `output/art/protagonist_sprite_v01/delivery_home_r09_v1/manifest.json`; readiness and manifest hash: `READY.json` beside it. This is the chosen R09, with inherited R08/R06 idle, turn, timing and registration resolved locally; no manifest chain is required.
+2026-11-21: ART_BIBLE v0.7 source policy supersedes earlier imagegen permissions. **R10 derives from AI-generated imagery despite the owner's manual corrections.** Filters, retouch and animation do not make it photographic. Preserve the working scene, owner-edited PNGs/backups and frozen delivery; no regeneration, deletion or production-art approval is implied.
 
-Import only delivery `runtime/character/*.png`: 34 RGBA frames, eight walk poses. `contracts/clips.json` supplies exact order, holds, roots and endpoints; the manifest embeds these facts too. Idle is 3/4; entry is turn→step→near-profile walk; exit is step→turn→idle. Walk: 0.96s, 0.72m/s, 0.6912m/cycle. Idle: 4s. Entry/exit: 0.96s each. Stop is authored at walk_00, not arbitrary phase.
+Temporary runtime: `Assets/_Game/Art/JournalistHome/Character_R10/`; playback: `Assets/_Game/Data/JournalistHome/Integration/HomeCharacterMotion.asset`. Snapshot/contracts: `output/art/protagonist_sprite_v01/delivery_home_r10_v1/manifest.json` and adjacent `contracts/clips.json`, `contracts/rig.json`. These remain useful technical references, not photographic sources.
 
-Editing:
-1. Copy the frozen delivery into a new working version; preserve this baseline.
-2. Appearance masters: delivery `source_snapshot/source/masters/{profile,three_quarter}/profile_authority.png` for continuous face/coat/arm; `part_leg.png` and `part_leg_far.png` for trousers/boots. These are raster masters, not layered paintings. Masks, joints and deformation live in `source_snapshot/source/model.py`; derived `bind_*`/`continuous_upper.png` are not the input authority.
-3. Change pose/geometry/timing in that recipe/build and re-export; update clip holds, displacement and manifest together. Historical script dependencies are pinned in `source_dependencies.json`; keep original revisions in place.
-4. Import at PPU331.03447187244575, canvas480×640, pivot(0.5,0.046875), root(240,610) from top-left; nominal height≈1.756m. No rescale to1.8m. Camera reference:12°. Right-facing only; left mirroring/up-down views remain unvalidated.
+Retain canvas480×640, pivot(0.5,0.046875), root(240,610) top-left, PPU331.03447187244575, nominal≈1.756m and camera reference12°. Eight walk poses, idle3/4, near-profile walk and transition timing remain available; validate registration against real footage before replacement. Preserve current controller speed/cadence and one soft floor oval. Sparse turns/mirrored-left limitations remain.
 
-Use **one programmer soft floor oval**. `evidence/contact` and `evidence/silhouette` are audit/debug exports, not additional live shadows. Sparse turns still visibly switch historical paintings. Synchronize stepping with actual travel; stop stepping when blocked. No Unity integration or new art iteration was performed. Audit results: delivery `audit.json`.
+Keep the chosen description: lean, slightly stooped man30–35; dark tousled hair, natural moustache, tobacco corduroy jacket, ivory shirt, wider dark trousers and worn boots. Do not invent another face/costume.
+
+Next proposal, **not yet executed**: obtain one owner-agreed real photo/video source with documented photographer/performer permission and usable production/derivative rights. No approved capture is recorded here. After the photographic furniture proof, test only one3/4 still and one profile stride: fixed camera/distance, full body/feet, neutral diffuse light, locked exposure/white balance, measured floor travel. Manually mask/rotoscope eight selected poses; deterministic registration and manual silhouette/cloth retouch, no generative fill. Compare at gameplay size for foot sliding, limb volume and palette coherence. Record originals, permissions, masks and recipe before extending animation. No purchase or new asset batch is authorized here.

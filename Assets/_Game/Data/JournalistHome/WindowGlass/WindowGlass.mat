@@ -28,7 +28,7 @@ Material:
     - _ReflectionPosition: 0.55
     - _ReflectionWidth: 0.16
     m_Colors:
-    - _ReflectionColor: {r: 0.7, g: 0.76, b: 0.75, a: 0.14}
+    - _ReflectionColor: {r: 0.7607843, g: 0.69803923, b: 0.7082794, a: 0.14}
     - _Tint: {r: 0.29999998, g: 0.38999996, b: 0.42999998, a: 0.09}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

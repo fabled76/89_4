@@ -1,0 +1,546 @@
+{
+  "source_policy": "Existing generated-origin R10/furniture/props/foreground remain temporary; preserve provided provenance. New production work uses documented real photos/manual work. No new art generated.",
+  "authority": "Current owner PNGs are authoritative; historical frozen manifests remain provenance records, not commands to regenerate or external dependencies. INPUTS lists the selected current editing payload.",
+  "selected_files": [
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/audit.json",
+      "bytes": 276,
+      "sha256": "c48aab7c312b0c32192cdb39daf81220fd4577462a0c5cf509264c9bb1e2d16b"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/manifest.json",
+      "bytes": 100110,
+      "sha256": "762d5ddddea1531d4ebe95d844e7b5b90be33be87e0b4171664d806517004c82"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/READY.json",
+      "bytes": 333,
+      "sha256": "8105e399d0ec87e2237488fb772b6e320a5feb253f838e1b4e71f0a030ac86f7"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/source_dependencies.json",
+      "bytes": 6675,
+      "sha256": "6855ac9f04db55715d5f448da6a87d43d9e078c5c6a4f8971042387d0f41b76f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/HANDOFF.md",
+      "bytes": 1906,
+      "sha256": "3de2ee07fc3c406560861a1b88c2b3bc20362c95f75bd04955319cf80511c59c"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/manifest_v01.json",
+      "bytes": 9128,
+      "sha256": "41b67f02e8ce207a3d983b9b397399125f9175fb9bac67f60015e2ce052499cd"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/PROVENANCE.md",
+      "bytes": 1925,
+      "sha256": "fcac249c58cade0bc8dfa633d62118cfd54b4eff7db522c0cbc60f1913251575"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/READY.json",
+      "bytes": 494,
+      "sha256": "f40b62c584272dc24080876ed5a08af231ea91e712c1f3fde97bc599858c9170"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/settings.json",
+      "bytes": 661,
+      "sha256": "3b6781864aa4e316f14524d40337efaaed902d561f5a3ae3c5a10aa3af1ead77"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_AUDIT.json",
+      "bytes": 1838,
+      "sha256": "e4534b2238185e606f8b27a0b3d2f4be25e1c79c554356814536fa1792bd15c3"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_CATEGORY.json",
+      "bytes": 990,
+      "sha256": "481f844d2259cc57f1ca322b8431e8d3531ad1f4690359fb961c8e43a33dc553"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/HANDOFF.md",
+      "bytes": 7023,
+      "sha256": "a61e83868070d8a482ff50105b0d35a85850c6ac7fbce284dc425d9146d77f51"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/manifest_v01.json",
+      "bytes": 38030,
+      "sha256": "348b8c2a78d8e1592eae932c77fbec33e45c24e1f02b8750c2eb9d9805e359b3"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/PROVENANCE.md",
+      "bytes": 2943,
+      "sha256": "5fc1a091281590a0fe486440a8890822a6f9ab2f26facdb98340c3ec877ca3ca"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/READY.json",
+      "bytes": 395,
+      "sha256": "536da68f1bfd2dd9ed88cd12a82b3c9c92f794707f1b1b145c31feda5b71aead"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/HANDOFF.md",
+      "bytes": 1991,
+      "sha256": "f1d8001009848f180c28bb3f10d233c66d3df06d292f5fb7521c58c30c46d09f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/manifest.json",
+      "bytes": 9370,
+      "sha256": "061cf7c776ab772d3e343782b72f8ebf45177bfe3994c209088ff9ade3cf7a79"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/READY.json",
+      "bytes": 265,
+      "sha256": "0b1d67ffc1ec5dacb21cfe0a1f782dd9daf770ac3f6c380bc8967bdfa12bafd7"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/registration.json",
+      "bytes": 4921,
+      "sha256": "677f71ff572e37201f1606774328cb3c71dbec825b76dd1186e79b5351c8a3c8"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/SOURCE_CATEGORY.json",
+      "bytes": 7571,
+      "sha256": "72fd1d2c47ea9bdd8cb47e9924e36c9fa441c6aa1119e91618cc289fc1db089a"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/contracts/clips.json",
+      "bytes": 86220,
+      "sha256": "b3e95c4e5562e06b6bf386f252ca8a496c103f65c29df3963e3a4810c16f8023"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/contracts/rig.json",
+      "bytes": 1794,
+      "sha256": "f6f233d06035e881cad5b7d20f47c546cd6a14ed29dce2bbe71212944c453378"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_00.png",
+      "bytes": 96278,
+      "sha256": "945110509e6a70d8884340721574c77a06e5a029ce00cab2a24191314731f38b"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_01.png",
+      "bytes": 88715,
+      "sha256": "acdc130be4806e916fdafc379fb33c5dfe2acb9b01c553e8a35a20f1fb4ea85e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_02.png",
+      "bytes": 94367,
+      "sha256": "4dc17932d2b64b3a4f7199e8cdda7283579747ecfe778cb3df395ee80a96b978"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_03.png",
+      "bytes": 106595,
+      "sha256": "b8a6cd046797ed62c4a23fcaf9a9904aa87797d4ab977d35278b9bfa1b8e4af0"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_04.png",
+      "bytes": 106394,
+      "sha256": "44d0037319c2eb9de2817550bba83755f97821539ae58e4dfcdd7d460d254167"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_00.png",
+      "bytes": 112962,
+      "sha256": "679d5870a2939808a0bb3797942a129555c7cfa00fcaf747b20c3ce8cbf8d121"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_01.png",
+      "bytes": 111396,
+      "sha256": "4759b4721cdf040924a7451bbc0f60d708f0a4b517c4c3fbf5d05373f29e79d3"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_02.png",
+      "bytes": 103115,
+      "sha256": "bcf66de60910fde394570c5ce13761e39a2996ef02f4b23cfdfca429dbfd722e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_00.png",
+      "bytes": 106871,
+      "sha256": "20ba3a4ab3f947c59defa5fd6570c9f04681ac87b84b1efa659ce8d0aebfaf51"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_01.png",
+      "bytes": 105803,
+      "sha256": "3a6cbbad202296a6f572c5af99130f906d45bb74d57fef013e469a82a9efdcc8"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_02.png",
+      "bytes": 99666,
+      "sha256": "308d8919246a9cc4699df68458a1c2e19d7b9f8e5d59c915e0ac32c71bd85c41"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_03.png",
+      "bytes": 91429,
+      "sha256": "7b536148f9f50a872738ba999cccb339d13d20a30dc0bc1d219c2d708c469c2c"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_04.png",
+      "bytes": 94115,
+      "sha256": "5c3c793bda5825b64270febacd90eaa0d8fde82c5b7be51cc2f6d8445385c1b5"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_00.png",
+      "bytes": 96238,
+      "sha256": "e0ecc3846ec8421925f9bb0df0961b2aa316df510f249242eac52c4b9d765e6b"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_01.png",
+      "bytes": 103180,
+      "sha256": "c974952a51e2669937841406c27afd520c66e57c5a66e3162ba18cca7b3898bb"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_02.png",
+      "bytes": 111470,
+      "sha256": "980b60c473b927e7d5379cf95c1aee0a843f2f527a38d5caec070c0bf307df9e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_00.png",
+      "bytes": 112901,
+      "sha256": "571253c71a3c55f22d7cebb4a1794e777ea6b426ad6bed49c01c1a2bee76ddaf"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_01.png",
+      "bytes": 113420,
+      "sha256": "a0e82cd86ab32a50822a3e3562f63a02705a09234358ab1623bae886b6e80ae9"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_02.png",
+      "bytes": 112476,
+      "sha256": "f77013a0633d5cd9ec93cb36531bd790f18eb5867378fb4a8df941a8dcf4a628"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_03.png",
+      "bytes": 112482,
+      "sha256": "959d32aa041bdcfab47f47779dc8365d465e4dea70e9432f35aeb6f4bbffad0d"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_04.png",
+      "bytes": 112814,
+      "sha256": "bb0bfcca859c5232ff10e35d4b6cbe8a1973c527065f9eb76ba14a6729f8fff3"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_05.png",
+      "bytes": 112672,
+      "sha256": "ce16751de344e029cae6035d020663626d005c77ff38ee920b141ba30a0029ec"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_06.png",
+      "bytes": 112283,
+      "sha256": "61cfe8f4db4fd61747862bc08f0dcb60125fb7ec4146e80f554873d134193278"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_07.png",
+      "bytes": 113150,
+      "sha256": "e6305bf08ba2d8d7b1975810a94a1a105bf189ec17533a6c0acda029503fa24a"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/settled_profile.png",
+      "bytes": 96292,
+      "sha256": "9547c2f5724a95a4609866c289592677fb070a31df25536b4d0238cb37995aa7"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/settled_three_quarter.png",
+      "bytes": 113044,
+      "sha256": "5c3448d1c40f68a25c95fc4b34ac54c8a8b352ffde1e38d9ca6dcfc973a11e2e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_00.png",
+      "bytes": 106833,
+      "sha256": "c54ecbf1ac8c919625564900ef78f57e44a13b1a38cfd5f6564210fe76c64c91"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_01.png",
+      "bytes": 108368,
+      "sha256": "841d5344a223a6fedace8f92f5c50f0f1725cd9d59e1a5b90c13454063d5b6f2"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_02.png",
+      "bytes": 94540,
+      "sha256": "873c9e620004abf5303858eb739a255a8ac1a90498c5ee83565b78673e762b8f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_03.png",
+      "bytes": 104757,
+      "sha256": "45c68a61c235c3ff369ccffd9026efce26b3ade25b7e1e9f57e2d49cbfb3b4e6"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_04.png",
+      "bytes": 106997,
+      "sha256": "0362e7faf8fdcde20db117e5922ea19d66a5faf15f55be6ed22537a32f49e2a0"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_05.png",
+      "bytes": 108353,
+      "sha256": "80855dc75ad21dbce373267670b2f6dff31f440da7f504185ce053b0a07411db"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_06.png",
+      "bytes": 94404,
+      "sha256": "6816abd1a99a1721204867a0e51b9b10a55ee2daaeb1cc0197436b20eea9a15e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_07.png",
+      "bytes": 107334,
+      "sha256": "17408006483b7400c5e073ad3405b87a48957fc3d507dd12b1f1c1f793416210"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/alpha_report.json",
+      "bytes": 476,
+      "sha256": "3b6582a578aad08154316ffd87c33bda5009d9bca1cc17420b8bbe0bda21b24d"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/cabinet_edge_generated.png",
+      "bytes": 180755,
+      "sha256": "4a9f9eaeecc9b0637c90436150d5c5f2d4b6805c5b4b7c8b10a629421f0dd270"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/placement.json",
+      "bytes": 511,
+      "sha256": "683791440c3a1644a458f837949ae57190ccbda276ffcaa6ab2b8c111c85a78e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/prompt.txt",
+      "bytes": 1958,
+      "sha256": "5d5de43c02b3758e562daebd37baea5321cbb10f8b898c3bbbf38b5c580dbb06"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/registration.json",
+      "bytes": 648,
+      "sha256": "6d741ea5d94519da546d2567c23d050cee14cbc70655463333b576b286889e57"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/source/slot_contract.json",
+      "bytes": 2498,
+      "sha256": "d003745d7f2f0210e5b34b58e9b06adc93b52c859ffddf6760ad177e1346b1ce"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/sprites/cabinet_edge.png",
+      "bytes": 33909,
+      "sha256": "045ea802239d753ff5dbad509c2267b31fcb03e605e2899bd7639cc7afbba0ab"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/shadows/bed_contact.png",
+      "bytes": 1766,
+      "sha256": "64f6177a1af491694540762c6fb528e19e1696fa507e4ad5c2c9021609085050"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/shadows/chair_contact.png",
+      "bytes": 916,
+      "sha256": "dccbd3995a344051ef99b3c0a22663ddf4a04507248cc1c822210f137fbf2da0"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/shadows/desk_contact.png",
+      "bytes": 1465,
+      "sha256": "14a917c82cf16452f0c73b70e9ed0c95b424f1339e9cb02b675ef3cd09c48e32"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/contract_v1.json",
+      "bytes": 8799,
+      "sha256": "8f6bad1864d9930ccf3198ea6b511cecd993bf14c5064d528ef53b916a0dfebf"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/desk_corrected.png",
+      "bytes": 1199848,
+      "sha256": "ad7385d0c327c3cba57a5cb8efe8facae869e591fb2d631d10563a48561f14d1"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/furniture_bed_v01.ora",
+      "bytes": 290630,
+      "sha256": "6751463bfb4ac4141fae462c369f05b15e6fe1184bf0a676db330116f281904f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/furniture_chair_v01.ora",
+      "bytes": 89649,
+      "sha256": "850ff8933dbbf837d531d12bcd22851ed518ccab07c14a678dd34c35d56c841a"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/furniture_desk_v01.ora",
+      "bytes": 133859,
+      "sha256": "cf17b912c4e5f011001ccc38a7390997cd4e7d4e21d8975f1c8727f8b5f15905"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/source/registration.json",
+      "bytes": 3090,
+      "sha256": "4c3359003554f1e8f9f48c6a48b1d6cd09f35f1344335a9f973475ae5bd49a73"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/sprites/bed.png",
+      "bytes": 145204,
+      "sha256": "d81a36ea37c560c7fa183b63e29e6f414e7604f08fda4c2dc30b08740ed7f8cc"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/sprites/chair.png",
+      "bytes": 43735,
+      "sha256": "6b3ee19cfbc4b609711e7115acf54a800be8b56e68323fc1add8d03a8803e500"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/sprites/desk.png",
+      "bytes": 66025,
+      "sha256": "f574e323ea400b8d459ab671f59b800c4c16fa7a887b1cd3690c8edcd0a9e491"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/cabinet.png",
+      "bytes": 1607805,
+      "sha256": "294d1a6e6d74a12b815b9a644a8aec6b3d3a82155cbb4d799ccb5f10e5d9eca0"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/curtains.png",
+      "bytes": 1432725,
+      "sha256": "6e081328459f4464e6752b2823e6de50f38b2176a97252e25854eaf2260f5268"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/door.png",
+      "bytes": 2340091,
+      "sha256": "3735a265bd7a68660fa85b69b5fae142390088a5937f5383f6a5cd8a91cc5103"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/envelope.png",
+      "bytes": 1279134,
+      "sha256": "153d42652222d3b5038f8e99162086256d105a5a91e77517ba2bb125bf53e195"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/exterior.png",
+      "bytes": 1651965,
+      "sha256": "65a7ae154fb09687284a739c67467f025f13da66915590f167e6466763164464"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/prompts.json",
+      "bytes": 7766,
+      "sha256": "af3af2fe33a7dbff5a5a5f855bfe0ad4b3bc5ffa82fbc015da0e11dd65592805"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/radio.png",
+      "bytes": 1334034,
+      "sha256": "72b6bf69fabedcceb1484362d990716b4492940d9588421c511e4decbe515322"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/telephone.png",
+      "bytes": 1375431,
+      "sha256": "3cd4d3a92bc1c290314993c7f13167f273d6a379e797a0dfe97c530a4fef7904"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/travel_bag.png",
+      "bytes": 1911475,
+      "sha256": "dabff98205793313b9f2885169d2ced650a5a64399ed94480bdd440889537414"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/source/window.png",
+      "bytes": 1154928,
+      "sha256": "4932cdef51c897c66492599899ea189e465feaac2a2cec4d4eae5ff1ee997b1e"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/cabinet.png",
+      "bytes": 1393362,
+      "sha256": "d7e7697a7255a874041b332fb7dd6910fe81bb7969c66a0a3797a5985785288d"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/curtains.png",
+      "bytes": 1274934,
+      "sha256": "f0cfd4024af4a5f90bb4402e34b7b084d4977cd0315cd283ee1be1939d26bfa1"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/door.png",
+      "bytes": 1950222,
+      "sha256": "7423ff949f506631ab70c89e5485f5bd0d975fa63367533f42cac289b11c2589"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/envelope.png",
+      "bytes": 1050824,
+      "sha256": "f5d590b46434d99751a601f8f33fa2f0db8f25fcf77fec7629be5f880a1807b0"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/exterior.png",
+      "bytes": 1639569,
+      "sha256": "5a3fa7e61c0de9df018730ca60668cd914dd2d1622a773647e86f9603d983703"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/radio.png",
+      "bytes": 1172603,
+      "sha256": "7a56234f7e845e1ea56fa295f5a3d702138e3dfaf6d6cc829172a79aa9711136"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/telephone.png",
+      "bytes": 1286216,
+      "sha256": "899d9cd44d7540113b2df7e39c96bf02112666c23835a572af07298682a56fdb"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/travel_bag.png",
+      "bytes": 1715002,
+      "sha256": "0804940c59e5bf2f5d4ce25aa0b9baf9b490cf164b1fd88b8516eea96826b86b"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/sprites/window.png",
+      "bytes": 1043283,
+      "sha256": "2dcbb23e17d91c834a060a70542201ec9fed46d5a01a8637a5fdd545a3d8ffcc"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/amb_prologue_room_loop.wav",
+      "bytes": 11520044,
+      "sha256": "92e64396ff4f077f046d00c6cab9d06171347f70096e16d606b0b5ff2db6a518"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_hangup.wav",
+      "bytes": 61964,
+      "sha256": "cfd0f1b5fa3baca2d044319ee3fea489d313cb84f677e499732c5456e5e45d41"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_pickup.wav",
+      "bytes": 69164,
+      "sha256": "fb0fb00445d7d7eeff0b23fad0f64b875b6fc373e0f88bf784be4d67de7bc5aa"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_ring.wav",
+      "bytes": 280844,
+      "sha256": "310cba9ffd81b28b4e45645e08ed07b4f0dcc90593bdb662ceddcfcf82c4c003"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Session/JournalistHome_SourceDesign.rpp",
+      "bytes": 3330,
+      "sha256": "08447467e315e5c1892bd5d8f6836014a621d097b7235f6367ac75702da9257b"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__outside_rain_softened.wav",
+      "bytes": 11520044,
+      "sha256": "96fdc2ab05e35b1edc8e2051425087ec1f812d30c9ec7715824d0835be5acec6"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__room_air.wav",
+      "bytes": 11520044,
+      "sha256": "03842c3bee385d2572f0892286e36404d1db34e957ea442875dba9da44112adb"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/PROVENANCE.md",
+      "bytes": 1720,
+      "sha256": "aec063b37d1b169c9060fe969e3a12de0ff9877933e014216b70548723e90caa"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__dry_housing_contacts.wav",
+      "bytes": 61964,
+      "sha256": "9f7ed418dd4f9c91491193cb7c13985ba6ed60ec8984311531bcc84313a44774"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__quiet_handling_friction.wav",
+      "bytes": 61964,
+      "sha256": "c9372f30aae4fe853a6e46461d3c3ace4f5612fec4907f53fad00ffd4d1f8da7"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__dry_housing_contacts.wav",
+      "bytes": 69164,
+      "sha256": "13359b2b8bd9fb45b0a1d2947ba940fc6cac25e2e8c50771c381c1ba94e88eb8"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__quiet_handling_friction.wav",
+      "bytes": 69164,
+      "sha256": "3b9879c5205d2849b6cfbd2a5fda324623f3850d49f2d5adb0f62607890a95ed"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_a.wav",
+      "bytes": 280844,
+      "sha256": "f42b73236f9d3bd41431fbba74760278a345513557b61cb63e4f3d28b36cc170"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_b.wav",
+      "bytes": 280844,
+      "sha256": "0a22a6e34e2696029dc66ff5115d6e5e3fa2292ec627aed5a53779b2064b130f"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "delivery_id": "CHARACTER_HOME_R10_V1",
+  "status": "READY_FOR_HOME_INTEGRATION",
+  "manifest": "manifest.json",
+  "manifest_sha256": "762d5ddddea1531d4ebe95d844e7b5b90be33be87e0b4171664d806517004c82",
+  "character_pngs": 34,
+  "runtime_import_glob": "runtime/character/*.png",
+  "live_shadow": "single programmer oval"
+}

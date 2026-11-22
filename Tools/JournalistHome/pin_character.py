@@ -1,18 +1,18 @@
-"""Pin the published home R09 runtime/clip data without touching a Unity scene."""
+"""Pin the published home R10 runtime/clip data without touching a Unity scene."""
 from pathlib import Path
 import hashlib
 import json
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "output/art/protagonist_sprite_v01/delivery_home_r09_v1"
-ART = ROOT / "Assets/_Game/Art/JournalistHome/Character_R09"
-DATA = ROOT / "Assets/_Game/Data/JournalistHome/Integration/Character_R09"
+SOURCE = ROOT / "SourceArt/JournalistHome/Character_R10"
+ART = ROOT / "Assets/_Game/Art/JournalistHome/Character_R10"
+DATA = ROOT / "Assets/_Game/Data/JournalistHome/Integration/Character_R10"
 
 ready = json.loads((SOURCE / "READY.json").read_text(encoding="utf-8"))
 raw = (SOURCE / ready["manifest"]).read_bytes()
 assert hashlib.sha256(raw).hexdigest() == ready["manifest_sha256"]
 manifest = json.loads(raw)
-assert manifest["delivery_id"] == "CHARACTER_HOME_R09_V1" and manifest["runtime_self_contained"]
+assert manifest["delivery_id"] == "CHARACTER_HOME_R10_V1" and manifest["runtime_self_contained"]
 for relative, entry in manifest["files"].items():
     path = (SOURCE / relative).resolve()
     assert path.is_relative_to(SOURCE.resolve()), relative

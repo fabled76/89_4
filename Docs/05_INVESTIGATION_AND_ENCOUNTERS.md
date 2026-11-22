@@ -1,5 +1,9 @@
 # Investigation Design & Threats
 
+> **Latest direction 2026-11-15:** `MOTEL_FIRST_NIGHT_V02.md` and Bible section 7 supersede both earlier notes below. Radio is retrieved after an ordinary meeting; the corridor is empty on return. There is no witnessed disappearance or proven signal rule that night. Morning verification and later radio discovery remain to design.
+
+> **2026-11-14 superseding direction:** The scare-first sequence below describes the earlier prototype. Current CANON is Narrative Bible section 7 and `MOTEL_ARRIVAL_FIRST_CONTACT.md`: room/listening → OFF/corridor sounds → apparent human conversation → ON/check broadcast → disappearance. A brief introductory conversation is permitted before the ledger; substantive testimony still requires evidence-led voluntary return. Do not implement the old mandatory-scare requirement in the new arrival trial.
+
 ## LOCKED canonical scene — The Rejected Witness
 1. Player enters motel corridor with radio OFF (or loses signal); sees unnerving human figure approaching.
 2. Reacts by inserting batteries / switching radio ON. The figure vanishes. Player feels safe.
@@ -45,7 +49,7 @@ Prompt: "Which evidence contradicts the official account?" Let player choose two
 Do not add health points, lethal chase hits or a traditional enemy Game Over. A contact can:
 1. **Obscure a fresh unrecorded observation** in the hero's notebook (never delete the technical save or anchored evidence).
 2. Change the hero's perception temporarily: mistaken door labels, muffled voices, uncertain dialogue options.
-3. Move the player to a safe but altered nearby area, forcing new wayfinding.
+3. Keep the player at the same physical location while the local presentation changes; preserve completed physical actions. Spatial displacement as contact resolution was superseded by the approved 2026-11-14 decision in Narrative Bible section 6.1.
 4. Increase instability without an instant fail screen.
 
 A strong setback should unlock an **alternative path** to recover understanding, not simply require repeating the previous five minutes. Critical witnesses cannot become permanently unavailable.

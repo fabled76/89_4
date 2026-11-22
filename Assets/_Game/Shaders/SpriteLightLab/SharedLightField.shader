@@ -11,6 +11,8 @@ Shader "89.4/Studies/SpriteLightLab/SharedLightField"
         _ZWrite("Depth write", Float) = 1
         _ZTest("Depth test", Float) = 4
         [HideInInspector] _RendererColor("Renderer color", Color) = (1,1,1,1)
+        _LightSaturation("Light Saturation", Range(0, 4)) = 1.0
+        _LightContrast("Light Contrast", Range(0, 3)) = 1.0
     }
     SubShader
     {
@@ -31,6 +33,7 @@ Shader "89.4/Studies/SpriteLightLab/SharedLightField"
             CBUFFER_START(UnityPerMaterial)
                 float4 _UvTransform, _Tint, _ShapeUv;
                 float _IsSprite, _Curvature;
+                float _LightSaturation, _LightContrast;
             CBUFFER_END
             // Per-renderer light field, no global shader/pipeline state.
             float _LabAmbient, _LabMinimum, _WarmDirectionality, _NeonDirectionality;
@@ -74,8 +77,41 @@ Shader "89.4/Studies/SpriteLightLab/SharedLightField"
                     n = normalize(n + input.right*u*_Curvature + input.up*v*.15*_Curvature);
                 }
                 float3 illumination = max(_LabAmbient, _LabMinimum).xxx;
-                illumination += Contribution(input.world,n,_WarmPositionRange,_WarmColorIntensity,_WarmDirectionality);
-                illumination += Contribution(input.world,n,_NeonPositionRange,_NeonColorIntensity,_NeonDirectionality);
+
+                illumination += Contribution(
+                    input.world, n,
+                    _WarmPositionRange,
+                    _WarmColorIntensity,
+                    _WarmDirectionality
+                );
+
+                illumination += Contribution(
+                    input.world, n,
+                    _NeonPositionRange,
+                    _NeonColorIntensity,
+                    _NeonDirectionality
+                );
+
+                // Apply only to sprites
+                if (_IsSprite > 0.5)
+                {
+                    float lum = dot(
+                        illumination,
+                        float3(0.2126, 0.7152, 0.0722)
+                    );
+
+                    illumination = lerp(
+                        lum.xxx,
+                        illumination,
+                        _LightSaturation
+                    );
+
+                    illumination = pow(
+                        max(illumination, 0.0),
+                        _LightContrast
+                    );
+                }
+
                 return half4(pigment.rgb * illumination, pigment.a);
             }
             ENDHLSL

@@ -1,18 +1,18 @@
-# Environment home — source handoff
+# Environment home — props V02 / surfaces R02
 
-Delivery: **HOME-SOURCES-01**, 2026-11-20. Source audit and furniture pin are ready; complete home art/camera integration is not.
+Foreground **HOME_FOREGROUND_01**: `output/art/journalist_home_foreground01/HANDOFF.md`. One right-edge sprite:256×1024, PPU426.666657, pivot(.5,0), root(3.73,0,-4.5), rotationX12, order300. Private unlit/white tint; opaque body, soft alpha. Composition proof is offline; programmer verifies ceiling/fade/travel.
 
-Open `output/art/journalist_home_sources/revision_01/source_map_v01.json`: exact paths, hashes, crop offsets, current Unity GUIDs, legacy placement and per-item limitations. `furniture_pin_v01.json` beside it pins the existing desk/chair/bed without moving dependencies.
+Open `Assets/_Game/Scenes/JournalistHome.unity`. Props V02 are applied; **HOME_SURFACES_02 is ready for programmer import**, not yet verified in Unity. Root `output/art/journalist_home_surface_polish01/READY.json` pins the preferred revision; R01 remains intact.
 
-**Sources/exports:** `output/art/sideview_asset_pack_01/sprites/` contains `telephone.png`, `radio_portable.png`, `envelope.png`, `travel_bag.png`: flat generated RGBA masters, **not layered paintings**. Corresponding cropped exports are in `output/art/motel_arrival_trial/v03_floor_integration/runtime/`; existing imports are in `Assets/_Game/Art/CurrentPlayable/`. Original prompts: `output/art/sideview_asset_pack_01/prompts.json`.
+Surface entry: `output/art/journalist_home_surface_polish01/revision_02/HANDOFF.md`. Flat accepted masters: `source/Stucco_art_edit.png`, `source/Wood_art_edit.png` there; exports: `exports/Stucco_HomeR02.png`, `exports/Wood_WideBoardsR02.png`. Recipe: `settings.json` + `tools/FinishR02.cs`; not a layered painting.
 
-Window, curtains and wooden home door remain baked into `output/art/motel_arrival_trial/v03_floor_integration/runtime/home_base.png`; no independent home masters found. Do not substitute motel dressing or ship that full-room plate as editable architecture.
+Eight courses give30cm floorboards and28.333cm lower-wall boards, three rows across85cm. With meshUV=world/2, shader `_UvTransform` is floor `[5/6,5/6,0,0]`, lower wood `[5/6,15/17,0,0]`, plaster `[1,1,0,0]`. `source/color_and_tiling_contract.json` defines roles/tints: PNG pigment, one material tint, separate runtime light.
 
-Furniture: `output/art/sprite_room_furniture_batch01/source/furniture_desk_v01.ora`, `furniture_chair_v01.ora`, `furniture_bed_v01.ora`; exports `sprites/desk.png`, `chair.png`, `bed.png` under that package. ORA separates artwork/contact/retouch; base artwork remains flattened. High-resolution flat masters, imagegen prompts and PowerShell/System.Drawing registration recipe are retained there.
+Current cabinet/door/window/curtains/phone/radio/envelope/bag masters and imagegen prompts: `output/art/journalist_home_props_v02/source/`; flat RGBA, not layered paintings. Exports: that package's `sprites/`; runtime: `Assets/_Game/Art/JournalistHome/Props_V02/`. `registration.json` records pivots/crops/PPU/hashes. Exterior was not replaced. Furniture ORA: `output/art/sprite_room_furniture_batch01/source/`.
 
-1. Select one mapped master; copy to a new revision.
-2. Edit locally in an RGBA/ORA-capable editor; preserve silhouette, canvas and semantic support. No new clues.
-3. Export PNG RGBA; record crop offset, pivot and hash. Never overwrite legacy dependencies.
-4. Check at960 against the final home camera, then give paths to ProBuilder/programmer.
+1. Copy consumed delivery into a new revision; edit one accepted master in Krita.
+2. Preserve prop registration; for surfaces adjust means/contrast in `settings.json` and retain8-course layout.
+3. Run surface `tools/build.ps1`; inspect960 comparisons. Run `python tools/publish.py` after review.
+4. Programmer imports UV/tint contract and checks actual R10 views; move FootAnchor/LeafAnchor, not gameplay triggers.
 
-Furniture is preprojected12°, D=263.4146341463415; legacy home was ortho2.25. Do not inherit stretching. Phone has elevated perspective; warm shading is baked. No pixel cleanup was necessary; final camera/light compatibility remains pending. Unity and character outputs untouched.
+Surface afters are labelled offline UV-ratio mockups; warm/ambient before frames are actual R10. Dim ambient is not neutral-lit. Strong orange hero lighting/dark trouser separation remain separate light-review limits. No hero/furniture edits. Props checks did not replay full gameplay/audio.

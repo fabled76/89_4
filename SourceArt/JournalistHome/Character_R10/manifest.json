@@ -1,0 +1,3943 @@
+{
+  "delivery_id": "CHARACTER_HOME_R10_V1",
+  "status": "READY_FOR_HOME_INTEGRATION",
+  "selected_revision": "owner_corrected_Character_R10",
+  "owner_acceptance": "Owner explicitly selected Character_R10 as current used version.",
+  "frame_count": 34,
+  "unchanged_character_exports": false,
+  "runtime_self_contained": true,
+  "manifest_chain_required": false,
+  "registration": {
+    "canvas_px": [
+      480,
+      640
+    ],
+    "root_px_top_left": [
+      240,
+      610
+    ],
+    "pivot_normalized_bottom_left": [
+      0.5,
+      0.046875
+    ],
+    "pixels_per_unit": 331.03447187244575,
+    "nominal_height_m": 1.7555281826609013,
+    "camera_reference_tilt_deg": 12,
+    "alpha": "straight RGBA",
+    "color_space": "sRGB",
+    "no_normalization_to_1_8m": true
+  },
+  "directions": {
+    "authored": "right",
+    "idle": "three_quarter",
+    "walk": "near_profile",
+    "left": "horizontal flip is an integration option, not independently validated art",
+    "up_down": "no independent view clips supplied"
+  },
+  "shadow_policy": {
+    "live": "ONE programmer soft floor oval",
+    "import_character_only": true,
+    "disable_evidence_contact_layer": true,
+    "contact_and_silhouette": "evidence/debug only; not simultaneous floor shadow renderers"
+  },
+  "clips": {
+    "walk": {
+      "frames": [
+        "runtime/character/walk_00.png",
+        "runtime/character/walk_01.png",
+        "runtime/character/walk_02.png",
+        "runtime/character/walk_03.png",
+        "runtime/character/walk_04.png",
+        "runtime/character/walk_05.png",
+        "runtime/character/walk_06.png",
+        "runtime/character/walk_07.png"
+      ],
+      "duration_s": 0.96,
+      "frame_durations_s": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "loop": true,
+      "end_root_displacement_m": 0.6911999999999999,
+      "root_samples_m": [
+        0.0,
+        0.08639999999999999,
+        0.17279999999999998,
+        0.2592,
+        0.34559999999999996,
+        0.43199999999999994,
+        0.5184,
+        0.6048
+      ]
+    },
+    "idle": {
+      "frames": [
+        "runtime/character/idle_00.png",
+        "runtime/character/idle_01.png",
+        "runtime/character/idle_02.png",
+        "runtime/character/idle_03.png",
+        "runtime/character/idle_04.png",
+        "runtime/character/idle_05.png",
+        "runtime/character/idle_06.png",
+        "runtime/character/idle_07.png"
+      ],
+      "duration_s": 4.0,
+      "frame_durations_s": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "loop": true,
+      "end_root_displacement_m": 0,
+      "root_samples_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "entry_turn": {
+      "frames": [
+        "runtime/character/entry_turn_00.png",
+        "runtime/character/entry_turn_01.png",
+        "runtime/character/entry_turn_02.png"
+      ],
+      "duration_s": 0.36,
+      "frame_durations_s": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "loop": false,
+      "end_root_displacement_m": 0,
+      "root_samples_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "entry_step": {
+      "frames": [
+        "runtime/character/entry_step_00.png",
+        "runtime/character/entry_step_01.png",
+        "runtime/character/entry_step_02.png",
+        "runtime/character/entry_step_03.png",
+        "runtime/character/entry_step_04.png"
+      ],
+      "duration_s": 0.6,
+      "frame_durations_s": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "loop": false,
+      "end_root_displacement_m": 0.1926150017881393,
+      "root_samples_m": [
+        0.0,
+        0.006207960185966488,
+        0.026328480629425048,
+        0.06260652115871429,
+        0.11728704160217283
+      ]
+    },
+    "exit_step": {
+      "frames": [
+        "runtime/character/exit_step_00.png",
+        "runtime/character/exit_step_01.png",
+        "runtime/character/exit_step_02.png",
+        "runtime/character/exit_step_03.png",
+        "runtime/character/exit_step_04.png"
+      ],
+      "duration_s": 0.6,
+      "frame_durations_s": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "loop": false,
+      "end_root_displacement_m": 0.2315266674613953,
+      "root_samples_m": [
+        0.0,
+        0.07937477341598512,
+        0.14370538694641116,
+        0.19150128051498413,
+        0.2212718940454102
+      ]
+    },
+    "exit_turn": {
+      "frames": [
+        "runtime/character/exit_turn_00.png",
+        "runtime/character/exit_turn_01.png",
+        "runtime/character/exit_turn_02.png"
+      ],
+      "duration_s": 0.36,
+      "frame_durations_s": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "loop": false,
+      "end_root_displacement_m": 0,
+      "root_samples_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "frame_metadata": {
+    "walk_00": {
+      "file": "walk_00.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 1,
+      "hip": [
+        230.0,
+        310.1593015373622
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            308.1593015373622
+          ],
+          "knee": [
+            223.5357985582524,
+            449.9546411524162
+          ],
+          "ankle": [
+            192.00346269553856,
+            575.2570684634829
+          ],
+          "reference_sole": [
+            200.2377946083531,
+            608.0
+          ],
+          "support_point": [
+            227.3327946083531,
+            608.0
+          ],
+          "pressure_point": [
+            213.7852946083531,
+            608.0
+          ],
+          "pressure_pivot": 0.4999999999999998,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 5.062500000000002,
+          "support_pivot": 1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            234.34059838281996,
+            259.49301279529686
+          ],
+          "wrist": [
+            247.02541307586156,
+            339.84284463210406
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            310.1593015373622
+          ],
+          "knee": [
+            290.4549905191086,
+            447.7815487149565
+          ],
+          "ankle": [
+            292.46299603234866,
+            576.9750253647585
+          ],
+          "reference_sole": [
+            308.64330808747036,
+            610.0
+          ],
+          "support_point": [
+            279.7383080874704,
+            610.0
+          ],
+          "pressure_point": [
+            279.7383080874704,
+            610.0
+          ],
+          "pressure_pivot": -1.0,
+          "planted": true,
+          "contact_strength": 0.35,
+          "pitch_deg": -10.0,
+          "support_pivot": -1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            221.65940161718004,
+            259.49301279529686
+          ],
+          "wrist": [
+            223.11989963625538,
+            340.82484509690113
+          ]
+        }
+      }
+    },
+    "walk_01": {
+      "file": "walk_01.png",
+      "duration_s": 0.12,
+      "root_advance_px": 28.60137836977931,
+      "root_advance_m": 0.08639999999999999,
+      "view_profile_weight": 1,
+      "hip": [
+        230.70710678118655,
+        310.7439121876186
+      ],
+      "body_roll_deg": 0.3889087296526012,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.70710678118655,
+            308.7439121876186
+          ],
+          "knee": [
+            212.23325378134845,
+            447.5891365333353
+          ],
+          "ankle": [
+            170.11148875370802,
+            569.7396314400708
+          ],
+          "reference_sole": [
+            174.20607132648365,
+            605.4674654682209
+          ],
+          "support_point": [
+            200.69249222492115,
+            605.4674654682209
+          ],
+          "pressure_point": [
+            200.69249222492115,
+            605.4674654682209
+          ],
+          "pressure_pivot": 0.9775390625,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 12.289062499999993,
+          "support_pivot": 0.9775390625,
+          "shoulder": [
+            229.67100422378925,
+            168.73360801397578
+          ],
+          "elbow": [
+            234.69659704478582,
+            260.1491067917954
+          ],
+          "wrist": [
+            246.22381409600496,
+            340.6731607573906
+          ]
+        },
+        "near": {
+          "hip": [
+            246.70710678118655,
+            310.7439121876186
+          ],
+          "knee": [
+            284.62221153157117,
+            450.3095739100933
+          ],
+          "ankle": [
+            269.241929717691,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            280.041929717691,
+            610.0
+          ],
+          "support_point": [
+            280.041929717691,
+            610.0
+          ],
+          "pressure_point": [
+            276.4976093441559,
+            610.0
+          ],
+          "pressure_pivot": -0.12261962890625,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            229.67100422378925,
+            168.73360801397578
+          ],
+          "elbow": [
+            224.6454114027927,
+            260.1491067917954
+          ],
+          "wrist": [
+            227.2761739095767,
+            341.45149967560235
+          ]
+        }
+      }
+    },
+    "walk_02": {
+      "file": "walk_02.png",
+      "duration_s": 0.12,
+      "root_advance_px": 57.20275673955862,
+      "root_advance_m": 0.17279999999999998,
+      "view_profile_weight": 1,
+      "hip": [
+        231.0,
+        304.920700457109
+      ],
+      "body_roll_deg": 0.55,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            253.0,
+            302.920700457109
+          ],
+          "knee": [
+            285.7079104584557,
+            443.7976740677972
+          ],
+          "ankle": [
+            216.12068179546822,
+            552.6673397327988
+          ],
+          "reference_sole": [
+            215.43227686729838,
+            591.6314232077935
+          ],
+          "support_point": [
+            225.38122217979839,
+            591.6314232077935
+          ],
+          "pressure_point": [
+            225.38122217979839,
+            591.6314232077935
+          ],
+          "pressure_pivot": 0.3671874999999998,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 20.0,
+          "support_pivot": 0.3671874999999998,
+          "shoulder": [
+            230.36317335772273,
+            162.90804450057922
+          ],
+          "elbow": [
+            231.12832209391664,
+            254.4583833716697
+          ],
+          "wrist": [
+            238.89499813101804,
+            335.431704554234
+          ]
+        },
+        "near": {
+          "hip": [
+            247.0,
+            304.920700457109
+          ],
+          "knee": [
+            246.9443702793469,
+            449.5447856075399
+          ],
+          "ankle": [
+            240.6405513479117,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            251.4405513479117,
+            610.0
+          ],
+          "support_point": [
+            251.4405513479117,
+            610.0
+          ],
+          "pressure_point": [
+            251.4405513479117,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            230.36317335772273,
+            162.90804450057922
+          ],
+          "elbow": [
+            229.59802462152882,
+            254.4583833716697
+          ],
+          "wrist": [
+            236.01021150804854,
+            335.55020699977877
+          ]
+        }
+      }
+    },
+    "walk_03": {
+      "file": "walk_03.png",
+      "duration_s": 0.12,
+      "root_advance_px": 85.80413510933793,
+      "root_advance_m": 0.2592,
+      "view_profile_weight": 1,
+      "hip": [
+        230.70710678118655,
+        307.0508590489135
+      ],
+      "body_roll_deg": 0.3889087296526012,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.70710678118655,
+            305.0508590489135
+          ],
+          "knee": [
+            288.8053547603188,
+            445.0974427027177
+          ],
+          "ankle": [
+            274.97785983564523,
+            573.5645080506592
+          ],
+          "reference_sole": [
+            290.1757226851982,
+            606.3759186482667
+          ],
+          "support_point": [
+            274.67880373988567,
+            606.3759186482667
+          ],
+          "pressure_point": [
+            274.67880373988567,
+            606.3759186482667
+          ],
+          "pressure_pivot": -0.5361328125,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -8.2452392578125,
+          "support_pivot": -0.5361328125,
+          "shoulder": [
+            229.67100422378925,
+            165.04055487527066
+          ],
+          "elbow": [
+            225.72620208279713,
+            256.5090660475229
+          ],
+          "wrist": [
+            229.31769371253148,
+            337.7746872404575
+          ]
+        },
+        "near": {
+          "hip": [
+            246.70710678118655,
+            307.0508590489135
+          ],
+          "knee": [
+            231.67426737474779,
+            450.8915446689602
+          ],
+          "ankle": [
+            212.0391729781324,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            222.8391729781324,
+            610.0
+          ],
+          "support_point": [
+            222.8391729781324,
+            610.0
+          ],
+          "pressure_point": [
+            222.8391729781324,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            229.67100422378925,
+            165.04055487527066
+          ],
+          "elbow": [
+            233.61580636478138,
+            256.5090660475229
+          ],
+          "wrist": [
+            244.1905045900647,
+            337.16373582828754
+          ]
+        }
+      }
+    },
+    "walk_04": {
+      "file": "walk_04.png",
+      "duration_s": 0.12,
+      "root_advance_px": 114.40551347911725,
+      "root_advance_m": 0.34559999999999996,
+      "view_profile_weight": 1,
+      "hip": [
+        230.0,
+        310.1593015373622
+      ],
+      "body_roll_deg": 6.735557395310444e-17,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            308.1593015373622
+          ],
+          "knee": [
+            296.4549905191086,
+            445.7815487149565
+          ],
+          "ankle": [
+            298.46299603234866,
+            574.9750253647585
+          ],
+          "reference_sole": [
+            314.64330808747036,
+            608.0
+          ],
+          "support_point": [
+            285.7383080874704,
+            608.0
+          ],
+          "pressure_point": [
+            285.7383080874704,
+            608.0
+          ],
+          "pressure_pivot": -1.0,
+          "planted": true,
+          "contact_strength": 0.35,
+          "pitch_deg": -10.0,
+          "support_pivot": -1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            221.65940161718004,
+            259.49301279529686
+          ],
+          "wrist": [
+            223.11989963625538,
+            340.82484509690113
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            310.1593015373622
+          ],
+          "knee": [
+            217.5357985582524,
+            451.9546411524162
+          ],
+          "ankle": [
+            186.00346269553856,
+            577.2570684634829
+          ],
+          "reference_sole": [
+            194.2377946083531,
+            610.0
+          ],
+          "support_point": [
+            221.3327946083531,
+            610.0
+          ],
+          "pressure_point": [
+            207.7852946083531,
+            610.0
+          ],
+          "pressure_pivot": 0.4999999999999998,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 5.062500000000002,
+          "support_pivot": 1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            234.34059838281996,
+            259.49301279529686
+          ],
+          "wrist": [
+            247.02541307586156,
+            339.84284463210406
+          ]
+        }
+      }
+    },
+    "walk_05": {
+      "file": "walk_05.png",
+      "duration_s": 0.12,
+      "root_advance_px": 143.00689184889654,
+      "root_advance_m": 0.43199999999999994,
+      "view_profile_weight": 1,
+      "hip": [
+        229.29289321881345,
+        310.3005732362153
+      ],
+      "body_roll_deg": -0.38890872965260115,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            251.29289321881345,
+            308.3005732362153
+          ],
+          "knee": [
+            288.4559036567758,
+            448.0683798135985
+          ],
+          "ankle": [
+            275.241929717691,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            286.041929717691,
+            608.0
+          ],
+          "support_point": [
+            286.041929717691,
+            608.0
+          ],
+          "pressure_point": [
+            282.4976093441559,
+            608.0
+          ],
+          "pressure_pivot": -0.12261962890625,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            226.32908792262643,
+            168.31741980537234
+          ],
+          "elbow": [
+            221.30349510162986,
+            259.732918583192
+          ],
+          "wrist": [
+            223.93425760841387,
+            341.0353114669989
+          ]
+        },
+        "near": {
+          "hip": [
+            245.29289321881345,
+            310.3005732362153
+          ],
+          "knee": [
+            205.57132667094268,
+            449.36288391473084
+          ],
+          "ankle": [
+            164.11148875370802,
+            571.7396314400708
+          ],
+          "reference_sole": [
+            168.20607132648365,
+            607.4674654682209
+          ],
+          "support_point": [
+            194.69249222492115,
+            607.4674654682209
+          ],
+          "pressure_point": [
+            194.69249222492115,
+            607.4674654682209
+          ],
+          "pressure_pivot": 0.9775390625,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 12.289062499999993,
+          "support_pivot": 0.9775390625,
+          "shoulder": [
+            226.32908792262643,
+            168.31741980537234
+          ],
+          "elbow": [
+            231.354680743623,
+            259.732918583192
+          ],
+          "wrist": [
+            242.88189779484213,
+            340.25697254878713
+          ]
+        }
+      }
+    },
+    "walk_06": {
+      "file": "walk_06.png",
+      "duration_s": 0.12,
+      "root_advance_px": 171.60827021867587,
+      "root_advance_m": 0.5184,
+      "view_profile_weight": 1,
+      "hip": [
+        229.0,
+        304.8815373547195
+      ],
+      "body_roll_deg": -0.55,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            251.0,
+            302.8815373547195
+          ],
+          "knee": [
+            252.00116932241787,
+            447.5021678340973
+          ],
+          "ankle": [
+            246.6405513479117,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            257.4405513479117,
+            608.0
+          ],
+          "support_point": [
+            257.4405513479117,
+            608.0
+          ],
+          "pressure_point": [
+            257.4405513479117,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            225.63701093440108,
+            162.90727805203935
+          ],
+          "elbow": [
+            224.87186219820717,
+            254.45761692312982
+          ],
+          "wrist": [
+            231.2840490847269,
+            335.5494405512389
+          ]
+        },
+        "near": {
+          "hip": [
+            245.0,
+            304.8815373547195
+          ],
+          "knee": [
+            279.11892808628517,
+            445.42344514918415
+          ],
+          "ankle": [
+            210.12068179546822,
+            554.6673397327988
+          ],
+          "reference_sole": [
+            209.43227686729838,
+            593.6314232077935
+          ],
+          "support_point": [
+            219.38122217979839,
+            593.6314232077935
+          ],
+          "pressure_point": [
+            219.38122217979839,
+            593.6314232077935
+          ],
+          "pressure_pivot": 0.3671874999999998,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 20.0,
+          "support_pivot": 0.3671874999999998,
+          "shoulder": [
+            225.63701093440108,
+            162.90727805203935
+          ],
+          "elbow": [
+            226.40215967059498,
+            254.45761692312982
+          ],
+          "wrist": [
+            234.1688357076964,
+            335.4309381056941
+          ]
+        }
+      }
+    },
+    "walk_07": {
+      "file": "walk_07.png",
+      "duration_s": 0.12,
+      "root_advance_px": 200.2096485884552,
+      "root_advance_m": 0.6048,
+      "view_profile_weight": 1,
+      "hip": [
+        229.29289321881345,
+        306.87405041917594
+      ],
+      "body_roll_deg": -0.38890872965260126,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            251.29289321881345,
+            304.87405041917594
+          ],
+          "knee": [
+            237.00912335266793,
+            448.7910508696991
+          ],
+          "ankle": [
+            218.0391729781324,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            228.8391729781324,
+            608.0
+          ],
+          "support_point": [
+            228.8391729781324,
+            608.0
+          ],
+          "pressure_point": [
+            228.8391729781324,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            226.32908792262643,
+            164.89089698833297
+          ],
+          "elbow": [
+            230.27389006361855,
+            256.3594081605852
+          ],
+          "wrist": [
+            240.84858828890188,
+            337.01407794134985
+          ]
+        },
+        "near": {
+          "hip": [
+            245.29289321881345,
+            306.87405041917594
+          ],
+          "knee": [
+            304.89185100945923,
+            438.64693583394444
+          ],
+          "ankle": [
+            268.97785983564523,
+            562.7645080506591
+          ],
+          "reference_sole": [
+            284.1757226851982,
+            595.5759186482667
+          ],
+          "support_point": [
+            268.67880373988567,
+            595.5759186482667
+          ],
+          "pressure_point": [
+            268.67880373988567,
+            595.5759186482667
+          ],
+          "pressure_pivot": -0.5361328125,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -8.2452392578125,
+          "support_pivot": -0.5361328125,
+          "shoulder": [
+            226.32908792262643,
+            164.89089698833297
+          ],
+          "elbow": [
+            222.3842857816343,
+            256.3594081605852
+          ],
+          "wrist": [
+            225.97577741136865,
+            337.62502935351984
+          ]
+        }
+      }
+    },
+    "idle_00": {
+      "file": "idle_00.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0.0,
+      "upper_sway_px": 0.0,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            285.0,
+            159.90000000000003
+          ],
+          "elbow": [
+            283.402170474583,
+            251.43959220363456
+          ],
+          "wrist": [
+            289.0765069616548,
+            332.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            191.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            200.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "idle_01": {
+      "file": "idle_01.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.07071067811865475,
+      "breath": 0.1464466094067262,
+      "upper_sway_px": 0.6363961030678928,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            285.73093272002905,
+            159.74899821534456
+          ],
+          "elbow": [
+            284.35905210599236,
+            251.29225544153695
+          ],
+          "wrist": [
+            290.3166091885517,
+            332.41874626671716
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.579622033431,
+            163.63157172001527
+          ],
+          "elbow": [
+            191.89501405991675,
+            255.17565805996765
+          ],
+          "wrist": [
+            200.23096725254237,
+            336.09235525140247
+          ]
+        }
+      }
+    },
+    "idle_02": {
+      "file": "idle_02.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.1,
+      "breath": 0.49999999999999994,
+      "upper_sway_px": 0.9,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            286.1810417590712,
+            159.2478310018379
+          ],
+          "elbow": [
+            284.9027547752531,
+            250.79244298084518
+          ],
+          "wrist": [
+            291.143459862347,
+            331.8976438006195
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.67420590038864,
+            163.0811460505478
+          ],
+          "elbow": [
+            191.87260466303613,
+            254.62683868764395
+          ],
+          "wrist": [
+            200.3048654981127,
+            335.53355643845396
+          ]
+        }
+      }
+    },
+    "idle_03": {
+      "file": "idle_03.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.07071067811865475,
+      "breath": 0.8535533905932737,
+      "upper_sway_px": 0.6363961030678928,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            286.0857948379828,
+            158.68877518350575
+          ],
+          "elbow": [
+            284.7139142239461,
+            250.23203240969815
+          ],
+          "wrist": [
+            291.07188098005867,
+            331.32812515607014
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.22737790869073,
+            162.57047602377202
+          ],
+          "elbow": [
+            191.54276993517647,
+            254.11456236372442
+          ],
+          "wrist": [
+            200.27806817163403,
+            334.98912304086286
+          ]
+        }
+      }
+    },
+    "idle_04": {
+      "file": "idle_04.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 1.2246467991473533e-17,
+      "breath": 1.0,
+      "upper_sway_px": 1.1021821192326179e-16,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            285.5,
+            158.40000000000003
+          ],
+          "elbow": [
+            283.902170474583,
+            249.93959220363456
+          ],
+          "wrist": [
+            290.14287556167693,
+            331.0447930234089
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            189.5,
+            162.40000000000003
+          ],
+          "elbow": [
+            191.097829525417,
+            253.93959220363456
+          ],
+          "wrist": [
+            200.16526363215547,
+            334.77758845985034
+          ]
+        }
+      }
+    },
+    "idle_05": {
+      "file": "idle_05.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": -0.07071067811865474,
+      "breath": 0.8535533905932738,
+      "upper_sway_px": -0.6363961030678927,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            284.76767413281266,
+            158.55196706240275
+          ],
+          "elbow": [
+            282.94390543054453,
+            250.0873365526748
+          ],
+          "wrist": [
+            288.90146251310387,
+            331.213827377855
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            188.91913027421023,
+            162.67026012978886
+          ],
+          "elbow": [
+            190.79938208836097,
+            254.20448680547221
+          ],
+          "wrist": [
+            200.03356113631327,
+            335.0236054427746
+          ]
+        }
+      }
+    },
+    "idle_06": {
+      "file": "idle_06.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": -0.1,
+      "breath": 0.5000000000000001,
+      "upper_sway_px": -0.9,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            284.3187899398471,
+            159.05497221740617
+          ],
+          "elbow": [
+            282.4014373418797,
+            250.58842926462506
+          ],
+          "wrist": [
+            288.0757738289515,
+            331.7352215945224
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            188.8259167080917,
+            163.2216449840026
+          ],
+          "elbow": [
+            190.8231465759073,
+            254.7533939722914
+          ],
+          "wrist": [
+            199.96112168083852,
+            335.58344661969267
+          ]
+        }
+      }
+    },
+    "idle_07": {
+      "file": "idle_07.png",
+      "duration_s": 0.5,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": -0.07071067811865477,
+      "breath": 0.14644660940672632,
+      "upper_sway_px": -0.636396103067893,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            284.4154300080724,
+            159.613062758646
+          ],
+          "elbow": [
+            282.5916613058043,
+            251.14843224891806
+          ],
+          "wrist": [
+            288.14866353305194,
+            332.3033441535364
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            189.27399239216393,
+            163.73048316162763
+          ],
+          "elbow": [
+            191.15424420631467,
+            255.264709837311
+          ],
+          "wrist": [
+            199.98934582228304,
+            336.1284283978342
+          ]
+        }
+      }
+    },
+    "entry_turn_00": {
+      "file": "entry_turn_00.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0.0,
+      "upper_sway_px": 0.0,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            285.0,
+            159.90000000000003
+          ],
+          "elbow": [
+            283.402170474583,
+            251.43959220363456
+          ],
+          "wrist": [
+            289.0765069616548,
+            332.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            191.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            200.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "entry_turn_01": {
+      "file": "entry_turn_01.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0.25925925925925924,
+      "hip": [
+        227.40192378864668,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            255.3278497145726,
+            300.93703703703704
+          ],
+          "knee": [
+            294.77726319095126,
+            440.07679726622024
+          ],
+          "ankle": [
+            270.0888888888889,
+            566.9053061643597
+          ],
+          "reference_sole": [
+            281.77777777777777,
+            598.3053061643598
+          ],
+          "support_point": [
+            281.77777777777777,
+            598.3053061643598
+          ],
+          "pressure_point": [
+            281.77777777777777,
+            598.3053061643598
+          ],
+          "pressure_pivot": 0,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            267.62414601086886,
+            160.93703703703704
+          ],
+          "elbow": [
+            266.02631648545184,
+            252.47662924067157
+          ],
+          "wrist": [
+            271.70065297252364,
+            333.6234215705689
+          ]
+        },
+        "near": {
+          "hip": [
+            231.55007193679484,
+            305.90000000000003
+          ],
+          "knee": [
+            236.68688472831892,
+            450.4328414396179
+          ],
+          "ankle": [
+            220.3111111111111,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            197.25377564049853,
+            163.90000000000003
+          ],
+          "elbow": [
+            198.85160516591554,
+            255.43959220363456
+          ],
+          "wrist": [
+            207.35446721185068,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "entry_turn_02": {
+      "file": "entry_turn_02.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0.7407407407407407,
+      "hip": [
+        227.40192378864668,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            251.47599786272076,
+            302.862962962963
+          ],
+          "knee": [
+            287.8077882516231,
+            442.8491412356831
+          ],
+          "ankle": [
+            259.11111111111114,
+            568.8312320902858
+          ],
+          "reference_sole": [
+            270.22222222222223,
+            600.2312320902857
+          ],
+          "support_point": [
+            270.22222222222223,
+            600.2312320902857
+          ],
+          "pressure_point": [
+            270.22222222222223,
+            600.2312320902857
+          ],
+          "pressure_pivot": 0,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            240.17970156642446,
+            162.862962962963
+          ],
+          "elbow": [
+            238.58187204100744,
+            254.4025551665975
+          ],
+          "wrist": [
+            244.25620852807927,
+            335.5493474964949
+          ]
+        },
+        "near": {
+          "hip": [
+            239.25377564049853,
+            305.90000000000003
+          ],
+          "knee": [
+            237.91731969063022,
+            450.5179206936643
+          ],
+          "ankle": [
+            220.88888888888889,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            215.55007193679484,
+            163.90000000000003
+          ],
+          "elbow": [
+            217.14790146221185,
+            255.43959220363456
+          ],
+          "wrist": [
+            225.65076350814698,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "entry_step_00": {
+      "file": "entry_step_00.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            303.90000000000003
+          ],
+          "knee": [
+            265.0426451731925,
+            447.9347822824442
+          ],
+          "ankle": [
+            253.2,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            264.0,
+            608.0
+          ],
+          "support_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            226.402170474583,
+            255.43959220363456
+          ],
+          "wrist": [
+            232.07650696165481,
+            336.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            305.90000000000003
+          ],
+          "knee": [
+            233.9302635296085,
+            450.0195703636401
+          ],
+          "ankle": [
+            221.2,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            229.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            238.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "entry_step_01": {
+      "file": "entry_step_01.png",
+      "duration_s": 0.12,
+      "root_advance_px": 2.0550488215665865,
+      "root_advance_m": 0.006207960185966488,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        306.3429673598857
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            304.3429673598857
+          ],
+          "knee": [
+            266.1872913721182,
+            448.26951065120323
+          ],
+          "ankle": [
+            251.14495117843342,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            261.9449511784334,
+            608.0
+          ],
+          "support_point": [
+            261.9449511784334,
+            608.0
+          ],
+          "pressure_point": [
+            261.9449511784334,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            164.34296735988568
+          ],
+          "elbow": [
+            227.22823170738863,
+            255.89325066748947
+          ],
+          "wrist": [
+            233.6345552229494,
+            336.9855377175781
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            306.3429673598857
+          ],
+          "knee": [
+            275.6439380308706,
+            447.89637084523747
+          ],
+          "ankle": [
+            233.1822603516394,
+            569.9291222838133
+          ],
+          "reference_sole": [
+            244.5471245802616,
+            601.5436606057575
+          ],
+          "support_point": [
+            241.54100458026159,
+            601.5436606057575
+          ],
+          "pressure_point": [
+            241.54100458026159,
+            601.5436606057575
+          ],
+          "pressure_pivot": -0.10400000000000002,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -1.04,
+          "support_pivot": -0.10400000000000002,
+          "shoulder": [
+            228.0,
+            164.34296735988568
+          ],
+          "elbow": [
+            228.77176829261137,
+            255.89325066748947
+          ],
+          "wrist": [
+            236.54429909527423,
+            336.8660100679302
+          ]
+        }
+      }
+    },
+    "entry_step_02": {
+      "file": "entry_step_02.png",
+      "duration_s": 0.12,
+      "root_advance_px": 8.715634680365639,
+      "root_advance_m": 0.026328480629425048,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        307.3992741411515
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            305.3992741411515
+          ],
+          "knee": [
+            266.5522459713791,
+            449.28937539017204
+          ],
+          "ankle": [
+            244.48436531963438,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            255.28436531963436,
+            608.0
+          ],
+          "support_point": [
+            255.28436531963436,
+            608.0
+          ],
+          "pressure_point": [
+            255.28436531963436,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            165.39927414115152
+          ],
+          "elbow": [
+            229.19819833675828,
+            256.94496940174685
+          ],
+          "wrist": [
+            237.34781345400728,
+            337.88064616694544
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            307.3992741411515
+          ],
+          "knee": [
+            302.11887180348657,
+            440.69143943142177
+          ],
+          "ankle": [
+            260.0236452070673,
+            562.85108249246
+          ],
+          "reference_sole": [
+            272.70710606428366,
+            594.935054207515
+          ],
+          "support_point": [
+            262.5325460642837,
+            594.935054207515
+          ],
+          "pressure_point": [
+            262.5325460642837,
+            594.935054207515
+          ],
+          "pressure_pivot": -0.3520000000000001,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -3.520000000000001,
+          "support_pivot": -0.3520000000000001,
+          "shoulder": [
+            228.0,
+            165.39927414115152
+          ],
+          "elbow": [
+            226.80180166324172,
+            256.94496940174685
+          ],
+          "wrist": [
+            232.83033029022585,
+            338.0662171892016
+          ]
+        }
+      }
+    },
+    "entry_step_03": {
+      "file": "entry_step_03.png",
+      "duration_s": 0.12,
+      "root_advance_px": 20.724916667546086,
+      "root_advance_m": 0.06260652115871429,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        308.6600273962107
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            306.6600273962107
+          ],
+          "knee": [
+            262.7707909427366,
+            450.88249153662383
+          ],
+          "ankle": [
+            233.17523699345014,
+            576.656454189627
+          ],
+          "reference_sole": [
+            243.2750833324539,
+            608.0
+          ],
+          "support_point": [
+            250.29971296208353,
+            608.0
+          ],
+          "pressure_point": [
+            250.29971296208353,
+            608.0
+          ],
+          "pressure_pivot": 0.2592592592592592,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 1.3125,
+          "support_pivot": 0.2592592592592592,
+          "shoulder": [
+            228.0,
+            166.6600273962107
+          ],
+          "elbow": [
+            231.54864561432245,
+            258.144764452749
+          ],
+          "wrist": [
+            241.77395627281925,
+            338.84447338615985
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            308.6600273962107
+          ],
+          "knee": [
+            314.6708318463585,
+            435.94099986968786
+          ],
+          "ankle": [
+            288.00976233809087,
+            562.3695325182932
+          ],
+          "reference_sole": [
+            302.2578560669219,
+            594.935054207515
+          ],
+          "support_point": [
+            283.5274160669219,
+            594.935054207515
+          ],
+          "pressure_point": [
+            283.5274160669219,
+            594.935054207515
+          ],
+          "pressure_pivot": -0.648,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -6.48,
+          "support_pivot": -0.648,
+          "shoulder": [
+            228.0,
+            166.6600273962107
+          ],
+          "elbow": [
+            224.45135438567755,
+            258.144764452749
+          ],
+          "wrist": [
+            228.39474656677004,
+            339.39407003812676
+          ]
+        }
+      }
+    },
+    "entry_step_04": {
+      "file": "entry_step_04.png",
+      "duration_s": 0.12,
+      "root_advance_px": 38.82605387425686,
+      "root_advance_m": 0.11728704160217283,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        309.7163341774765
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            307.7163341774765
+          ],
+          "knee": [
+            254.2267239094843,
+            452.32328698713854
+          ],
+          "ankle": [
+            216.29991316661457,
+            575.8406684436716
+          ],
+          "reference_sole": [
+            225.17394612574316,
+            608.0
+          ],
+          "support_point": [
+            245.24431649611353,
+            608.0
+          ],
+          "pressure_point": [
+            245.24431649611353,
+            608.0
+          ],
+          "pressure_pivot": 0.7407407407407408,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 3.7500000000000013,
+          "support_pivot": 0.7407407407407408,
+          "shoulder": [
+            228.0,
+            167.71633417747648
+          ],
+          "elbow": [
+            233.5162018060728,
+            259.10354070899643
+          ],
+          "wrist": [
+            245.47547331664845,
+            339.5645612402843
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            309.7163341774765
+          ],
+          "knee": [
+            309.64316403208966,
+            439.58425466690846
+          ],
+          "ankle": [
+            303.38174456155326,
+            568.6415331180604
+          ],
+          "reference_sole": [
+            318.97728620303224,
+            601.5436606057575
+          ],
+          "support_point": [
+            293.0784062030322,
+            601.5436606057575
+          ],
+          "pressure_point": [
+            293.0784062030322,
+            601.5436606057575
+          ],
+          "pressure_pivot": -0.8960000000000001,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -8.96,
+          "support_pivot": -0.8960000000000001,
+          "shoulder": [
+            228.0,
+            167.71633417747648
+          ],
+          "elbow": [
+            222.4837981939272,
+            259.10354070899643
+          ],
+          "wrist": [
+            224.67812447841388,
+            340.41888324751875
+          ]
+        }
+      }
+    },
+    "exit_step_00": {
+      "file": "exit_step_00.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 1,
+      "hip": [
+        230.0,
+        310.1593015373622
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            308.1593015373622
+          ],
+          "knee": [
+            223.5357985582524,
+            449.9546411524162
+          ],
+          "ankle": [
+            192.00346269553856,
+            575.2570684634829
+          ],
+          "reference_sole": [
+            200.2377946083531,
+            608.0
+          ],
+          "support_point": [
+            227.3327946083531,
+            608.0
+          ],
+          "pressure_point": [
+            213.7852946083531,
+            608.0
+          ],
+          "pressure_pivot": 0.4999999999999998,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 5.062500000000002,
+          "support_pivot": 1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            234.34059838281996,
+            259.49301279529686
+          ],
+          "wrist": [
+            247.02541307586156,
+            339.84284463210406
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            310.1593015373622
+          ],
+          "knee": [
+            290.4549905191086,
+            447.7815487149565
+          ],
+          "ankle": [
+            292.46299603234866,
+            576.9750253647585
+          ],
+          "reference_sole": [
+            308.64330808747036,
+            610.0
+          ],
+          "support_point": [
+            279.7383080874704,
+            610.0
+          ],
+          "pressure_point": [
+            279.7383080874704,
+            610.0
+          ],
+          "pressure_pivot": -1.0,
+          "planted": true,
+          "contact_strength": 0.35,
+          "pitch_deg": -10.0,
+          "support_pivot": -1,
+          "shoulder": [
+            228.0,
+            168.15930153736218
+          ],
+          "elbow": [
+            221.65940161718004,
+            259.49301279529686
+          ],
+          "wrist": [
+            223.11989963625538,
+            340.82484509690113
+          ]
+        }
+      }
+    },
+    "exit_step_01": {
+      "file": "exit_step_01.png",
+      "duration_s": 0.12,
+      "root_advance_px": 26.27578619775568,
+      "root_advance_m": 0.07937477341598512,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        309.71633417747654
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            307.71633417747654
+          ],
+          "knee": [
+            231.9520096291842,
+            450.9441498501194
+          ],
+          "ankle": [
+            176.15131139440493,
+            567.4828497378188
+          ],
+          "reference_sole": [
+            188.56418181242563,
+            599.5436606057575
+          ],
+          "support_point": [
+            210.02342181242562,
+            599.5436606057575
+          ],
+          "pressure_point": [
+            210.02342181242562,
+            599.5436606057575
+          ],
+          "pressure_pivot": 0.7919999999999999,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -3.389782018339785,
+          "support_pivot": 0.7919999999999999,
+          "shoulder": [
+            228.0,
+            167.71633417747654
+          ],
+          "elbow": [
+            233.5162018060728,
+            259.10354070899643
+          ],
+          "wrist": [
+            245.47547331664845,
+            339.5645612402843
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            309.71633417747654
+          ],
+          "knee": [
+            283.0499546181985,
+            449.51415234018725
+          ],
+          "ankle": [
+            270.219115271478,
+            578.0845846201746
+          ],
+          "reference_sole": [
+            282.3675218897147,
+            610.0
+          ],
+          "support_point": [
+            253.46252188971468,
+            610.0
+          ],
+          "pressure_point": [
+            274.8736330008258,
+            610.0
+          ],
+          "pressure_pivot": -0.2592592592592592,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": -2.5925925925925917,
+          "support_pivot": -1,
+          "shoulder": [
+            228.0,
+            167.71633417747654
+          ],
+          "elbow": [
+            222.4837981939272,
+            259.10354070899643
+          ],
+          "wrist": [
+            224.67812447841388,
+            340.41888324751875
+          ]
+        }
+      }
+    },
+    "exit_step_02": {
+      "file": "exit_step_02.png",
+      "duration_s": 0.12,
+      "root_advance_px": 47.57143687303068,
+      "root_advance_m": 0.14370538694641116,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        308.6600273962107
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            306.6600273962107
+          ],
+          "knee": [
+            256.82872205733906,
+            451.2034898687759
+          ],
+          "ankle": [
+            187.45411317493736,
+            560.2087656008154
+          ],
+          "reference_sole": [
+            202.0890984799717,
+            592.935054207515
+          ],
+          "support_point": [
+            210.1092184799717,
+            592.935054207515
+          ],
+          "pressure_point": [
+            210.1092184799717,
+            592.935054207515
+          ],
+          "pressure_pivot": 0.2959999999999998,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -7.608452130361228,
+          "support_pivot": 0.2959999999999998,
+          "shoulder": [
+            228.0,
+            166.6600273962107
+          ],
+          "elbow": [
+            231.54864561432245,
+            258.144764452749
+          ],
+          "wrist": [
+            241.77395627281925,
+            338.84447338615985
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            308.6600273962107
+          ],
+          "knee": [
+            271.12557582586453,
+            451.08486560810275
+          ],
+          "ankle": [
+            250.27187121443967,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            261.0718712144397,
+            610.0
+          ],
+          "support_point": [
+            261.0718712144397,
+            610.0
+          ],
+          "pressure_point": [
+            261.0718712144397,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": -0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            166.6600273962107
+          ],
+          "elbow": [
+            224.45135438567755,
+            258.144764452749
+          ],
+          "wrist": [
+            228.39474656677004,
+            339.39407003812676
+          ]
+        }
+      }
+    },
+    "exit_step_03": {
+      "file": "exit_step_03.png",
+      "duration_s": 0.12,
+      "root_advance_px": 63.39352525817486,
+      "root_advance_m": 0.19150128051498413,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        307.3992741411515
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            305.3992741411515
+          ],
+          "knee": [
+            276.8176204026718,
+            447.87809648964577
+          ],
+          "ankle": [
+            212.9677396506995,
+            560.2087656008154
+          ],
+          "reference_sole": [
+            227.82704208464622,
+            592.935054207515
+          ],
+          "support_point": [
+            219.27116208464622,
+            592.935054207515
+          ],
+          "pressure_point": [
+            219.27116208464622,
+            592.935054207515
+          ],
+          "pressure_pivot": -0.29600000000000004,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -7.60845213036123,
+          "support_pivot": -0.29600000000000004,
+          "shoulder": [
+            228.0,
+            165.39927414115152
+          ],
+          "elbow": [
+            229.19819833675828,
+            256.94496940174685
+          ],
+          "wrist": [
+            237.34781345400728,
+            337.88064616694544
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            307.3992741411515
+          ],
+          "knee": [
+            257.885865437945,
+            451.5341252461357
+          ],
+          "ankle": [
+            234.4497828292955,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            245.2497828292955,
+            610.0
+          ],
+          "support_point": [
+            245.2497828292955,
+            610.0
+          ],
+          "pressure_point": [
+            245.2497828292955,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": -0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            165.39927414115152
+          ],
+          "elbow": [
+            226.80180166324172,
+            256.94496940174685
+          ],
+          "wrist": [
+            232.83033029022585,
+            338.0662171892016
+          ]
+        }
+      }
+    },
+    "exit_step_04": {
+      "file": "exit_step_04.png",
+      "duration_s": 0.12,
+      "root_advance_px": 73.24862458553814,
+      "root_advance_m": 0.2212718940454102,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        306.34296735988573
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            304.34296735988573
+          ],
+          "knee": [
+            283.0308112238787,
+            445.59882690225265
+          ],
+          "ankle": [
+            239.50754523987416,
+            567.2570030068193
+          ],
+          "reference_sole": [
+            252.79251010010404,
+            599.5436606057575
+          ],
+          "support_point": [
+            229.89975010010403,
+            599.5436606057575
+          ],
+          "pressure_point": [
+            229.89975010010403,
+            599.5436606057575
+          ],
+          "pressure_pivot": -0.7920000000000003,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": -4.702282018339786,
+          "support_pivot": -0.7920000000000003,
+          "shoulder": [
+            228.0,
+            164.34296735988573
+          ],
+          "elbow": [
+            227.22823170738863,
+            255.89325066748953
+          ],
+          "wrist": [
+            233.6345552229494,
+            336.98553771757815
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            306.34296735988573
+          ],
+          "knee": [
+            244.6763588015324,
+            450.96100591055415
+          ],
+          "ankle": [
+            224.5946835019322,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            235.3946835019322,
+            610.0
+          ],
+          "support_point": [
+            235.3946835019322,
+            610.0
+          ],
+          "pressure_point": [
+            235.3946835019322,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": -0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            164.34296735988573
+          ],
+          "elbow": [
+            228.77176829261137,
+            255.89325066748953
+          ],
+          "wrist": [
+            236.54429909527423,
+            336.86601006793023
+          ]
+        }
+      }
+    },
+    "exit_turn_00": {
+      "file": "exit_turn_00.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            303.90000000000003
+          ],
+          "knee": [
+            265.0426451731925,
+            447.9347822824442
+          ],
+          "ankle": [
+            253.2,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            264.0,
+            608.0
+          ],
+          "support_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            226.402170474583,
+            255.43959220363456
+          ],
+          "wrist": [
+            232.07650696165481,
+            336.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            305.90000000000003
+          ],
+          "knee": [
+            233.9302635296085,
+            450.0195703636401
+          ],
+          "ankle": [
+            221.2,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            229.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            238.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "exit_turn_01": {
+      "file": "exit_turn_01.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0.7407407407407407,
+      "hip": [
+        227.40192378864668,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            251.47599786272076,
+            302.862962962963
+          ],
+          "knee": [
+            287.80778825162304,
+            442.8491412356831
+          ],
+          "ankle": [
+            259.1111111111111,
+            568.8312320902858
+          ],
+          "reference_sole": [
+            270.2222222222222,
+            600.2312320902857
+          ],
+          "support_point": [
+            270.2222222222222,
+            600.2312320902857
+          ],
+          "pressure_point": [
+            270.2222222222222,
+            600.2312320902857
+          ],
+          "pressure_pivot": 0,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            240.17970156642446,
+            162.862962962963
+          ],
+          "elbow": [
+            238.58187204100744,
+            254.4025551665975
+          ],
+          "wrist": [
+            244.25620852807927,
+            335.5493474964949
+          ]
+        },
+        "near": {
+          "hip": [
+            239.25377564049853,
+            305.90000000000003
+          ],
+          "knee": [
+            237.91731969063022,
+            450.5179206936643
+          ],
+          "ankle": [
+            220.88888888888889,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            215.55007193679484,
+            163.90000000000003
+          ],
+          "elbow": [
+            217.14790146221185,
+            255.43959220363456
+          ],
+          "wrist": [
+            225.65076350814698,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "exit_turn_02": {
+      "file": "exit_turn_02.png",
+      "duration_s": 0.12,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0.2592592592592593,
+      "hip": [
+        227.40192378864668,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            255.3278497145726,
+            300.93703703703704
+          ],
+          "knee": [
+            294.77726319095075,
+            440.0767972662204
+          ],
+          "ankle": [
+            270.0888888888889,
+            566.9053061643599
+          ],
+          "reference_sole": [
+            281.77777777777777,
+            598.3053061643599
+          ],
+          "support_point": [
+            281.77777777777777,
+            598.3053061643599
+          ],
+          "pressure_point": [
+            281.77777777777777,
+            598.3053061643599
+          ],
+          "pressure_pivot": 0,
+          "planted": false,
+          "contact_strength": 0,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            267.6241460108689,
+            160.93703703703707
+          ],
+          "elbow": [
+            266.0263164854519,
+            252.47662924067157
+          ],
+          "wrist": [
+            271.7006529725237,
+            333.6234215705689
+          ]
+        },
+        "near": {
+          "hip": [
+            231.55007193679484,
+            305.90000000000003
+          ],
+          "knee": [
+            236.68688472831892,
+            450.4328414396179
+          ],
+          "ankle": [
+            220.3111111111111,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            197.25377564049853,
+            163.90000000000003
+          ],
+          "elbow": [
+            198.85160516591554,
+            255.43959220363456
+          ],
+          "wrist": [
+            207.35446721185068,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "settled_three_quarter": {
+      "file": "settled_three_quarter.png",
+      "duration_s": 0,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 0,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0.0,
+      "upper_sway_px": 0.0,
+      "joints": {
+        "far": {
+          "hip": [
+            260.0,
+            299.90000000000003
+          ],
+          "knee": [
+            277.9514757252007,
+            443.40565709947623
+          ],
+          "ankle": [
+            276.0,
+            572.5999999999999
+          ],
+          "reference_sole": [
+            288.0,
+            604.0
+          ],
+          "support_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_point": [
+            288.0,
+            604.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            285.0,
+            159.90000000000003
+          ],
+          "elbow": [
+            283.402170474583,
+            251.43959220363456
+          ],
+          "wrist": [
+            289.0765069616548,
+            332.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            230.0,
+            305.90000000000003
+          ],
+          "knee": [
+            236.0850145953643,
+            450.3960265807994
+          ],
+          "ankle": [
+            220.0,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            190.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            191.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            200.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    },
+    "settled_profile": {
+      "file": "settled_profile.png",
+      "duration_s": 0,
+      "root_advance_px": 0.0,
+      "root_advance_m": 0.0,
+      "view_profile_weight": 1,
+      "hip": [
+        230,
+        305.90000000000003
+      ],
+      "body_roll_deg": 0.0,
+      "breath": 0,
+      "upper_sway_px": 0,
+      "joints": {
+        "far": {
+          "hip": [
+            252.0,
+            303.90000000000003
+          ],
+          "knee": [
+            265.0426451731925,
+            447.9347822824442
+          ],
+          "ankle": [
+            253.2,
+            576.5999999999999
+          ],
+          "reference_sole": [
+            264.0,
+            608.0
+          ],
+          "support_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_point": [
+            264.0,
+            608.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            226.402170474583,
+            255.43959220363456
+          ],
+          "wrist": [
+            232.07650696165481,
+            336.58638453353194
+          ]
+        },
+        "near": {
+          "hip": [
+            246.0,
+            305.90000000000003
+          ],
+          "knee": [
+            233.9302635296085,
+            450.0195703636401
+          ],
+          "ankle": [
+            221.2,
+            578.5999999999999
+          ],
+          "reference_sole": [
+            232.0,
+            610.0
+          ],
+          "support_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_point": [
+            232.0,
+            610.0
+          ],
+          "pressure_pivot": 0,
+          "planted": true,
+          "contact_strength": 1,
+          "pitch_deg": 0.0,
+          "support_pivot": 0,
+          "shoulder": [
+            228.0,
+            163.90000000000003
+          ],
+          "elbow": [
+            229.597829525417,
+            255.43959220363456
+          ],
+          "wrist": [
+            238.10069157135214,
+            336.33892061263805
+          ]
+        }
+      }
+    }
+  },
+  "clip_endpoint_references": {
+    "walk": "walk_00",
+    "idle": "idle_00",
+    "entry_turn": "settled_profile",
+    "entry_step": "walk_00",
+    "exit_step": "settled_profile",
+    "exit_turn": "idle_00"
+  },
+  "sample_convention": "start of each displayed interval; exclude duplicate terminal sample",
+  "rig": {
+    "leg_factor": 0.95,
+    "source_hip_to_ankle_Y_before": 288,
+    "source_hip_to_ankle_Y_after": 273.6,
+    "canonical_bone_lengths_px": [
+      144.62409584942924,
+      129.20908054391592
+    ],
+    "old_canonical_bone_lengths_px": [
+      152.23589036782025,
+      136.00955846727993
+    ],
+    "pelvis_rest_shift_px": 14.400000000000013,
+    "old_declared_nominal_height_m": 1.8,
+    "new_declared_nominal_height_m": 1.7555281826609013,
+    "boot_scaling": 1,
+    "head_scaling": 1,
+    "torso_scaling": 1,
+    "root_px": [
+      240,
+      610
+    ],
+    "PPU": 331.03447187244575,
+    "walk_period_s": 0.96,
+    "walk_speed_m_s": 0.72,
+    "cycle_distance_m": 0.6911999999999999,
+    "idle_period_s": 4.0,
+    "entry_distance_m": 0.1926150017881393,
+    "exit_distance_m": 0.2315266674613953,
+    "entry_step_root_curve": {
+      "type": "cubic Hermite",
+      "duration_s": 0.6,
+      "start_speed_m_s": 0,
+      "end_speed_m_s": 0.72
+    },
+    "exit_step_root_curve": {
+      "type": "cubic Hermite",
+      "duration_s": 0.6,
+      "start_speed_m_s": 0.72,
+      "end_speed_m_s": 0
+    },
+    "upper_body_source_method": "one continuous fixed raster per view, deforming through neck/collar/shoulder; historical view RGB differs",
+    "foot_rocker": {
+      "heel_deg": -10,
+      "heel_to_flat_phase": [
+        0,
+        0.12
+      ],
+      "sole_phase": [
+        0.12,
+        0.44
+      ],
+      "toe_deg": 16,
+      "toe_phase": [
+        0.44,
+        0.6
+      ],
+      "swing_max_sole_clearance_px": 18
+    },
+    "views": {
+      "idle": "three_quarter",
+      "walk": "profile",
+      "turn": "single opaque source contour with geometric width/arm projection and far-foot reposition"
+    },
+    "profile_hip_registration_offset_px": [
+      16,
+      0
+    ],
+    "pelvis_method": "opaque trouser-source hull joining both thigh roots"
+  },
+  "transition_contract": {
+    "entry_order": [
+      "entry_turn",
+      "entry_step",
+      "walk"
+    ],
+    "exit_order": [
+      "exit_step",
+      "exit_turn",
+      "idle"
+    ],
+    "entry_duration_s": 0.96,
+    "exit_duration_s": 0.96,
+    "stop_entry_phase": "walk_00 boundary; arbitrary-phase stop not authored",
+    "root_motion": "PNG in place; apply clip root displacement externally. Preserve clip-end displacement before entering next clip, not last stored sample.",
+    "walking": "0.72 m/s; synchronize phase to actual travel. Blocked/stationary actor must not continue stepping.",
+    "intervals": "Samples begin each displayed hold; terminal endpoint references avoid duplicate endpoint holds."
+  },
+  "known_limits": [
+    "Sparse turn changes between two different historical paintings; material/view switch remains visible.",
+    "No fully drawn volumetric turn; some joint/fabric deformation remains stylized.",
+    "Right-facing art only; mirrored lighting/costume and up/down presentation not validated.",
+    "Camera/PPU is a registration reference, not proof of fit to the new home camera.",
+    "No Unity integration verified in this delivery; no physical volume, self-shadow or wall-blocking cast system."
+  ],
+  "source_dependencies": "source_dependencies.json",
+  "audit": "audit.json",
+  "files": {
+    "audit.json": {
+      "sha256": "c48aab7c312b0c32192cdb39daf81220fd4577462a0c5cf509264c9bb1e2d16b",
+      "bytes": 276
+    },
+    "contracts/clips.json": {
+      "sha256": "b3e95c4e5562e06b6bf386f252ca8a496c103f65c29df3963e3a4810c16f8023",
+      "bytes": 86220
+    },
+    "contracts/rig.json": {
+      "sha256": "f6f233d06035e881cad5b7d20f47c546cd6a14ed29dce2bbe71212944c453378",
+      "bytes": 1794
+    },
+    "runtime/character/entry_step_00.png": {
+      "sha256": "945110509e6a70d8884340721574c77a06e5a029ce00cab2a24191314731f38b",
+      "bytes": 96278
+    },
+    "runtime/character/entry_step_01.png": {
+      "sha256": "acdc130be4806e916fdafc379fb33c5dfe2acb9b01c553e8a35a20f1fb4ea85e",
+      "bytes": 88715
+    },
+    "runtime/character/entry_step_02.png": {
+      "sha256": "4dc17932d2b64b3a4f7199e8cdda7283579747ecfe778cb3df395ee80a96b978",
+      "bytes": 94367
+    },
+    "runtime/character/entry_step_03.png": {
+      "sha256": "b8a6cd046797ed62c4a23fcaf9a9904aa87797d4ab977d35278b9bfa1b8e4af0",
+      "bytes": 106595
+    },
+    "runtime/character/entry_step_04.png": {
+      "sha256": "44d0037319c2eb9de2817550bba83755f97821539ae58e4dfcdd7d460d254167",
+      "bytes": 106394
+    },
+    "runtime/character/entry_turn_00.png": {
+      "sha256": "679d5870a2939808a0bb3797942a129555c7cfa00fcaf747b20c3ce8cbf8d121",
+      "bytes": 112962
+    },
+    "runtime/character/entry_turn_01.png": {
+      "sha256": "4759b4721cdf040924a7451bbc0f60d708f0a4b517c4c3fbf5d05373f29e79d3",
+      "bytes": 111396
+    },
+    "runtime/character/entry_turn_02.png": {
+      "sha256": "bcf66de60910fde394570c5ce13761e39a2996ef02f4b23cfdfca429dbfd722e",
+      "bytes": 103115
+    },
+    "runtime/character/exit_step_00.png": {
+      "sha256": "20ba3a4ab3f947c59defa5fd6570c9f04681ac87b84b1efa659ce8d0aebfaf51",
+      "bytes": 106871
+    },
+    "runtime/character/exit_step_01.png": {
+      "sha256": "3a6cbbad202296a6f572c5af99130f906d45bb74d57fef013e469a82a9efdcc8",
+      "bytes": 105803
+    },
+    "runtime/character/exit_step_02.png": {
+      "sha256": "308d8919246a9cc4699df68458a1c2e19d7b9f8e5d59c915e0ac32c71bd85c41",
+      "bytes": 99666
+    },
+    "runtime/character/exit_step_03.png": {
+      "sha256": "7b536148f9f50a872738ba999cccb339d13d20a30dc0bc1d219c2d708c469c2c",
+      "bytes": 91429
+    },
+    "runtime/character/exit_step_04.png": {
+      "sha256": "5c3c793bda5825b64270febacd90eaa0d8fde82c5b7be51cc2f6d8445385c1b5",
+      "bytes": 94115
+    },
+    "runtime/character/exit_turn_00.png": {
+      "sha256": "e0ecc3846ec8421925f9bb0df0961b2aa316df510f249242eac52c4b9d765e6b",
+      "bytes": 96238
+    },
+    "runtime/character/exit_turn_01.png": {
+      "sha256": "c974952a51e2669937841406c27afd520c66e57c5a66e3162ba18cca7b3898bb",
+      "bytes": 103180
+    },
+    "runtime/character/exit_turn_02.png": {
+      "sha256": "980b60c473b927e7d5379cf95c1aee0a843f2f527a38d5caec070c0bf307df9e",
+      "bytes": 111470
+    },
+    "runtime/character/idle_00.png": {
+      "sha256": "571253c71a3c55f22d7cebb4a1794e777ea6b426ad6bed49c01c1a2bee76ddaf",
+      "bytes": 112901
+    },
+    "runtime/character/idle_01.png": {
+      "sha256": "a0e82cd86ab32a50822a3e3562f63a02705a09234358ab1623bae886b6e80ae9",
+      "bytes": 113420
+    },
+    "runtime/character/idle_02.png": {
+      "sha256": "f77013a0633d5cd9ec93cb36531bd790f18eb5867378fb4a8df941a8dcf4a628",
+      "bytes": 112476
+    },
+    "runtime/character/idle_03.png": {
+      "sha256": "959d32aa041bdcfab47f47779dc8365d465e4dea70e9432f35aeb6f4bbffad0d",
+      "bytes": 112482
+    },
+    "runtime/character/idle_04.png": {
+      "sha256": "bb0bfcca859c5232ff10e35d4b6cbe8a1973c527065f9eb76ba14a6729f8fff3",
+      "bytes": 112814
+    },
+    "runtime/character/idle_05.png": {
+      "sha256": "ce16751de344e029cae6035d020663626d005c77ff38ee920b141ba30a0029ec",
+      "bytes": 112672
+    },
+    "runtime/character/idle_06.png": {
+      "sha256": "61cfe8f4db4fd61747862bc08f0dcb60125fb7ec4146e80f554873d134193278",
+      "bytes": 112283
+    },
+    "runtime/character/idle_07.png": {
+      "sha256": "e6305bf08ba2d8d7b1975810a94a1a105bf189ec17533a6c0acda029503fa24a",
+      "bytes": 113150
+    },
+    "runtime/character/settled_profile.png": {
+      "sha256": "9547c2f5724a95a4609866c289592677fb070a31df25536b4d0238cb37995aa7",
+      "bytes": 96292
+    },
+    "runtime/character/settled_three_quarter.png": {
+      "sha256": "5c3448d1c40f68a25c95fc4b34ac54c8a8b352ffde1e38d9ca6dcfc973a11e2e",
+      "bytes": 113044
+    },
+    "runtime/character/walk_00.png": {
+      "sha256": "c54ecbf1ac8c919625564900ef78f57e44a13b1a38cfd5f6564210fe76c64c91",
+      "bytes": 106833
+    },
+    "runtime/character/walk_01.png": {
+      "sha256": "841d5344a223a6fedace8f92f5c50f0f1725cd9d59e1a5b90c13454063d5b6f2",
+      "bytes": 108368
+    },
+    "runtime/character/walk_02.png": {
+      "sha256": "873c9e620004abf5303858eb739a255a8ac1a90498c5ee83565b78673e762b8f",
+      "bytes": 94540
+    },
+    "runtime/character/walk_03.png": {
+      "sha256": "45c68a61c235c3ff369ccffd9026efce26b3ade25b7e1e9f57e2d49cbfb3b4e6",
+      "bytes": 104757
+    },
+    "runtime/character/walk_04.png": {
+      "sha256": "0362e7faf8fdcde20db117e5922ea19d66a5faf15f55be6ed22537a32f49e2a0",
+      "bytes": 106997
+    },
+    "runtime/character/walk_05.png": {
+      "sha256": "80855dc75ad21dbce373267670b2f6dff31f440da7f504185ce053b0a07411db",
+      "bytes": 108353
+    },
+    "runtime/character/walk_06.png": {
+      "sha256": "6816abd1a99a1721204867a0e51b9b10a55ee2daaeb1cc0197436b20eea9a15e",
+      "bytes": 94404
+    },
+    "runtime/character/walk_07.png": {
+      "sha256": "17408006483b7400c5e073ad3405b87a48957fc3d507dd12b1f1c1f793416210",
+      "bytes": 107334
+    },
+    "source_dependencies.json": {
+      "sha256": "6855ac9f04db55715d5f448da6a87d43d9e078c5c6a4f8971042387d0f41b76f",
+      "bytes": 6675
+    }
+  },
+  "references": {
+    "settled_three_quarter": "runtime/character/settled_three_quarter.png",
+    "settled_profile": "runtime/character/settled_profile.png"
+  },
+  "art_authority": "Assets/_Game/Art/JournalistHome/Character_R10/*.png; manual owner edits supersede generated R09 source recipe",
+  "inherited_timing_delivery": "CHARACTER_HOME_R09_V1; contracts copied in full; no external manifest required"
+}

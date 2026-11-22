@@ -3,6 +3,7 @@
 ## Status labels
 - **LOCKED:** player does not die from threats, and there is no HP bar / regular Game Over. The game remains a detective investigation.
 - **LOCKED:** entity encounters can complicate investigation, particularly by obscuring recently gained **unrecorded** information. Never permanently destroy essential clues.
+- **LOCKED (2026-11-14):** dangerous contact resolves in the same physical location, without respawn, checkpoint reload, or rollback of physical progress. Perceptual/observation consequences remain recoverable. Preserve player knowledge and the motel witness's testimony-only exception. See Narrative Bible section 6.1; exact effects and settling-period presentation remain to be designed.
 - **WORKING:** town signal and portable receiver may stabilize protagonist perception and continuity; this is not equivalent to declaring a mental health condition.
 - **OPEN:** whether mental stability, memory retention or identity change is represented numerically; whether multiple personas exist at all.
 
@@ -14,7 +15,7 @@
 |---|---|---|---|
 | Obscured observation | Hero's note becomes fragmented or unreadable; item remains logged | Replay a recorded fact, talk to another witness, re-examine source | Best initial experiment |
 | Perception drift | Wrong room labels / distant voices / transient visual mismatch | Reveal otherwise hidden writing, then stabilize via radio | Moderate |
-| Spatial displacement | Player emerges in another variant of same hallway | New clue or shortcut; guaranteed path to safety | Moderate |
+| In-place aftermath | Player regains control at the same physical location; local perception may differ | Compare before/after; recover obscured understanding without rolling back physical progress | Exact effect OPEN; location CANON |
 | Identity bleed | Different recognition/dialogue reactions | Learn a hidden connection to town | Narrative stretch |
 
 ## Evidence integrity contract

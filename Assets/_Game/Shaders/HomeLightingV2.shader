@@ -39,12 +39,15 @@ Shader "89.4/Home/LightingV2"
             // Per-renderer data: no global field, old Warm/Neon contribution or screen-space mask.
             float4 _HomeAmbient;
             float _HomeLightCount, _HomeBlockerCount, _HomeUnlit, _HomeFloor, _HomeReceiverIndex;
+            float _HomeShadowMask;
+            float4 _HomeShadowFoot, _HomeShadowGround, _HomeShadowUp;
             float4 _HomePositions[8], _HomeColors[8], _HomeDirections[8], _HomeRights[8], _HomeUps[8], _HomeSettings[8];
             #define HOME_MAX_BLOCKERS 32
             float4x4 _HomeOcclusionWorldToUnit[HOME_MAX_BLOCKERS];
             float4 _HomeOcclusionMetadata[HOME_MAX_BLOCKERS];
             float4 _HomeOcclusionLimits[HOME_MAX_BLOCKERS];
             float4 _HomeOcclusionSelfSurface[HOME_MAX_BLOCKERS];
+            float4 _HomeOcclusionCategories[HOME_MAX_BLOCKERS];
             float4 _LabSpriteFlip;
             struct A { float3 positionOS:POSITION; float3 normal:NORMAL; float2 uv:TEXCOORD0; half4 color:COLOR; UNITY_VERTEX_INPUT_INSTANCE_ID };
             struct V { float4 positionCS:SV_POSITION; float3 world:TEXCOORD0; float2 uv:TEXCOORD1; float3 normal:TEXCOORD2; float3 right:TEXCOORD3; float3 up:TEXCOORD4; half4 tint:COLOR; };
@@ -69,6 +72,7 @@ Shader "89.4/Home/LightingV2"
                 float visibility = 1;
                 [loop] for (int j = 0; j < (int)_HomeBlockerCount; j++)
                 {
+                    if (((int)_HomeShadowMask & (int)_HomeOcclusionCategories[j].x) == 0) continue;
                     if (_HomeOcclusionMetadata[j].w > 0 && abs(_HomeOcclusionMetadata[j].w - _HomeReceiverIndex) < .1)
                         if (dot(receiver,_HomeOcclusionSelfSurface[j].xyz) >= _HomeOcclusionSelfSurface[j].w) continue;
                     if (_HomeOcclusionMetadata[j].x > .5 && _HomeFloor < .5) continue;
@@ -148,8 +152,12 @@ Shader "89.4/Home/LightingV2"
                     float v = saturate((input.uv.y-_ShapeUv.z)/max(.001,_ShapeUv.w-_ShapeUv.z))*2-1;
                     n = normalize(n + input.right*u*_Curvature + input.up*v*.15*_Curvature);
                 }
+                float3 lightingPosition = input.world;
+                if (_HomeShadowFoot.w > .5)
+                    lightingPosition = _HomeShadowGround.xyz + float3(input.world.x-_HomeShadowFoot.x,
+                        dot(input.world-_HomeShadowFoot.xyz,_HomeShadowUp.xyz),0);
                 float3 illumination = _HomeUnlit > .5 ? 1 : _HomeAmbient.rgb;
-                [loop] for (int i = 0; i < (int)_HomeLightCount; i++) illumination += LocalLight(input.world,n,i);
+                [loop] for (int i = 0; i < (int)_HomeLightCount; i++) illumination += LocalLight(lightingPosition,n,i);
 
                 // Apply only to sprites
                 if (_IsSprite > 0.5)

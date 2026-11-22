@@ -1,5 +1,9 @@
 # Vertical Slice — 5–10 Minute Playable
 
+> **Latest direction 2026-11-15:** Current first-night scope is `MOTEL_FIRST_NIGHT_V02.md` (retrieve receiver in room, return to empty corridor). Both the old scare-first slice and the 2026-11-14 on-screen disappearance tutorial are superseded.
+
+> **2026-11-14:** Historical scare-first slice below. The approved opening encounter is now revised in Narrative Bible section 7 and `MOTEL_ARRIVAL_FIRST_CONTACT.md`. Preserve this prototype for comparison; do not force battery loss or an initial monster scare in the new arrival trial.
+
 ## Goal
 Demonstrate the core promise in one motel corridor: **turning OFF the radio can reveal essential truth despite the fear it creates**.
 

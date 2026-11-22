@@ -1,0 +1,140 @@
+{
+  "policy": "ART_BIBLE0.7 owner source policy2026-11-21",
+  "date": "2026-11-21",
+  "categories": [
+    "PHOTO",
+    "GENERATED",
+    "MIXED",
+    "UNKNOWN"
+  ],
+  "meaning": "PHOTO requires actual documented photographic source. Deterministic filters, ORA layers, owner paintover and cropping do not erase generated origin. Old READY is technical delivery only, not approval under new source policy.",
+  "assets": [
+    {
+      "file": "output/art/journalist_home_props_v02/source/cabinet.png",
+      "sha256": "294d1a6e6d74a12b815b9a644a8aec6b3d3a82155cbb4d799ccb5f10e5d9eca0",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/cabinet.png",
+      "sha256": "d7e7697a7255a874041b332fb7dd6910fe81bb7969c66a0a3797a5985785288d",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/door.png",
+      "sha256": "3735a265bd7a68660fa85b69b5fae142390088a5937f5383f6a5cd8a91cc5103",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/door.png",
+      "sha256": "7423ff949f506631ab70c89e5485f5bd0d975fa63367533f42cac289b11c2589",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/window.png",
+      "sha256": "4932cdef51c897c66492599899ea189e465feaac2a2cec4d4eae5ff1ee997b1e",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/window.png",
+      "sha256": "2dcbb23e17d91c834a060a70542201ec9fed46d5a01a8637a5fdd545a3d8ffcc",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/curtains.png",
+      "sha256": "6e081328459f4464e6752b2823e6de50f38b2176a97252e25854eaf2260f5268",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/curtains.png",
+      "sha256": "f0cfd4024af4a5f90bb4402e34b7b084d4977cd0315cd283ee1be1939d26bfa1",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/telephone.png",
+      "sha256": "3cd4d3a92bc1c290314993c7f13167f273d6a379e797a0dfe97c530a4fef7904",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/telephone.png",
+      "sha256": "899d9cd44d7540113b2df7e39c96bf02112666c23835a572af07298682a56fdb",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/radio.png",
+      "sha256": "72b6bf69fabedcceb1484362d990716b4492940d9588421c511e4decbe515322",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/radio.png",
+      "sha256": "7a56234f7e845e1ea56fa295f5a3d702138e3dfaf6d6cc829172a79aa9711136",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/envelope.png",
+      "sha256": "153d42652222d3b5038f8e99162086256d105a5a91e77517ba2bb125bf53e195",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/envelope.png",
+      "sha256": "f5d590b46434d99751a601f8f33fa2f0db8f25fcf77fec7629be5f880a1807b0",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/travel_bag.png",
+      "sha256": "dabff98205793313b9f2885169d2ced650a5a64399ed94480bdd440889537414",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/travel_bag.png",
+      "sha256": "0804940c59e5bf2f5d4ce25aa0b9baf9b490cf164b1fd88b8516eea96826b86b",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "output/art/journalist_home_props_v02/source/exterior.png",
+      "sha256": "65a7ae154fb09687284a739c67467f025f13da66915590f167e6466763164464",
+      "source_category": "GENERATED",
+      "reason": "Built-in image_gen source/edit recorded in this package prompts. Manual changes/alpha crop do not change source category.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    },
+    {
+      "file": "Assets/_Game/Art/JournalistHome/Props_V02/exterior.png",
+      "sha256": "5a3fa7e61c0de9df018730ca60668cd914dd2d1622a773647e86f9603d983703",
+      "source_category": "GENERATED",
+      "reason": "Runtime matches generated export hash.",
+      "production_source_status": "TEMPORARY_LEGACY_ONLY_NOT_NEW_PRODUCTION"
+    }
+  ],
+  "preservation": "No previous manifest, READY, image, Unity asset or dependency moved/overwritten."
+}

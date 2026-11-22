@@ -2,11 +2,15 @@ using UnityEngine;
 
 namespace Game894
 {
+    [System.Flags]
+    public enum HomeShadowCategory { None = 0, Architecture = 1, Furniture = 2, Character = 4, All = Architecture | Furniture | Character }
+
     [ExecuteAlways]
     public sealed class HomeLightBlocker : MonoBehaviour
     {
         public enum Volume { Box, Ellipsoid }
         public Volume volume;
+        public HomeShadowCategory category = HomeShadowCategory.Architecture;
         [Tooltip("Live mesh bounds/transform of ONE solid architectural segment. Leave null for a manual proxy volume. Never span an opening.")]
         public MeshFilter geometry;
         public Vector3 localCentre = Vector3.zero;

@@ -1,0 +1,13 @@
+{
+  "status": "READY",
+  "manifest": "manifest_v01.json",
+  "manifest_sha256": "348b8c2a78d8e1592eae932c77fbec33e45c24e1f02b8750c2eb9d9805e359b3",
+  "contract_id": "sprite_room_furniture_batch01_v1",
+  "asset_ids": [
+    "desk",
+    "chair",
+    "bed"
+  ],
+  "handoff": "HANDOFF.md",
+  "scope": "Art ready for bounded integration; Unity verification and final art approval pending"
+}

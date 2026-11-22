@@ -10,6 +10,8 @@ namespace Game894
         [ColorUsage(false)] public Color ambientColor = Color.white;
         [Range(0, 2)] public float ambient = .22f;
         public Transform sourceRoot, blockerRoot;
+        [Tooltip("Game camera used to register grounded billboards; null uses Camera.main. Scene-view orbit does not change this projection.")]
+        public Camera billboardProjectionCamera;
         public HomeLightReceiver[] receivers = new HomeLightReceiver[0];
         public int ActiveLightCount { get; private set; }
         public int ActiveBlockerCount { get; private set; }
@@ -22,6 +24,7 @@ namespace Game894
         private readonly Vector4[] blockerInfo = new Vector4[MaxBlockers];
         private readonly Vector4[] blockerLimits = new Vector4[MaxBlockers];
         private readonly Vector4[] blockerOwnSurface = new Vector4[MaxBlockers];
+        private readonly Vector4[] blockerCategories = new Vector4[MaxBlockers];
         private MaterialPropertyBlock properties;
         private bool warned;
         private void OnEnable() => Apply();
@@ -77,6 +80,7 @@ namespace Game894
                 var up = ((Vector3)volume.GetColumn(1)).normalized;
                 var top = volume.MultiplyPoint3x4(new Vector3(0, .5f, 0));
                 blockerOwnSurface[ActiveBlockerCount] = new Vector4(up.x, up.y, up.z, Vector3.Dot(top, up) - Mathf.Max(0, blocker.ownSurfaceBandDepth));
+                blockerCategories[ActiveBlockerCount] = new Vector4((int)blocker.category,0,0,0);
                 ActiveBlockerCount++;
             }
             if (OverCapacity && !warned) Debug.LogWarning($"Home lighting capacity exceeded: up to {MaxLights} active lights/{MaxBlockers} blockers are evaluated. Disable or consolidate excess volumes.", this);
@@ -88,6 +92,7 @@ namespace Game894
             if (receivers == null) return;
             if (properties == null) properties = new MaterialPropertyBlock();
             Color rgb = ambientColor.linear;
+            var projectionCamera = billboardProjectionCamera != null ? billboardProjectionCamera : Camera.main;
             int receiverIndex = 0;
             foreach (var receiver in receivers)
             {
@@ -100,7 +105,21 @@ namespace Game894
                 properties.SetFloat("_HomeUnlit", receiver.isActiveAndEnabled && receiver.receivesLight ? 0 : 1);
                 properties.SetFloat("_HomeFloor", receiver.floorReceiver ? 1 : 0);
                 properties.SetFloat("_HomeReceiverIndex", receiverIndex);
+                properties.SetFloat("_HomeShadowMask", (int)receiver.shadowMask);
                 var sprite = target as SpriteRenderer;
+                Vector4 shadowFoot = Vector4.zero, shadowGround = Vector4.zero, shadowUp = Vector4.zero;
+                if (receiver.groundedBillboard && sprite != null && sprite.sprite != null && projectionCamera != null && projectionCamera.orthographic && Mathf.Abs(projectionCamera.transform.forward.y) > .001f)
+                {
+                    var bounds = sprite.sprite.bounds;
+                    float bottom = sprite.flipY ? -bounds.max.y : bounds.min.y;
+                    var foot = sprite.transform.TransformPoint(new Vector3(0,bottom,0));
+                    var direction = projectionCamera.transform.forward;
+                    var ground = foot + direction * ((receiver.shadowFloorY - foot.y) / direction.y);
+                    shadowFoot = new Vector4(foot.x,foot.y,foot.z,1);
+                    shadowGround = new Vector4(ground.x,receiver.shadowFloorY,ground.z,0);
+                    shadowUp = sprite.transform.up;
+                }
+                properties.SetVector("_HomeShadowFoot", shadowFoot); properties.SetVector("_HomeShadowGround", shadowGround); properties.SetVector("_HomeShadowUp", shadowUp);
                 properties.SetVector("_LabSpriteFlip", new Vector4(sprite != null && sprite.flipX ? -1 : 1, sprite != null && sprite.flipY ? -1 : 1, 0, 0));
                 properties.SetVectorArray("_HomePositions", positions); properties.SetVectorArray("_HomeColors", colors);
                 properties.SetVectorArray("_HomeDirections", directions); properties.SetVectorArray("_HomeRights", rights); properties.SetVectorArray("_HomeUps", ups); properties.SetVectorArray("_HomeSettings", settings);
@@ -108,6 +127,7 @@ namespace Game894
                 properties.SetMatrixArray("_HomeOcclusionWorldToUnit", inverseBoxes); properties.SetVectorArray("_HomeOcclusionMetadata", blockerInfo);
                 properties.SetVectorArray("_HomeOcclusionLimits", blockerLimits);
                 properties.SetVectorArray("_HomeOcclusionSelfSurface", blockerOwnSurface);
+                properties.SetVectorArray("_HomeOcclusionCategories", blockerCategories);
                 target.SetPropertyBlock(properties);
             }
         }

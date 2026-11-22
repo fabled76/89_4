@@ -1,0 +1,55 @@
+{
+  "status": "ART_PREPARED_FINAL_SLOT_PENDING",
+  "source_scene": "Assets/_Game/Scenes/JournalistHome.unity",
+  "scene_snapshot_sha256": "bbbfdb20368b2269479b3745b82ac4dac7a55e3239da70f714212d63e48ec31e",
+  "camera_saved": {
+    "orthographic_size": 2,
+    "local_position": {
+      "x": 0,
+      "y": 3.299117,
+      "z": -9.781476
+    },
+    "local_rotation": {
+      "x": 0.104528464,
+      "y": 0,
+      "z": 0,
+      "w": 0.9945219
+    },
+    "assumed_aspect": 1.7777777777777777,
+    "D_at_1920": 270.0
+  },
+  "Editor_observation": "Read-only computer-use inventory found no open Unity Editor window. Programmer independently confirmed saved ortho2.0; no app launched or scene reset.",
+  "original_wardrobe": {
+    "path": "output\\art\\home_wardrobe_trial01\\wardrobe_background.png",
+    "sha256": "14f23a26d4c72262c389f7aab8de1032e36192f2cf8b21cf956596ee491ead03"
+  },
+  "prepared_asset": {
+    "file": "sprites/cabinet_edge.png",
+    "canvas_px": [
+      65,
+      741
+    ],
+    "export_pixels_per_projected_metre": 270,
+    "anchor_px": [
+      0,
+      741
+    ],
+    "anchor_semantics": "lower cropped outer edge; image continues outside frame; NOT a physical floor foot",
+    "uniform_resample_scale": 0.45534041224234856,
+    "source_crop_xywh": [
+      0,
+      64,
+      116,
+      1601
+    ],
+    "projected_size_m": [
+      0.24074074074074073,
+      2.7444444444444445
+    ],
+    "opacity": "interior255; Gaussian feather only silhouette alpha; left/bottom crop edge clamped",
+    "soft_sigma_export_px": 2.4,
+    "side": "left"
+  },
+  "expected_contract": "output/journalist_home/foreground01/",
+  "placement_note": "Single left-edge proposal only. Final root and proof require current capture/slot from programmer; no old ortho1.5 frame used as final proof."
+}

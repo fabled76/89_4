@@ -208,6 +208,12 @@
       ]
     }
   ],
-  "authoritative_character_delivery": "output/art/protagonist_sprite_v01/delivery_home_r09_v1",
-  "static_idle_matches_frozen_delivery": true
+  "authoritative_character_delivery": "output/art/protagonist_sprite_v01/delivery_home_r10_v1",
+  "static_idle_matches_frozen_delivery": true,
+  "owner_corrected_character_authority": "Assets/_Game/Art/JournalistHome/Character_R10",
+  "current_props_delivery": "output/art/journalist_home_props_v02/manifest.json",
+  "current_prop_masters": "output/art/journalist_home_props_v02/source",
+  "current_prop_runtime": "Assets/_Game/Art/JournalistHome/Props_V02",
+  "current_props_registration": "Assets/_Game/Art/JournalistHome/Props_V02/registration.json",
+  "owner_exterior_preserved": true
 }

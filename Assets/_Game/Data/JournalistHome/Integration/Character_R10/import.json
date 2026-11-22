@@ -1,0 +1,379 @@
+{
+  "delivery": "CHARACTER_HOME_R10_V1",
+  "ppu": 331.03447187244575,
+  "pivot": [
+    0.5,
+    0.046875
+  ],
+  "clips": [
+    {
+      "role": "walk",
+      "endRootMetres": 0.6911999999999999,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_00.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_01.png",
+          "seconds": 0.12,
+          "rootMetres": 0.08639999999999999
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_02.png",
+          "seconds": 0.12,
+          "rootMetres": 0.17279999999999998
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_03.png",
+          "seconds": 0.12,
+          "rootMetres": 0.2592
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_04.png",
+          "seconds": 0.12,
+          "rootMetres": 0.34559999999999996
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_05.png",
+          "seconds": 0.12,
+          "rootMetres": 0.43199999999999994
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_06.png",
+          "seconds": 0.12,
+          "rootMetres": 0.5184
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_07.png",
+          "seconds": 0.12,
+          "rootMetres": 0.6048
+        }
+      ]
+    },
+    {
+      "role": "idle",
+      "endRootMetres": 0,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_00.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_01.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_02.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_03.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_04.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_05.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_06.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_07.png",
+          "seconds": 0.5,
+          "rootMetres": 0.0
+        }
+      ]
+    },
+    {
+      "role": "entry_turn",
+      "endRootMetres": 0,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_00.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_01.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_02.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        }
+      ]
+    },
+    {
+      "role": "entry_step",
+      "endRootMetres": 0.1926150017881393,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_00.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_01.png",
+          "seconds": 0.12,
+          "rootMetres": 0.006207960185966488
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_02.png",
+          "seconds": 0.12,
+          "rootMetres": 0.026328480629425048
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_03.png",
+          "seconds": 0.12,
+          "rootMetres": 0.06260652115871429
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_04.png",
+          "seconds": 0.12,
+          "rootMetres": 0.11728704160217283
+        }
+      ]
+    },
+    {
+      "role": "exit_step",
+      "endRootMetres": 0.2315266674613953,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_00.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_01.png",
+          "seconds": 0.12,
+          "rootMetres": 0.07937477341598512
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_02.png",
+          "seconds": 0.12,
+          "rootMetres": 0.14370538694641116
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_03.png",
+          "seconds": 0.12,
+          "rootMetres": 0.19150128051498413
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_04.png",
+          "seconds": 0.12,
+          "rootMetres": 0.2212718940454102
+        }
+      ]
+    },
+    {
+      "role": "exit_turn",
+      "endRootMetres": 0,
+      "frames": [
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_00.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_01.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        },
+        {
+          "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_02.png",
+          "seconds": 0.12,
+          "rootMetres": 0.0
+        }
+      ]
+    }
+  ],
+  "mirroring": "Working integration option; source independently validates right-facing only",
+  "frames": [
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_00.png",
+      "sha256": "945110509e6a70d8884340721574c77a06e5a029ce00cab2a24191314731f38b"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_01.png",
+      "sha256": "acdc130be4806e916fdafc379fb33c5dfe2acb9b01c553e8a35a20f1fb4ea85e"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_02.png",
+      "sha256": "4dc17932d2b64b3a4f7199e8cdda7283579747ecfe778cb3df395ee80a96b978"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_03.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_03.png",
+      "sha256": "b8a6cd046797ed62c4a23fcaf9a9904aa87797d4ab977d35278b9bfa1b8e4af0"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_04.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_step_04.png",
+      "sha256": "44d0037319c2eb9de2817550bba83755f97821539ae58e4dfcdd7d460d254167"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_00.png",
+      "sha256": "679d5870a2939808a0bb3797942a129555c7cfa00fcaf747b20c3ce8cbf8d121"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_01.png",
+      "sha256": "4759b4721cdf040924a7451bbc0f60d708f0a4b517c4c3fbf5d05373f29e79d3"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_turn_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/entry_turn_02.png",
+      "sha256": "bcf66de60910fde394570c5ce13761e39a2996ef02f4b23cfdfca429dbfd722e"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_00.png",
+      "sha256": "20ba3a4ab3f947c59defa5fd6570c9f04681ac87b84b1efa659ce8d0aebfaf51"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_01.png",
+      "sha256": "3a6cbbad202296a6f572c5af99130f906d45bb74d57fef013e469a82a9efdcc8"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_02.png",
+      "sha256": "308d8919246a9cc4699df68458a1c2e19d7b9f8e5d59c915e0ac32c71bd85c41"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_03.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_03.png",
+      "sha256": "7b536148f9f50a872738ba999cccb339d13d20a30dc0bc1d219c2d708c469c2c"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_step_04.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_step_04.png",
+      "sha256": "5c3c793bda5825b64270febacd90eaa0d8fde82c5b7be51cc2f6d8445385c1b5"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_00.png",
+      "sha256": "e0ecc3846ec8421925f9bb0df0961b2aa316df510f249242eac52c4b9d765e6b"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_01.png",
+      "sha256": "c974952a51e2669937841406c27afd520c66e57c5a66e3162ba18cca7b3898bb"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/exit_turn_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/exit_turn_02.png",
+      "sha256": "980b60c473b927e7d5379cf95c1aee0a843f2f527a38d5caec070c0bf307df9e"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_00.png",
+      "sha256": "571253c71a3c55f22d7cebb4a1794e777ea6b426ad6bed49c01c1a2bee76ddaf"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_01.png",
+      "sha256": "a0e82cd86ab32a50822a3e3562f63a02705a09234358ab1623bae886b6e80ae9"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_02.png",
+      "sha256": "f77013a0633d5cd9ec93cb36531bd790f18eb5867378fb4a8df941a8dcf4a628"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_03.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_03.png",
+      "sha256": "959d32aa041bdcfab47f47779dc8365d465e4dea70e9432f35aeb6f4bbffad0d"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_04.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_04.png",
+      "sha256": "bb0bfcca859c5232ff10e35d4b6cbe8a1973c527065f9eb76ba14a6729f8fff3"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_05.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_05.png",
+      "sha256": "ce16751de344e029cae6035d020663626d005c77ff38ee920b141ba30a0029ec"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_06.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_06.png",
+      "sha256": "61cfe8f4db4fd61747862bc08f0dcb60125fb7ec4146e80f554873d134193278"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/idle_07.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/idle_07.png",
+      "sha256": "e6305bf08ba2d8d7b1975810a94a1a105bf189ec17533a6c0acda029503fa24a"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/settled_profile.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/settled_profile.png",
+      "sha256": "9547c2f5724a95a4609866c289592677fb070a31df25536b4d0238cb37995aa7"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/settled_three_quarter.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/settled_three_quarter.png",
+      "sha256": "5c3448d1c40f68a25c95fc4b34ac54c8a8b352ffde1e38d9ca6dcfc973a11e2e"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_00.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_00.png",
+      "sha256": "c54ecbf1ac8c919625564900ef78f57e44a13b1a38cfd5f6564210fe76c64c91"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_01.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_01.png",
+      "sha256": "841d5344a223a6fedace8f92f5c50f0f1725cd9d59e1a5b90c13454063d5b6f2"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_02.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_02.png",
+      "sha256": "873c9e620004abf5303858eb739a255a8ac1a90498c5ee83565b78673e762b8f"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_03.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_03.png",
+      "sha256": "45c68a61c235c3ff369ccffd9026efce26b3ade25b7e1e9f57e2d49cbfb3b4e6"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_04.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_04.png",
+      "sha256": "0362e7faf8fdcde20db117e5922ea19d66a5faf15f55be6ed22537a32f49e2a0"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_05.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_05.png",
+      "sha256": "80855dc75ad21dbce373267670b2f6dff31f440da7f504185ce053b0a07411db"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_06.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_06.png",
+      "sha256": "6816abd1a99a1721204867a0e51b9b10a55ee2daaeb1cc0197436b20eea9a15e"
+    },
+    {
+      "source": "SourceArt/JournalistHome/Character_R10/runtime/character/walk_07.png",
+      "asset": "Assets/_Game/Art/JournalistHome/Character_R10/walk_07.png",
+      "sha256": "17408006483b7400c5e073ad3405b87a48957fc3d507dd12b1f1c1f793416210"
+    }
+  ]
+}

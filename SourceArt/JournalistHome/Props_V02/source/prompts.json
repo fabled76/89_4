@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cabinet",
+    "prompt_summary": "ONE small modest walnut telephone cabinet for a late-1980s rented journalist's room. Orthographic front view, camera pitched downward exactly 12 degrees, zero yaw, vertical edges parallel. Simple narrow dark tobacco-brown wood, one shallow drawer with small plain metal pull above one door, low plinth feet; about0.55m wide,0.65m tall,0.32m deep. Empty top for separate phone. Matte subdued walnut/umber/taupe, processed photographic texture, neutral ambient form shading, transparent alpha, no floor/cast shadow.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-1f8cd2b9-9834-4c82-ac37-9564269e3787.png"
+  },
+  {
+    "id": "door",
+    "prompt_summary": "Plain closed interior wooden door LEAF ONLY, no frame,0.85×2.10m, orthographic frontal elevation zero yaw. Muted walnut/taupe, large flat recessed central panel, dull brass lever/key escutcheon left, hinge side right. Soft processed photographic texture, matte diffuse ambient shading, transparent alpha; no text, labels, wall, floor or cast shadow.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-8e896a41-0c05-4b9a-a442-7f500859f930.png"
+  },
+  {
+    "id": "window",
+    "prompt_summary": "Aged timber double window FRAME ONLY, two tall panes and one central mullion,1.65×1.20m, thin beige/grey-brown painted timber, restrained chipped paint, narrow sill, frontal orthographic. Transparent background and both openings; no opaque glass, scene, wall or curtains. Muted stone/ivory/umber, matte ambient shading.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-25a1f31a-6457-406c-8f76-c109fb8af818.png"
+  },
+  {
+    "id": "curtains",
+    "prompt_summary": "Two parted worn ivory linen curtain panels on a narrow dark rod, frontal orthographic, overall1.95×1.48m, large transparent central opening. Opaque warm-grey fabric, a few soft folds, modest uneven hems. No ties, pattern, valance, frame, glass or scene. Muted matte processed photographic texture; no cast shadow.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-010b8e94-c321-426c-8617-e185ec920f3c.png"
+  },
+  {
+    "id": "telephone",
+    "prompt_summary": "Edit supplied rotary telephone, retain handset on cradle, rotary dial, left trailing spiral cord. Dark charcoal-brown matte bakelite replaces orange/gold; simplify scratches/highlights. Front orthographic camera12degrees, zero yaw, narrow top plane, broad front body. Genuine transparent alpha; no floor/shadow, brands or text.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-09dcc7c8-cd1a-43bd-9ce5-5bd9418d8ca5.png"
+  },
+  {
+    "id": "radio",
+    "prompt_summary": "Edit supplied portable radio: single lower-right knob, horizontal speaker grooves, raised telescopic antenna leaning right. Matte charcoal/grey-brown case, dull metal antenna, ivory scale with simple marks. Reduce gold reflections/scratches; frontal orthographic12degree camera. Transparent alpha.",
+    "record_type": "production brief summary; full tool request in chat",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-ff306874-b0f2-4617-8fa3-3acdb5cbd9ff.png"
+  },
+  {
+    "id": "travel_bag",
+    "args": {
+      "referenced_image_paths": [
+        "D:/UnityProjects/89_4/Assets/_Game/Art/JournalistHome/Props/travel_bag.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Edit the supplied travel bag. Keep its simple vintage weekend-bag identity, twin rounded handles, two vertical handle straps, zip opening, no extra pockets. Repaint leather to desaturated dark tobacco/walnut brown with dull brass fittings. Remove the intense golden studio glow, shiny leather and excessive tiny scratches. Slightly soft used leather with a few broad folds. Orthographic front camera looking down12 degrees, zero yaw: narrow visible top plane, entire base and handles. Muted painterly processed-photographic game sprite, restrained soft detail, matte broad forms, neutral diffuse ambient modeling; coordinate with a modest rented room and tobacco corduroy character. Entire object, no readable text, no brand, no glossy gold/orange highlights, no floor or cast shadow. Genuine transparent alpha background."
+    },
+    "record_type": "exact tool arguments",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-6c2cb4bc-9155-46c7-8004-2e9946f08460.png"
+  },
+  {
+    "id": "envelope",
+    "args": {
+      "referenced_image_paths": [
+        "D:/UnityProjects/89_4/Assets/_Game/Art/JournalistHome/Props/envelope.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Edit the supplied case envelope. Keep one closed horizontal plain large paper case envelope with triangular back flap. Change orange/gold to muted warm grey ivory manila paper; soften tiny fibers and specular edge highlights. It should lie flat on a horizontal desk viewed from an orthographic side-scrolling camera pitched down12 degrees: envelope plane is strongly foreshortened vertically, long narrow horizontal silhouette with a visible triangular flap, about3.5 to4 times wider than its projected height. No standing envelope, no printed labels, seal, writing, clues, contents or other papers. Muted painterly processed-photographic game sprite, restrained soft detail, matte broad forms, neutral diffuse ambient modeling; coordinate with a modest rented room and tobacco corduroy character. Entire object, no readable text, no brand, no glossy gold/orange highlights, no floor or cast shadow. Genuine transparent alpha background."
+    },
+    "record_type": "exact tool arguments",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-32f32e55-9236-4cf4-9fdd-02798b1ac3d4.png"
+  },
+  {
+    "id": "exterior",
+    "args": {
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. A small softly painted low-detail exterior backing plate for a rented room's closed window at dusk. Straight frontal view, wide landscape, indistinct quiet grey-blue distant building wall shapes and one or two soft dark tree silhouettes, no identifiable city, no landmarks, no visible people or vehicles, no signs, no narrative clues. Desaturated charcoal slate muted blue-grey taupe, low contrast, broad quiet atmospheric shapes, no orange light, no neon, no dramatic sky. Fill entire image opaque, no frame, no curtains, no interior, no foreground sill. Background scenery only, intentionally unobtrusive and slightly out of focus."
+    },
+    "record_type": "exact tool arguments",
+    "tool": "built-in image_gen",
+    "generated_path": "C:\\Users\\kostn\\.codex\\generated_images\\01a1f3fc-fc4f-7fa3-8e1f-790109b2f703\\exec-2354a989-84ec-4e1b-9b39-06829e067f03.png"
+  }
+]

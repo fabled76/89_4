@@ -1,0 +1,8 @@
+{
+  "delivery_id": "HOME_PROPS_V02",
+  "status": "APPLIED_TO_CURRENT_HOME",
+  "manifest_sha256": "061cf7c776ab772d3e343782b72f8ebf45177bfe3994c209088ff9ade3cf7a79",
+  "manifest": "manifest.json",
+  "applied_sprites": 8,
+  "optional_exterior_applied": false
+}

@@ -1,0 +1,1213 @@
+{
+  "version": "1.0.0",
+  "status": "READY_FOR_BOUNDED_UNITY_INTEGRATION",
+  "package": "sprite_room_furniture_batch01",
+  "contract_id": "sprite_room_furniture_batch01_v1",
+  "contract_file": "source/contract_v1.json",
+  "contract_sha256": "8f6bad1864d9930ccf3198ea6b511cecd993bf14c5064d528ef53b916a0dfebf",
+  "scope": "Exactly three independent furniture sprites plus separate contact layers. No Unity changes, runtime 3D furniture, character production or room-plate delivery.",
+  "camera": {
+    "actual_saved_transform": {
+      "position": [
+        0.0,
+        3.329117,
+        -9.781476
+      ],
+      "quaternion_xyzw": [
+        0.104528464,
+        -0.0,
+        -0.0,
+        0.9945219
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "euler_degrees": [
+      12,
+      0,
+      0
+    ],
+    "target": [
+      0,
+      1.25,
+      0
+    ],
+    "orthographic_size": 2.05,
+    "aspect": 1.7777777777777777,
+    "span_m": [
+      7.288888888888888,
+      4.1
+    ],
+    "right": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      0.9781476007338057,
+      0.20791169081775934
+    ],
+    "forward": [
+      0,
+      -0.20791169081775934,
+      0.9781476007338057
+    ],
+    "near": 0.1,
+    "far": 30,
+    "projection": "orthographic; no convergence; zero yaw"
+  },
+  "raster": {
+    "canvas_reference": [
+      1920,
+      1080
+    ],
+    "pixels_per_projected_metre": 263.4146341463415,
+    "unity_sprite_pixels_per_unit": 263.4146341463415,
+    "sprite_visual_local_rotation_degrees": [
+      12,
+      0,
+      0
+    ],
+    "visual_local_position": [
+      -0.0,
+      0.10395584540887967,
+      -0.48907380036690284
+    ],
+    "uniform_scale": [
+      1,
+      1,
+      1
+    ],
+    "shadow_projection": "Same camera projection, root and PPU. Camera-facing visual plane offset toward camera by 0.50 m; shadow plane by 0.51 m (-forward * distance). This is depth-only registration: orthographic screen position unchanged. Prevents floor clipping at front supports; not a physical displacement of the furniture root.",
+    "formula_relative_to_root": "u_px = D * dx; v_up_px = D * (cos(12deg)*dy + sin(12deg)*dz); image y_down = anchor_pixel_y - v_up_px",
+    "pivot": "metadata ground_anchor_px=[x,y] measured from top-left pixel edges; importer pivot=(x/width,1-y/height). Anchor may lie on transparent pixel. Report all four projected supports. Do not infer pivot from alpha bounds.",
+    "export": "Native gameplay density D. Transparent RGBA. Arbitrary tightly padded per-item canvas; record size and semantic anchor. No down/up-scaling individual objects to fit legacy rectangles. Higher-res masters allowed; if export density differs, declare density and use uniform PPU equal to that density.",
+    "world_units_per_pixel": 0.003796296296296296,
+    "depth_registration_note": "Export projection/density/dimensions unchanged. Depth offset along camera.forward has zero projected displacement. All sprite groups remain order -10, behind hero order 0."
+  },
+  "layering": {
+    "furniture": "all behind static character path; no foreground occlusion split needed for this batch",
+    "hero": "preserve SpriteRenderer sortingOrder=0; use geometric camera depth for furniture-vs-hero, all furniture sprites remain behind hero plane. Furniture orders 10/20 are within a SortingGroup with sortingOrder=-10; hero stays 0.",
+    "per_item": "SortingGroup on root order=-10; inside group visual=10 desk/bed,20 chair; shadow=visual-1. Groups sort by root camera distance; chair root closer than desk.",
+    "shadows": "only local contact support of that item, projected into its own layer, no floor patch/neighbouring shadow. Transparent Sprite-Unlit material. Baked form shading acceptable, dynamic relighting not proven."
+  },
+  "assets": [
+    {
+      "id": "desk",
+      "file": "sprites/desk.png",
+      "canvas_px": [
+        380,
+        251
+      ],
+      "ground_anchor_px": [
+        190,
+        222
+      ],
+      "alpha_bounds_px": [
+        11,
+        12,
+        368,
+        239
+      ],
+      "export_pixels_per_projected_metre": 263.4146341463415,
+      "source_file": "source/desk_corrected.png",
+      "source_canvas_px": [
+        1536,
+        1024
+      ],
+      "source_ground_anchor_px": [
+        768,
+        816.7227521875486
+      ],
+      "source_alpha_bounds_px": [
+        271,
+        230,
+        1265,
+        863
+      ],
+      "uniform_resample_factor": 0.3577562938607254,
+      "actual_supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.59,
+            0,
+            -0.265
+          ],
+          "pixel": [
+            34.585365853658544,
+            236.51325022244944
+          ],
+          "world_m": [
+            -1.44,
+            0.0,
+            0.28500000000000003
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.59,
+            0,
+            0.265
+          ],
+          "pixel": [
+            34.585365853658544,
+            207.48674977755056
+          ],
+          "world_m": [
+            -1.44,
+            0.0,
+            0.8150000000000001
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.59,
+            0,
+            -0.265
+          ],
+          "pixel": [
+            345.4146341463414,
+            236.51325022244944
+          ],
+          "world_m": [
+            -0.26,
+            0.0,
+            0.28500000000000003
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.59,
+            0,
+            0.265
+          ],
+          "pixel": [
+            345.4146341463414,
+            207.48674977755056
+          ],
+          "world_m": [
+            -0.26,
+            0.0,
+            0.8150000000000001
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "shadow": {
+        "file": "shadows/desk_contact.png",
+        "sha256": "14a917c82cf16452f0c73b70e9ed0c95b424f1339e9cb02b675ef3cd09c48e32",
+        "canvas_px": [
+          380,
+          251
+        ],
+        "alpha_bounds_px": [
+          22,
+          205,
+          358,
+          239
+        ],
+        "alpha_range": [
+          0,
+          46
+        ],
+        "ground_anchor_px": [
+          190,
+          222
+        ],
+        "method": "four local Gaussian foot-contact pads; sigma .026m X/Z; peak .18 coverage; no directional cast shadow"
+      },
+      "sha256": "f574e323ea400b8d459ab671f59b800c4c16fa7a887b1cd3690c8edcd0a9e491",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "dimensions_m": {
+        "width_x": 1.35,
+        "depth_z": 0.65,
+        "height_y": 0.74,
+        "top_height_m": 0.74
+      },
+      "footprint_m": {
+        "width_x": 1.35,
+        "depth_z": 0.65
+      },
+      "root_world_m": [
+        -0.85,
+        0.0,
+        0.55
+      ],
+      "unity_pivot_normalized": [
+        0.5,
+        0.1155378486055777
+      ],
+      "supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.59,
+            0,
+            -0.265
+          ],
+          "pixel": [
+            34.585365853658544,
+            236.51325022244944
+          ],
+          "world_m": [
+            -1.44,
+            0.0,
+            0.28500000000000003
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.59,
+            0,
+            0.265
+          ],
+          "pixel": [
+            34.585365853658544,
+            207.48674977755056
+          ],
+          "world_m": [
+            -1.44,
+            0.0,
+            0.8150000000000001
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.59,
+            0,
+            -0.265
+          ],
+          "pixel": [
+            345.4146341463414,
+            236.51325022244944
+          ],
+          "world_m": [
+            -0.26,
+            0.0,
+            0.28500000000000003
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.59,
+            0,
+            0.265
+          ],
+          "pixel": [
+            345.4146341463414,
+            207.48674977755056
+          ],
+          "world_m": [
+            -0.26,
+            0.0,
+            0.8150000000000001
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "nominal_footprint_corners_world": {
+        "front_left": [
+          -1.525,
+          0,
+          0.22500000000000003
+        ],
+        "front_right": [
+          -0.17499999999999993,
+          0,
+          0.22500000000000003
+        ],
+        "rear_left": [
+          -1.525,
+          0,
+          0.875
+        ],
+        "rear_right": [
+          -0.17499999999999993,
+          0,
+          0.875
+        ]
+      },
+      "support_note": "Actual wooden legs inset from footprint corners. Contract footprint corners are envelope markers, not sole centres. Front support pixels checked; rear supports are a disclosed symmetric approximation.",
+      "baked_light": "Soft neutral-ish form shading and joinery occlusion in RGB; slightly warm material response; no floor patch or strong directional lamp cast. Not physically unlit albedo. No dynamic lighting proven.",
+      "occlusion": "Whole furniture SortingGroup behind hero; chair nearer than desk. No split needed for frozen composition. Moving roots to other depths needs review.",
+      "provenance": {
+        "method": "AI-assisted artistic asset generation, one isolated object per call; desk had one bounded projection correction",
+        "tool": "Built-in image_gen; model version not exposed",
+        "inputs": [
+          "source/desk_corrected.png",
+          "source/desk_geometry_guide.png"
+        ],
+        "external_photo_sources": [],
+        "rights_note": "Generated photographic-looking imagery; no reference-game assets or downloaded furniture photos. No third-party photo license claimed. Narrative/style approval remains WORKING."
+      },
+      "source_sha256": "ad7385d0c327c3cba57a5cb8efe8facae869e591fb2d631d10563a48561f14d1",
+      "clean_master": {
+        "file": "source/masters/desk_clean_master.png",
+        "sha256": "521ef400f075f5a323a0bb09a8c0c186b8a9f30f14ca628d2d576118dd6fc667",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds_px": [
+          271,
+          230,
+          1265,
+          863
+        ],
+        "alpha_range": [
+          0,
+          255
+        ]
+      },
+      "editable_source": {
+        "file": "source/furniture_desk_v01.ora",
+        "sha256": "cf17b912c4e5f011001ccc38a7390997cd4e7d4e21d8975f1c8727f8b5f15905",
+        "layers": [
+          "retouch",
+          "artwork",
+          "separate contact support"
+        ],
+        "master_recipe": "High-resolution clean raster retained separately; tools/build.ps1 performs uniform registered resampling from accepted master. ORA is at runtime density."
+      },
+      "landmark_check": {
+        "estimated_height_m": 0.7455782302485493,
+        "nominal_m": 0.74,
+        "difference_m": 0.00557823024854931,
+        "method": "Measured source top landmark plus declared depth; generative shape has small illustrative deviations, no anisotropic fitting."
+      }
+    },
+    {
+      "id": "chair",
+      "file": "sprites/chair.png",
+      "canvas_px": [
+        144,
+        243
+      ],
+      "ground_anchor_px": [
+        72,
+        219
+      ],
+      "alpha_bounds_px": [
+        12,
+        12,
+        131,
+        230
+      ],
+      "export_pixels_per_projected_metre": 263.4146341463415,
+      "source_file": "source/chair_generated.png",
+      "source_canvas_px": [
+        1536,
+        1024
+      ],
+      "source_ground_anchor_px": [
+        767.5,
+        814.4312061250445
+      ],
+      "source_alpha_bounds_px": [
+        600,
+        230,
+        935,
+        846
+      ],
+      "uniform_resample_factor": 0.35384055333090647,
+      "actual_supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.19,
+            0,
+            -0.18
+          ],
+          "pixel": [
+            21.951219512195117,
+            228.8580567548713
+          ],
+          "world_m": [
+            -1.09,
+            0.0,
+            -0.03
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.19,
+            0,
+            0.18
+          ],
+          "pixel": [
+            21.951219512195117,
+            209.1419432451287
+          ],
+          "world_m": [
+            -1.09,
+            0.0,
+            0.32999999999999996
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.19,
+            0,
+            -0.18
+          ],
+          "pixel": [
+            122.04878048780489,
+            228.8580567548713
+          ],
+          "world_m": [
+            -0.71,
+            0.0,
+            -0.03
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.19,
+            0,
+            0.18
+          ],
+          "pixel": [
+            122.04878048780489,
+            209.1419432451287
+          ],
+          "world_m": [
+            -0.71,
+            0.0,
+            0.32999999999999996
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "shadow": {
+        "file": "shadows/chair_contact.png",
+        "sha256": "dccbd3995a344051ef99b3c0a22663ddf4a04507248cc1c822210f137fbf2da0",
+        "canvas_px": [
+          144,
+          243
+        ],
+        "alpha_bounds_px": [
+          9,
+          207,
+          135,
+          231
+        ],
+        "alpha_range": [
+          0,
+          44
+        ],
+        "ground_anchor_px": [
+          72,
+          219
+        ],
+        "method": "four local Gaussian foot-contact pads; sigma .026m X/Z; peak .18 coverage; no directional cast shadow"
+      },
+      "sha256": "6b3ee19cfbc4b609711e7115acf54a800be8b56e68323fc1add8d03a8803e500",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "dimensions_m": {
+        "width_x": 0.45,
+        "depth_z": 0.45,
+        "height_y": 0.85,
+        "seat_height_m": 0.45
+      },
+      "footprint_m": {
+        "width_x": 0.45,
+        "depth_z": 0.45
+      },
+      "root_world_m": [
+        -0.9,
+        0.0,
+        0.15
+      ],
+      "unity_pivot_normalized": [
+        0.5,
+        0.09876543209876543
+      ],
+      "supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.19,
+            0,
+            -0.18
+          ],
+          "pixel": [
+            21.951219512195117,
+            228.8580567548713
+          ],
+          "world_m": [
+            -1.09,
+            0.0,
+            -0.03
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.19,
+            0,
+            0.18
+          ],
+          "pixel": [
+            21.951219512195117,
+            209.1419432451287
+          ],
+          "world_m": [
+            -1.09,
+            0.0,
+            0.32999999999999996
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.19,
+            0,
+            -0.18
+          ],
+          "pixel": [
+            122.04878048780489,
+            228.8580567548713
+          ],
+          "world_m": [
+            -0.71,
+            0.0,
+            -0.03
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.19,
+            0,
+            0.18
+          ],
+          "pixel": [
+            122.04878048780489,
+            209.1419432451287
+          ],
+          "world_m": [
+            -0.71,
+            0.0,
+            0.32999999999999996
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "nominal_footprint_corners_world": {
+        "front_left": [
+          -1.125,
+          0,
+          -0.07500000000000001
+        ],
+        "front_right": [
+          -0.675,
+          0,
+          -0.07500000000000001
+        ],
+        "rear_left": [
+          -1.125,
+          0,
+          0.375
+        ],
+        "rear_right": [
+          -0.675,
+          0,
+          0.375
+        ]
+      },
+      "support_note": "Actual wooden legs inset from footprint corners. Contract footprint corners are envelope markers, not sole centres. Front support pixels checked; rear supports are a disclosed symmetric approximation.",
+      "baked_light": "Soft neutral-ish form shading and joinery occlusion in RGB; slightly warm material response; no floor patch or strong directional lamp cast. Not physically unlit albedo. No dynamic lighting proven.",
+      "occlusion": "Whole furniture SortingGroup behind hero; chair nearer than desk. No split needed for frozen composition. Moving roots to other depths needs review.",
+      "provenance": {
+        "method": "AI-assisted artistic asset generation, one isolated object per call; desk had one bounded projection correction",
+        "tool": "Built-in image_gen; model version not exposed",
+        "inputs": [
+          "source/chair_generated.png",
+          "source/chair_geometry_guide.png"
+        ],
+        "external_photo_sources": [],
+        "rights_note": "Generated photographic-looking imagery; no reference-game assets or downloaded furniture photos. No third-party photo license claimed. Narrative/style approval remains WORKING."
+      },
+      "source_sha256": "37f0460f575cce5f5ebf5c24d2e267a4354709ed660245ee4d388ce9f91282bf",
+      "clean_master": {
+        "file": "source/masters/chair_clean_master.png",
+        "sha256": "15d03adbc0f9f4fd2b34082cc809e27405ddf299a087e12ff0072fb93be44d61",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds_px": [
+          600,
+          230,
+          935,
+          846
+        ],
+        "alpha_range": [
+          0,
+          255
+        ]
+      },
+      "editable_source": {
+        "file": "source/furniture_chair_v01.ora",
+        "sha256": "850ff8933dbbf837d531d12bcd22851ed518ccab07c14a678dd34c35d56c841a",
+        "layers": [
+          "retouch",
+          "artwork",
+          "separate contact support"
+        ],
+        "master_recipe": "High-resolution clean raster retained separately; tools/build.ps1 performs uniform registered resampling from accepted master. ORA is at runtime density."
+      },
+      "landmark_check": {
+        "estimated_height_m": 0.8413870534522537,
+        "nominal_m": 0.85,
+        "difference_m": -0.008612946547746247,
+        "method": "Measured source top landmark plus declared depth; generative shape has small illustrative deviations, no anisotropic fitting."
+      }
+    },
+    {
+      "id": "bed",
+      "file": "sprites/bed.png",
+      "canvas_px": [
+        538,
+        290
+      ],
+      "ground_anchor_px": [
+        269,
+        256
+      ],
+      "alpha_bounds_px": [
+        11,
+        13,
+        525,
+        278
+      ],
+      "export_pixels_per_projected_metre": 263.4146341463415,
+      "source_file": "source/bed_generated.png",
+      "source_canvas_px": [
+        1536,
+        1024
+      ],
+      "source_ground_anchor_px": [
+        768.5,
+        814.3631427516617
+      ],
+      "source_alpha_bounds_px": [
+        50,
+        134,
+        1487,
+        875
+      ],
+      "uniform_resample_factor": 0.3574520087580835,
+      "actual_supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.845,
+            0,
+            -0.36
+          ],
+          "pixel": [
+            46.414634146341456,
+            275.7161135097426
+          ],
+          "world_m": [
+            1.2049999999999998,
+            0.0,
+            0.29000000000000004
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.845,
+            0,
+            0.36
+          ],
+          "pixel": [
+            46.414634146341456,
+            236.28388649025737
+          ],
+          "world_m": [
+            1.2049999999999998,
+            0.0,
+            1.01
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.845,
+            0,
+            -0.36
+          ],
+          "pixel": [
+            491.5853658536586,
+            275.7161135097426
+          ],
+          "world_m": [
+            2.8949999999999996,
+            0.0,
+            0.29000000000000004
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.845,
+            0,
+            0.36
+          ],
+          "pixel": [
+            491.5853658536586,
+            236.28388649025737
+          ],
+          "world_m": [
+            2.8949999999999996,
+            0.0,
+            1.01
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "shadow": {
+        "file": "shadows/bed_contact.png",
+        "sha256": "64f6177a1af491694540762c6fb528e19e1696fa507e4ad5c2c9021609085050",
+        "canvas_px": [
+          538,
+          290
+        ],
+        "alpha_bounds_px": [
+          34,
+          234,
+          504,
+          278
+        ],
+        "alpha_range": [
+          0,
+          45
+        ],
+        "ground_anchor_px": [
+          269,
+          256
+        ],
+        "method": "four local Gaussian foot-contact pads; sigma .026m X/Z; peak .18 coverage; no directional cast shadow"
+      },
+      "sha256": "d81a36ea37c560c7fa183b63e29e6f414e7604f08fda4c2dc30b08740ed7f8cc",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "dimensions_m": {
+        "width_x": 1.95,
+        "depth_z": 0.9,
+        "height_y": 0.85,
+        "mattress_top_m": 0.5,
+        "headboard_height_m": 0.85,
+        "long_axis": "world X; headboard on +X end"
+      },
+      "footprint_m": {
+        "width_x": 1.95,
+        "depth_z": 0.9
+      },
+      "root_world_m": [
+        2.05,
+        0.0,
+        0.65
+      ],
+      "unity_pivot_normalized": [
+        0.5,
+        0.11724137931034484
+      ],
+      "supports": [
+        {
+          "name": "front_left",
+          "local_world_m": [
+            -0.845,
+            0,
+            -0.36
+          ],
+          "pixel": [
+            46.414634146341456,
+            275.7161135097426
+          ],
+          "world_m": [
+            1.2049999999999998,
+            0.0,
+            0.29000000000000004
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_left",
+          "local_world_m": [
+            -0.845,
+            0,
+            0.36
+          ],
+          "pixel": [
+            46.414634146341456,
+            236.28388649025737
+          ],
+          "world_m": [
+            1.2049999999999998,
+            0.0,
+            1.01
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "front_right",
+          "local_world_m": [
+            0.845,
+            0,
+            -0.36
+          ],
+          "pixel": [
+            491.5853658536586,
+            275.7161135097426
+          ],
+          "world_m": [
+            2.8949999999999996,
+            0.0,
+            0.29000000000000004
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        },
+        {
+          "name": "rear_right",
+          "local_world_m": [
+            0.845,
+            0,
+            0.36
+          ],
+          "pixel": [
+            491.5853658536586,
+            236.28388649025737
+          ],
+          "world_m": [
+            2.8949999999999996,
+            0.0,
+            1.01
+          ],
+          "confidence": "front: checked against image soles; rear: inferred symmetric support, occluded at zero yaw"
+        }
+      ],
+      "nominal_footprint_corners_world": {
+        "front_left": [
+          1.0749999999999997,
+          0,
+          0.2
+        ],
+        "front_right": [
+          3.025,
+          0,
+          0.2
+        ],
+        "rear_left": [
+          1.0749999999999997,
+          0,
+          1.1
+        ],
+        "rear_right": [
+          3.025,
+          0,
+          1.1
+        ]
+      },
+      "support_note": "Actual wooden legs inset from footprint corners. Contract footprint corners are envelope markers, not sole centres. Front support pixels checked; rear supports are a disclosed symmetric approximation.",
+      "baked_light": "Soft neutral-ish form shading and joinery occlusion in RGB; slightly warm material response; no floor patch or strong directional lamp cast. Not physically unlit albedo. No dynamic lighting proven.",
+      "occlusion": "Whole furniture SortingGroup behind hero; chair nearer than desk. No split needed for frozen composition. Moving roots to other depths needs review.",
+      "provenance": {
+        "method": "AI-assisted artistic asset generation, one isolated object per call; desk had one bounded projection correction",
+        "tool": "Built-in image_gen; model version not exposed",
+        "inputs": [
+          "source/bed_generated.png",
+          "source/bed_geometry_guide.png"
+        ],
+        "external_photo_sources": [],
+        "rights_note": "Generated photographic-looking imagery; no reference-game assets or downloaded furniture photos. No third-party photo license claimed. Narrative/style approval remains WORKING."
+      },
+      "source_sha256": "c6302aba7731f2f4cd2b76476f535e4931625d074c91379de0c264274bdc12f9",
+      "clean_master": {
+        "file": "source/masters/bed_clean_master.png",
+        "sha256": "c14298bf55a7af7896dfca973110659e5903d3b15c24bdb8c29e3c1c84eb40b8",
+        "canvas_px": [
+          1536,
+          1024
+        ],
+        "alpha_bounds_px": [
+          50,
+          134,
+          1487,
+          875
+        ],
+        "alpha_range": [
+          0,
+          255
+        ]
+      },
+      "editable_source": {
+        "file": "source/furniture_bed_v01.ora",
+        "sha256": "6751463bfb4ac4141fae462c369f05b15e6fe1184bf0a676db330116f281904f",
+        "layers": [
+          "retouch",
+          "artwork",
+          "separate contact support"
+        ],
+        "master_recipe": "High-resolution clean raster retained separately; tools/build.ps1 performs uniform registered resampling from accepted master. ORA is at runtime density."
+      },
+      "landmark_check": {
+        "estimated_height_m": 0.8482239920402092,
+        "nominal_m": 0.85,
+        "difference_m": -0.0017760079597908263,
+        "method": "Measured source top landmark plus declared depth; generative shape has small illustrative deviations, no anisotropic fitting."
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "desk",
+      "alpha": "PASS",
+      "uniform_width_registration": "PASS",
+      "front_contact_pixels": "PASS",
+      "shadow_separation": "PASS",
+      "density": "PASS",
+      "projected_width_error_px": 1.3902439024389537
+    },
+    {
+      "id": "chair",
+      "alpha": "PASS",
+      "uniform_width_registration": "PASS",
+      "front_contact_pixels": "PASS",
+      "shadow_separation": "PASS",
+      "density": "PASS",
+      "projected_width_error_px": 0.4634146341463321
+    },
+    {
+      "id": "bed",
+      "alpha": "PASS",
+      "uniform_width_registration": "PASS",
+      "front_contact_pixels": "PASS",
+      "shadow_separation": "PASS",
+      "density": "PASS",
+      "projected_width_error_px": 0.34146341463406316
+    }
+  ],
+  "preview_evidence": "Offline only. Room mockup uses earlier actual empty-shell capture and existing static hero reference; surface treatment differs from newer ProBuilder softened materials. Actual engine support, movement, sorting and lighting require ProBuilder verification.",
+  "files": {
+    "HANDOFF.md": {
+      "sha256": "a61e83868070d8a482ff50105b0d35a85850c6ac7fbce284dc425d9146d77f51",
+      "bytes": 7023
+    },
+    "PROVENANCE.md": {
+      "sha256": "5fc1a091281590a0fe486440a8890822a6f9ab2f26facdb98340c3ec877ca3ca",
+      "bytes": 2943
+    },
+    "preview/alpha_edges_1920.png": {
+      "sha256": "c4bbb80d0f90aedc1d39fea6ad5ebe46df5445d2bb95d289c86620b241829d8f",
+      "bytes": 819617
+    },
+    "preview/neutral_1920.png": {
+      "sha256": "29cf60c24812189cf9c7bc3127d197a2d1aaaed7dbaadbf9f2a0c414333af8d6",
+      "bytes": 296398
+    },
+    "preview/neutral_960.png": {
+      "sha256": "94bec618777d87b04d25a11daf586a40cd679aa7b7ab1f40fad97e46901f61cd",
+      "bytes": 110631
+    },
+    "preview/room_mockup_1920.png": {
+      "sha256": "f6564435d0d971e85cfd00796ec82170b1c7db4c1a8bd1320f7ab1e95a579d41",
+      "bytes": 2032280
+    },
+    "preview/room_mockup_960.png": {
+      "sha256": "f2381f736227d129c6caf57d63e31464d3d3f3515521415935098b0be9ec639e",
+      "bytes": 607625
+    },
+    "shadows/bed_contact.png": {
+      "sha256": "64f6177a1af491694540762c6fb528e19e1696fa507e4ad5c2c9021609085050",
+      "bytes": 1766
+    },
+    "shadows/chair_contact.png": {
+      "sha256": "dccbd3995a344051ef99b3c0a22663ddf4a04507248cc1c822210f137fbf2da0",
+      "bytes": 916
+    },
+    "shadows/desk_contact.png": {
+      "sha256": "14a917c82cf16452f0c73b70e9ed0c95b424f1339e9cb02b675ef3cd09c48e32",
+      "bytes": 1465
+    },
+    "source/bed_generated.png": {
+      "sha256": "c6302aba7731f2f4cd2b76476f535e4931625d074c91379de0c264274bdc12f9",
+      "bytes": 1690305
+    },
+    "source/bed_geometry_guide.png": {
+      "sha256": "78c105f844c454f221158d73234089d3c7547b6b6c5e0e1309cab914bb361979",
+      "bytes": 1725467
+    },
+    "source/chair_generated.png": {
+      "sha256": "37f0460f575cce5f5ebf5c24d2e267a4354709ed660245ee4d388ce9f91282bf",
+      "bytes": 977400
+    },
+    "source/chair_geometry_guide.png": {
+      "sha256": "286cd139dbe969273cd20d4e55610bead3458fc5c6aa5f5241546f7a669ddcc5",
+      "bytes": 1218152
+    },
+    "source/contract_v1.json": {
+      "sha256": "8f6bad1864d9930ccf3198ea6b511cecd993bf14c5064d528ef53b916a0dfebf",
+      "bytes": 8799
+    },
+    "source/desk_corrected.png": {
+      "sha256": "ad7385d0c327c3cba57a5cb8efe8facae869e591fb2d631d10563a48561f14d1",
+      "bytes": 1199848
+    },
+    "source/desk_correction_prompt.txt": {
+      "sha256": "add0591e7530d6a6433a9a477e0831a2eae16a57e49ee9113e8e6953988a4061",
+      "bytes": 1357
+    },
+    "source/desk_generated.png": {
+      "sha256": "095cd953b6d766ef5dfd4bc1e0055359f11d83acb86d3bd9c1730611502ac119",
+      "bytes": 1203853
+    },
+    "source/desk_geometry_guide.png": {
+      "sha256": "309568badfda7c4f6e23f66ce7cd7591fe8cb36128a9fff47fed3be6d732d31d",
+      "bytes": 1325587
+    },
+    "source/furniture_bed_v01.ora": {
+      "sha256": "6751463bfb4ac4141fae462c369f05b15e6fe1184bf0a676db330116f281904f",
+      "bytes": 290630
+    },
+    "source/furniture_chair_v01.ora": {
+      "sha256": "850ff8933dbbf837d531d12bcd22851ed518ccab07c14a678dd34c35d56c841a",
+      "bytes": 89649
+    },
+    "source/furniture_desk_v01.ora": {
+      "sha256": "cf17b912c4e5f011001ccc38a7390997cd4e7d4e21d8975f1c8727f8b5f15905",
+      "bytes": 133859
+    },
+    "source/guide_camera.json": {
+      "sha256": "e4ace776c2428af39b5ad9ba767af986d344de3254c08135784e0fc8671b4840",
+      "bytes": 561
+    },
+    "source/hero_reference.png": {
+      "sha256": "16ffb42757adc62bb8a48bd486658dc569b367ffbc7c5daf062b980be44c81e9",
+      "bytes": 103488
+    },
+    "source/make_guides.py": {
+      "sha256": "8adf5534599183d246d24147db52baa81096e335f46eeba3b20afacd9ea41d4d",
+      "bytes": 3351
+    },
+    "source/masters/bed_clean_master.png": {
+      "sha256": "c14298bf55a7af7896dfca973110659e5903d3b15c24bdb8c29e3c1c84eb40b8",
+      "bytes": 1170048
+    },
+    "source/masters/chair_clean_master.png": {
+      "sha256": "15d03adbc0f9f4fd2b34082cc809e27405ddf299a087e12ff0072fb93be44d61",
+      "bytes": 355682
+    },
+    "source/masters/desk_clean_master.png": {
+      "sha256": "521ef400f075f5a323a0bb09a8c0c186b8a9f30f14ca628d2d576118dd6fc667",
+      "bytes": 493155
+    },
+    "source/ora_layers/bed_merged.png": {
+      "sha256": "7685a9c671299f7d6e4528d201368c1693016ca4ba03c2ec27cc2ad233df13fe",
+      "bytes": 145514
+    },
+    "source/ora_layers/bed_retouch.png": {
+      "sha256": "f9b44ac07347f9099ce0a47b77704672dfacd7de7f3a71753a1b32a8ee4c95a4",
+      "bytes": 734
+    },
+    "source/ora_layers/chair_merged.png": {
+      "sha256": "6f8cec21c611660aeb48860f65333551793700dee16efeceeca89717664f3657",
+      "bytes": 44337
+    },
+    "source/ora_layers/chair_retouch.png": {
+      "sha256": "dd3ef5e9ecaf598201b4cfa005b1d9191aa199d506945c9c9c38b498eeb80d26",
+      "bytes": 266
+    },
+    "source/ora_layers/desk_merged.png": {
+      "sha256": "b3110fbc6ca31f4f167488ca5afd59beb0f63c8f2ca680671f0267e5fa39f0ca",
+      "bytes": 66588
+    },
+    "source/ora_layers/desk_retouch.png": {
+      "sha256": "71e17f4417e81b336747f4f80dd9ac8d418cc621ddf0ea4bd9df3ce7a340fd4c",
+      "bytes": 500
+    },
+    "source/prompts.json": {
+      "sha256": "a6264561a4cd027d857729c4dfbe7256b74353a97297ec0b3b50e259ba835b5b",
+      "bytes": 7757
+    },
+    "source/registration.json": {
+      "sha256": "4c3359003554f1e8f9f48c6a48b1d6cd09f35f1344335a9f973475ae5bd49a73",
+      "bytes": 3090
+    },
+    "source/room_empty_reference.png": {
+      "sha256": "d619fb6f67952c11a06379626815d2dd24bb3725aa9169d92cfabe57d6dbd242",
+      "bytes": 1064508
+    },
+    "sprites/bed.png": {
+      "sha256": "d81a36ea37c560c7fa183b63e29e6f414e7604f08fda4c2dc30b08740ed7f8cc",
+      "bytes": 145204
+    },
+    "sprites/chair.png": {
+      "sha256": "6b3ee19cfbc4b609711e7115acf54a800be8b56e68323fc1add8d03a8803e500",
+      "bytes": 43735
+    },
+    "sprites/desk.png": {
+      "sha256": "f574e323ea400b8d459ab671f59b800c4c16fa7a887b1cd3690c8edcd0a9e491",
+      "bytes": 66025
+    },
+    "tools/BuildFurniture.cs": {
+      "sha256": "77de2dbcac8587c87e45c70e90198cd70f4a8e601152a7a5d50d5d3fd5bf4d2d",
+      "bytes": 8442
+    },
+    "tools/build.ps1": {
+      "sha256": "98dfb4b25be404186d50d4ec9614c700c363234fca95391d881c54f28c2e8576",
+      "bytes": 349
+    },
+    "tools/package_and_validate.py": {
+      "sha256": "b7daa351a1fbc3b224094383a0b67dcaaa7791a46a3bd9549f4e52615ea45b93",
+      "bytes": 9046
+    }
+  },
+  "costs": {
+    "art_generation_calls": 4,
+    "first_pass_assets": 3,
+    "bounded_desk_correction_calls": 1,
+    "no_purchases": true,
+    "note": "Actual calls and failures recorded; elapsed agent time includes tools/inspection, not a human labour estimate."
+  }
+}
