@@ -15,3 +15,16 @@
 *.tmp
 /TestResults/
 /output/validation/
+
+# Working art/production exports and experiments. Approved runtime assets belong
+# under Assets; existing tracked source deliveries remain tracked deliberately.
+/output/
+
+# Regenerable Python/audio caches and graphics-editor backup copies.
+__pycache__/
+*.pyc
+*.reapeaks
+*.png~
+*.jpg~
+*.jpeg~
+*.kra~
