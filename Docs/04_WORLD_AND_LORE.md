@@ -44,4 +44,4 @@ The broadcast is hypothesized to influence **the entire town**, while carried re
 The tension is being **forgotten, misled, stranded in a changed corridor, or unable to trust an unrecorded clue**, not bodily injury. Anomalous witnesses may appear aggressive without wanting to hurt anyone. A stable broadcast might perpetuate the very conspiracy the journalist is examining.
 
 ## Naming / location
-**89.4** is the preferred working game title. It can be the local frequency shown on a dial and repeated in jingles; its deeper narrative meaning is open. No final town name selected. `DEAD AIR` may remain a Git/repository codename during transition.
+**89.4** is the preferred working game title. It can be the local frequency shown on a dial and repeated in jingles; its deeper narrative meaning is open. No final town name selected. `DEAD AIR` is a former codename; active project paths and technical identifiers now use 89.4 / Game894.

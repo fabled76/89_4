@@ -1,4 +1,4 @@
-Shader "DeadAir/Home/BoundaryFade"
+Shader "89.4/Home/BoundaryFade"
 {
     SubShader
     {

@@ -10,7 +10,7 @@
 4. Outside Play, save deliberate study edits, then use **89.4 > Studies > Export Measured Blockout Handoff**. The exporter opens the saved study; it fails if the scene is missing. It does not rebuild geometry or save temporary poses/camera experiments. It overwrites only the bounded `blockout_v01` output files, so version/copy them before making a new approved study.
 5. Run `python output/art/visual_direction_comparison/blockout_v01/verify_handoff.py` to check the actual exported geometry, camera anchor projection and image sizes, and regenerate verification/hashes.
 
-Batch export uses `-batchmode -projectPath <project> -executeMethod DeadAir.Editor.Studies.VisualBlockoutExport.BuildAndExport -quit -logFile <log>`. The package setup helper is **batch-only** and exits the Editor when its async request completes; do not invoke it in an interactive Editor. Normal project opening resolves the pinned manifest without that helper.
+Batch export uses `-batchmode -projectPath <project> -executeMethod Game894.Editor.Studies.VisualBlockoutExport.BuildAndExport -quit -logFile <log>`. The package setup helper is **batch-only** and exits the Editor when its async request completes; do not invoke it in an interactive Editor. Normal project opening resolves the pinned manifest without that helper.
 
 ## Scene wiring and lifecycle
 

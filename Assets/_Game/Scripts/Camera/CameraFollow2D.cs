@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [RequireComponent(typeof(Camera))]
     public sealed class CameraFollow2D : MonoBehaviour

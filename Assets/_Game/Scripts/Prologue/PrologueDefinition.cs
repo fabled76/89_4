@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     [CreateAssetMenu(menuName = "89.4/Prologue")]
     public sealed class PrologueDefinition : ScriptableObject

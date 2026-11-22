@@ -493,7 +493,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d4b99cd5187017c4e86ed03449c23744, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueJourney
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueJourney
   heading: {fileID: 5051099395982440487}
   body: {fileID: 6079797464130169374}
   travelCue: {fileID: 8915128104856955183}

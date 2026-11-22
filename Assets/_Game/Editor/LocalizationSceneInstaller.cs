@@ -14,7 +14,7 @@ using UnityEngine.TextCore.LowLevel;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class LocalizationSceneInstaller
     {

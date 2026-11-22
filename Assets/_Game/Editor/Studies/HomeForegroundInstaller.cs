@@ -1,14 +1,14 @@
 using System;
 using System.IO;
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.ProBuilder;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     // Explicit task integration only; never runs on scene open or Play.
     public static class HomeForegroundInstaller

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // Physics owns movement; pinned clips follow actual travel and settle in place.
     [DefaultExecutionOrder(-50)]

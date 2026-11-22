@@ -1,4 +1,4 @@
-Shader "DeadAir/Studies/SpriteLightLab/SharedLightField"
+Shader "89.4/Studies/SpriteLightLab/SharedLightField"
 {
     Properties
     {

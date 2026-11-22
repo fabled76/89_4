@@ -9,7 +9,7 @@ using UnityEngine;
 using UnityEngine.Localization.Tables;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class FirstNightV02Builder
     {

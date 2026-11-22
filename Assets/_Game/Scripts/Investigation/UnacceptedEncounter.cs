@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     public enum UnacceptedState { Hidden, Visible, AwaitingApproach, TestimonyDelivered }
 

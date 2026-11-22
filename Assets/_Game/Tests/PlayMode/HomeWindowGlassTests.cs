@@ -8,7 +8,7 @@ using UnityEngine.TestTools;
 using UnityEditor.SceneManagement;
 #endif
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class HomeWindowGlassTests
     {
@@ -26,7 +26,7 @@ namespace DeadAir.Tests
             foreach(var renderer in glass.GetComponentsInChildren<MeshRenderer>())
             {
                 Assert.That(renderer.sharedMaterial.shader.isSupported,Is.True);
-                Assert.That(renderer.sharedMaterial.shader.name,Is.EqualTo("DeadAir/Home/WindowGlass"));
+                Assert.That(renderer.sharedMaterial.shader.name,Is.EqualTo("89.4/Home/WindowGlass"));
                 Assert.That(renderer.sharedMaterial.GetColor("_Tint").a,Is.InRange(.01f,.2f));
                 Assert.That(renderer.sortingOrder,Is.LessThan(frame.GetComponent<SpriteRenderer>().sortingOrder));
                 Assert.That(renderer.GetComponent<HomeLightBlocker>(),Is.Null);

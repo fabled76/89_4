@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     public sealed class FirstNightAudio : MonoBehaviour
     {

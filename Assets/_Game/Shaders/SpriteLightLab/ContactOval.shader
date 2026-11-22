@@ -1,4 +1,4 @@
-Shader "DeadAir/Studies/SpriteLightLab/ContactOval"
+Shader "89.4/Studies/SpriteLightLab/ContactOval"
 {
     Properties { _Opacity("Opacity", Range(0,.6)) = .24 }
     SubShader

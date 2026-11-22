@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [RequireComponent(typeof(BoxCollider2D))]
     public sealed class InspectInteractable : MonoBehaviour, IInteractable

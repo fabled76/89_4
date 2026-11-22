@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // Artwork only: the physics root stays unflipped, including colliders and interaction reach.
     public sealed class CurrentActorVisuals : MonoBehaviour

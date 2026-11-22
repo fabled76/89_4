@@ -1,11 +1,11 @@
-using DeadAir.Editor;
+using Game894.Editor;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class CorridorSceneTests
     {
@@ -27,7 +27,7 @@ namespace DeadAir.Tests
                     Assert.That(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(transform.gameObject), Is.Zero, transform.name);
                     foreach (var behaviour in transform.GetComponents<MonoBehaviour>())
                     {
-                        if (!behaviour.GetType().Namespace.StartsWith("DeadAir")) continue;
+                        if (!behaviour.GetType().Namespace.StartsWith("Game894")) continue;
                         components++;
                         var property = new SerializedObject(behaviour).GetIterator();
                         while (property.NextVisible(true))

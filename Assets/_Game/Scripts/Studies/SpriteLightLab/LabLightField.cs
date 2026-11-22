@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir.Studies
+namespace Game894.Studies
 {
     [ExecuteAlways]
     public sealed class LabLightField : MonoBehaviour

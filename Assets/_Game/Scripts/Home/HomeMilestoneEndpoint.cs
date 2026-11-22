@@ -6,7 +6,7 @@ using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 using UnityEngine.SceneManagement;
 
-namespace DeadAir
+namespace Game894
 {
     // Focused development endpoint; does not redefine the story's ending or travel to an archive scene.
     public sealed class HomeMilestoneEndpoint : MonoBehaviour

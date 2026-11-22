@@ -377,7 +377,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e1b74e386a4460846a1564b3b0513ca3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.CameraFollow2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.CameraFollow2D
   target: {fileID: 1211164005}
   worldMin: {x: -15, y: -2}
   worldMax: {x: 15, y: 7}
@@ -943,7 +943,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1fb90b226a3928447afc64096a4e4c9e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrototypeHUD
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrototypeHUD
   radio: {fileID: 1265235270}
   battery: {fileID: 1265235267}
   interactor: {fileID: 1211164004}
@@ -1964,7 +1964,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9be23267a2ca8842830054ad59e4b4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InspectInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InspectInteractable
   prompt: prompt.marker
   message: Prototype interaction works. No story fact established.
 --- !u!61 &621280813
@@ -2863,7 +2863,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2996197894836be4d948eca441fafa37, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.EvidenceInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.EvidenceInteractable
   evidence: {fileID: 11400000, guid: da07e04fc95beb64e9c6c29894033782, type: 2}
   journal: {fileID: 1524625261}
   presentation: {fileID: 1524625259}
@@ -3549,7 +3549,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d69927bb3ce6d934d8db167e6362c688, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.WorldStateController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.WorldStateController
   radio: {fileID: 1265235270}
   stableVisuals: {fileID: 858863498}
   driftVisuals: {fileID: 1215395266}
@@ -3600,7 +3600,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5701bbbd27acf954a8c1e15f15560c36, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InteractionController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InteractionController
   radius: 1.8
   interactionLayers:
     serializedVersion: 2
@@ -3632,7 +3632,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 4
 --- !u!61 &1211164007
 BoxCollider2D:
@@ -3934,7 +3934,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b75a6fc2ec28b5f4eb6b9c4b8e32da83, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.BatteryComponent
+  m_EditorClassIdentifier: Game894.Runtime::Game894.BatteryComponent
   capacity: 100
   startingFraction: 1
 --- !u!114 &1265235268
@@ -3948,7 +3948,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbb7f430880a2a642bf342c9bf20aeef, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioInput
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioInput
 --- !u!4 &1265235269
 Transform:
   m_ObjectHideFlags: 0
@@ -3975,7 +3975,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a038d1157bf9574ab4e5d4851cd421d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioController
   startPoweredOn: 1
   drainPerSecond: 0.2
 --- !u!1 &1269030813
@@ -4589,7 +4589,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 27ef074f4246405438773e26287b3467, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.BatteryReplacementInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.BatteryReplacementInteractable
   battery: {fileID: 1265235267}
 --- !u!61 &1446772888
 BoxCollider2D:
@@ -5064,7 +5064,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a4cffa8ac871ba34abbddb09b4252274, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.UnacceptedEncounter
+  m_EditorClassIdentifier: Game894.Runtime::Game894.UnacceptedEncounter
   radio: {fileID: 1265235270}
   battery: {fileID: 1265235267}
   investigation: {fileID: 1524625260}
@@ -5130,7 +5130,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 80708f431a322c042a58e8f281711aac, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InvestigationUI
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InvestigationUI
   journal: {fileID: 1524625261}
   investigation: {fileID: 1524625260}
   movement: {fileID: 1211164006}
@@ -5151,7 +5151,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 05a2705b8436e4b438c5029d4db32417, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InvestigationStateTracker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InvestigationStateTracker
   journal: {fileID: 1524625261}
   scenario: {fileID: 11400000, guid: 6990ee77093a0f747b7f66f1f3643168, type: 2}
 --- !u!114 &1524625261
@@ -5165,7 +5165,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c10e8ae126d861546be0958e60061e1a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.EvidenceJournal
+  m_EditorClassIdentifier: Game894.Runtime::Game894.EvidenceJournal
 --- !u!4 &1524625262
 Transform:
   m_ObjectHideFlags: 0
@@ -5194,7 +5194,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2403e5e1b644dd4c8a494d57a74ac6f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.LanguageSettingsPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.LanguageSettingsPanel
   panel: {fileID: 2055290879}
   headingText: {fileID: 89583126}
   optionsText: {fileID: 675554416}
@@ -6008,7 +6008,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2996197894836be4d948eca441fafa37, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.EvidenceInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.EvidenceInteractable
   evidence: {fileID: 11400000, guid: e64ab2214016ff14d9693c9d24fec002, type: 2}
   journal: {fileID: 1524625261}
   presentation: {fileID: 1524625259}

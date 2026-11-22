@@ -11,7 +11,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 #endif
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class FirstWitnessTests
     {

@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class HomeCameraSurfaceInstaller
     {
@@ -168,7 +168,7 @@ namespace DeadAir.Editor
             quad.transform.SetPositionAndRotation(camera.transform.position + camera.transform.forward * 2, camera.transform.rotation);
             quad.transform.localScale = new Vector3(18, 12, 1);
             Object.DestroyImmediate(quad.GetComponent<Collider>());
-            var shader = Shader.Find("DeadAir/Home/BoundaryFade");
+            var shader = Shader.Find("89.4/Home/BoundaryFade");
             if (shader == null) throw new InvalidOperationException("Boundary shader missing.");
             var material = new Material(shader); AssetDatabase.CreateAsset(material, "Assets/_Game/Data/JournalistHome/Integration/HomeBoundaryFade.mat");
             var renderer = quad.GetComponent<MeshRenderer>(); renderer.sharedMaterial = material;

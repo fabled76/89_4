@@ -1,0 +1,5 @@
+{
+  "name": "Game894.Blockout.Editor",
+  "references": ["Game894.Runtime", "Unity.ProBuilder", "Unity.ugui"],
+  "includePlatforms": ["Editor"]
+}

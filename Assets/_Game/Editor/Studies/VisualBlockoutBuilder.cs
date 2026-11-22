@@ -6,7 +6,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.ProBuilder;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class VisualBlockoutBuilder
     {

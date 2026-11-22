@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     public sealed class EvidenceJournal : MonoBehaviour
     {

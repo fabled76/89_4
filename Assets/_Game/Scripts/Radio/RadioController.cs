@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [RequireComponent(typeof(BatteryComponent))]
     public sealed class RadioController : MonoBehaviour

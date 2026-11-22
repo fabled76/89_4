@@ -1,6 +1,0 @@
-{
-  "name": "DeadAir.EditModeTests",
-  "references": ["DeadAir.Runtime", "DeadAir.Editor", "Unity.Localization", "Unity.Localization.Editor", "Unity.TextMeshPro"],
-  "includePlatforms": ["Editor"],
-  "optionalUnityReferences": ["TestAssemblies"]
-}

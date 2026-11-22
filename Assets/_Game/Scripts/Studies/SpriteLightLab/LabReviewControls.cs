@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace DeadAir.Studies
+namespace Game894.Studies
 {
     public sealed class LabReviewControls : MonoBehaviour
     {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // A local floor patch, carried by the furniture's FootAnchor; no light or physics simulation.
     [ExecuteAlways, RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]

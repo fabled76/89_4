@@ -1,6 +1,6 @@
 # 89.4 — Design & Prototype Pack
 
-**Status:** pre-production / prototype, updated 2026-11-13. **Target:** Game Off 2026 (theme: SHIFT). **Preferred working title:** **89.4** (pronounced “eighty-nine point four”); **DEAD AIR** retained as an internal codename, not a final release title. The number currently denotes a provisional in-world radio frequency, not a canon scientific rule.
+**Status:** pre-production / prototype, updated 2026-11-13. **Target:** Game Off 2026 (theme: SHIFT). **Preferred working title:** **89.4** (pronounced “eighty-nine point four”); **DEAD AIR** is the former codename; active project naming is **89.4** (technical C# namespace `Game894`). The number currently denotes a provisional in-world radio frequency, not a canon scientific rule.
 
 This folder consolidates creative discussions into actionable documentation for a Unity/Codex prototype. It is **not** a final approved narrative or a complete specification. Sections distinguish **LOCKED**, **WORKING**, **OPTION**, and **TBD** to avoid turning suggestions into canon.
 

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f8649c27a15a23a47a74c901356b0b88, type: 3}
   m_Name: RadioAfterCase
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.EvidenceDefinition
+  m_EditorClassIdentifier: Game894.Runtime::Game894.EvidenceDefinition
   evidenceId: prologue.radio.after
   title: prologue.radio.title
   pages:

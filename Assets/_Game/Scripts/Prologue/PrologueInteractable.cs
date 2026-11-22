@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     public enum PrologueInteraction { Phone, Case, Article, Radio, Bag, Exit }
 

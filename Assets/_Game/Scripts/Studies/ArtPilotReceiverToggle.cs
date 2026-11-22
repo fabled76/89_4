@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // Study-only reversible visibility check; no possession, inventory or narrative state.
     public sealed class ArtPilotReceiverToggle : MonoBehaviour, IInteractable

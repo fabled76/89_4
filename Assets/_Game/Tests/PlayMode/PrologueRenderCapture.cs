@@ -5,7 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     // Actual URP camera renders for review. The temporary camera canvas is never saved to the scene.
     internal static class PrologueRenderCapture

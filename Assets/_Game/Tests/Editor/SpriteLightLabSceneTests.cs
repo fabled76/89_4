@@ -1,11 +1,11 @@
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class SpriteLightLabSceneTests
     {

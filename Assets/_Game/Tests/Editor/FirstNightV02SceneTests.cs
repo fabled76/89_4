@@ -1,12 +1,12 @@
 using System.Linq;
-using DeadAir.Editor;
+using Game894.Editor;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class FirstNightV02SceneTests
     {
@@ -23,7 +23,7 @@ namespace DeadAir.Tests
                 {
                     Assert.That(script, Is.Not.Null);
                     Assert.That(new[] { "MotelArrivalController", "MotelArrivalInteractable", "UnacceptedEncounter", "InvestigationStateTracker", "EvidenceJournal", "PrologueJourney" }, Does.Not.Contain(script.GetType().Name));
-                    if (script.GetType().Namespace != "DeadAir") continue;
+                    if (script.GetType().Namespace != "Game894") continue;
                     var property = new SerializedObject(script).GetIterator();
                     while (property.NextVisible(true))
                         if (property.propertyType == SerializedPropertyType.ObjectReference && property.name != "definition")

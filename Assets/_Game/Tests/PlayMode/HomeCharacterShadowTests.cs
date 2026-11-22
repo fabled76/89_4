@@ -10,7 +10,7 @@ using UnityEngine.TestTools;
 using UnityEditor.SceneManagement;
 #endif
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class HomeCharacterShadowTests
     {
@@ -30,7 +30,7 @@ namespace DeadAir.Tests
             var follower=proxy.GetComponent<HomeShadowProxyAnchor>();follower.Apply();field.Apply();
             Assert.That(proxy.volume,Is.EqualTo(HomeLightBlocker.Volume.Ellipsoid));Assert.That(proxy.floorShadowOnly,Is.True);
             Assert.That(proxy.onlySource,Is.Null);Assert.That(field.ActiveBlockerCount,Is.InRange(16,HomeLightField.MaxBlockers));Assert.That(field.OverCapacity,Is.False);
-            Assert.That(Object.FindObjectsByType<DeadAir.Studies.LabContactOval>(FindObjectsSortMode.None).Length,Is.EqualTo(1));
+            Assert.That(Object.FindObjectsByType<Game894.Studies.LabContactOval>(FindObjectsSortMode.None).Length,Is.EqualTo(1));
             Assert.That(Object.FindObjectsByType<HomeFurnitureContactShadow>(FindObjectsSortMode.None).Length,Is.EqualTo(3));
             var lights=field.sourceRoot.GetComponentsInChildren<HomeLightSource>();
             foreach(var light in lights)light.isOn=false;

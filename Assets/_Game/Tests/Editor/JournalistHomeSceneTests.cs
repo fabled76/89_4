@@ -1,12 +1,12 @@
 using System.Linq;
-using DeadAir.Editor;
-using DeadAir.Studies;
+using Game894.Editor;
+using Game894.Studies;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class JournalistHomeSceneTests
     {
@@ -38,8 +38,8 @@ namespace DeadAir.Tests
                 // The owner's outside photograph intentionally stays unlit; room and actor use the field.
                 string shader = target.sharedMaterial.shader.name;
                 if (target.name == "OutsideView_NeutralPlane_NoGeography")
-                    Assert.That(shader, Is.EqualTo("DeadAir/Studies/SpriteLightLab/SharedLightField").Or.EqualTo("Universal Render Pipeline/Unlit"), target.name);
-                else Assert.That(shader, Is.EqualTo("DeadAir/Studies/SpriteLightLab/SharedLightField"), target.name);
+                    Assert.That(shader, Is.EqualTo("89.4/Studies/SpriteLightLab/SharedLightField").Or.EqualTo("Universal Render Pipeline/Unlit"), target.name);
+                else Assert.That(shader, Is.EqualTo("89.4/Studies/SpriteLightLab/SharedLightField"), target.name);
             }
             Assert.That(roots.SelectMany(r => r.GetComponentsInChildren<LabContactOval>(true)).Count(), Is.EqualTo(1));
             var audio = roots.SelectMany(r => r.GetComponentsInChildren<PrologueAudio>(true)).Single();

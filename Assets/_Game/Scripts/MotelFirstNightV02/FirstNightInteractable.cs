@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     public enum FirstNightAction { CheckIn, GuestDoor, RetrieveReceiver, ReviewReceiver, CorridorDoor, ReturnToRoom, Man, LookAround, TestBattery }
     public enum FirstNightArea { Reception, GuestRoom, Corridor }

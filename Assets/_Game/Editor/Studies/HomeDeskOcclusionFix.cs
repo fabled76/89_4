@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class HomeDeskOcclusionFix
     {

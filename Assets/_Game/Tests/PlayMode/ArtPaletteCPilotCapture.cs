@@ -3,7 +3,7 @@ using System.IO;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     internal static class ArtPaletteCPilotCapture
     {

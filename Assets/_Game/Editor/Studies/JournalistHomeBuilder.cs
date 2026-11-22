@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Security.Cryptography;
-using DeadAir.Studies;
+using Game894.Studies;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -10,7 +10,7 @@ using UnityEngine.ProBuilder;
 using UnityEngine.Rendering;
 using Object=UnityEngine.Object;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     // Explicit initial home construction. Never regenerates on load/play and never overwrites an existing home.
     public static class JournalistHomeBuilder
@@ -128,7 +128,7 @@ namespace DeadAir.Editor.Studies
         static Transform Group(string n,Transform p=null){var t=new GameObject(n).transform;if(p!=null)t.SetParent(p,false);return t;}
         static Material SpriteMaterial()=>AssetDatabase.LoadAssetAtPath<Material>("Packages/com.unity.render-pipelines.universal/Runtime/Materials/Sprite-Unlit-Default.mat");
         static Material Mat(string n,string hex,string texture=null){var m=new Material(Shader.Find("Universal Render Pipeline/Unlit")){name=n};ColorUtility.TryParseHtmlString(hex,out var c);m.SetColor("_BaseColor",c);m.SetFloat("_Cull",0);if(texture!=null)m.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+texture));AssetDatabase.CreateAsset(m,Data+"Materials/"+n+".mat");return m;}
-        static Material OvalMaterial(){var m=new Material(Shader.Find("DeadAir/Studies/SpriteLightLab/ContactOval")){name="HomeSingleFloorOval"};m.SetFloat("_Opacity",.22f);AssetDatabase.CreateAsset(m,Data+"Materials/HomeSingleFloorOval.mat");return m;}
+        static Material OvalMaterial(){var m=new Material(Shader.Find("89.4/Studies/SpriteLightLab/ContactOval")){name="HomeSingleFloorOval"};m.SetFloat("_Opacity",.22f);AssetDatabase.CreateAsset(m,Data+"Materials/HomeSingleFloorOval.mat");return m;}
         static void Box(string n,Transform p,Vector3 c,Vector3 size,Material mat)
         {
             var pb=ShapeGenerator.GenerateCube(PivotLocation.Center,size);pb.name=n;pb.transform.SetParent(p);pb.transform.position=c;var uv=pb.textures.ToArray();

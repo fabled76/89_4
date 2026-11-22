@@ -45,7 +45,7 @@ No combat, no open town, no multiple story arcs, no complex inventory crafting, 
 - Radio's physical presence: show the receiver on the protagonist or as an accessible UI panel; local power ON/OFF changes visibility of the witness. The town-wide influence remains background fiction in this slice.
 - One optional **recoverable cognitive setback**: a nonessential fresh observation becomes `Obscured` after an ill-advised contact, then can be reconstructed from the ledger. Keep this out of the initial critical path if it expands scope.
 - A powered stationary lobby radio is a **stretch** demonstration of a safe area, not required for first test.
-- Use title **89.4** in UI placeholders while assets/repository names may still say DeadAir.
+- Use title **89.4** in UI placeholders and Game894 for technical identifiers; the former codename is historical.
 
 ## Revised acceptance tests
 1. On-signal is safer; off-signal has unique useful evidence; player understands tradeoff.

@@ -5,7 +5,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class HomeFurnitureShadowInstaller
     {
@@ -18,7 +18,7 @@ namespace DeadAir.Editor.Studies
             foreach (string name in names)
                 if (GameObject.Find("Furniture/" + name + "_FootAnchor/ContactShadow_Procedural") != null)
                     throw new InvalidOperationException("Saved furniture shadows already exist; preserve Inspector edits.");
-            var shader = Shader.Find("DeadAir/Studies/SpriteLightLab/ContactOval");
+            var shader = Shader.Find("89.4/Studies/SpriteLightLab/ContactOval");
             if (shader == null) throw new InvalidOperationException("Existing contact-oval shader required.");
             Directory.CreateDirectory(data); AssetDatabase.Refresh();
             var source = GameObject.Find("SingleSoftFloorOval_ReusedMethod").GetComponent<MeshFilter>().sharedMesh;

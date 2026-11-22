@@ -165,7 +165,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 1.45
 --- !u!61 &17536089
 BoxCollider2D:
@@ -833,7 +833,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4337bcf6eb61e8049be04a340dd2c151, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightSource
   isOn: 1
   color: {r: 0.22, g: 0.9, b: 1, a: 1}
   intensity: 1.35
@@ -921,7 +921,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7bb259ec4b30c4c88a15f42de923bb, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabReviewControls
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabReviewControls
   field: {fileID: 763678352}
   actor: {fileID: 17536090}
   resetPosition: {x: 0.35, y: 0.92}
@@ -936,7 +936,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 30477722d2dee354fbbd43d8226e911d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightField
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightField
   warm: {fileID: 1004656571}
   neon: {fileID: 624386195}
   ambient: 0.32
@@ -1496,7 +1496,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4337bcf6eb61e8049be04a340dd2c151, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightSource
   isOn: 1
   color: {r: 1, g: 0.83, b: 0.63, a: 1}
   intensity: 1.65
@@ -1822,7 +1822,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cfe8232e792c56e4cb178cecbd14f292, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabContactOval
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabContactOval
   actor: {fileID: 17536087}
   radius: 0.22
   depthAspect: 0.55

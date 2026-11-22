@@ -2,7 +2,7 @@ using System.Collections;
 using System.IO;
 using System.Text;
 using System.Globalization;
-using DeadAir.Studies;
+using Game894.Studies;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -14,7 +14,7 @@ using UnityEngine.TestTools;
 using UnityEditor.SceneManagement;
 #endif
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class SpriteLightLabTests
     {

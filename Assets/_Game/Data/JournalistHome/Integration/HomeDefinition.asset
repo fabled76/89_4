@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 11b11d943ec0d2a468837e166e2099f0, type: 3}
   m_Name: HomeDefinition
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueDefinition
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueDefinition
   call: {fileID: 11400000, guid: 89dd5377e20ca6246a2e4184b29d9abe, type: 2}
   caseSummary: {fileID: 11400000, guid: 06d730aaf918950479fbcac76c144581, type: 2}
   article: {fileID: 11400000, guid: 1bebd145617d4064a85f736c2b07756f, type: 2}

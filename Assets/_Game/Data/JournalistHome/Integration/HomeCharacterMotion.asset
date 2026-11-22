@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 288c1b5b36d613846b4b3ad1acff8c8f, type: 3}
   m_Name: HomeCharacterMotion
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeCharacterMotion
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeCharacterMotion
   pinnedDelivery: CHARACTER_HOME_R09_V1
   allowMirroredLeft: 1
   idle:

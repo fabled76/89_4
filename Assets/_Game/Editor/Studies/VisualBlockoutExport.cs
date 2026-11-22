@@ -13,7 +13,7 @@ using UnityEngine.Rendering;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class VisualBlockoutExport
     {

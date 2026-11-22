@@ -1,7 +1,7 @@
 using NUnit.Framework;
 using UnityEngine;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class RadioBatteryTests
     {

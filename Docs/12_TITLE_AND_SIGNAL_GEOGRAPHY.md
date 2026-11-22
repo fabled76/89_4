@@ -3,7 +3,7 @@
 ## Title
 **Preferred working title: 89.4**. Communicates an exact frequency on a vintage radio dial and creates an immediate question: what happens on this frequency? It can be used as logo, title-screen display and recurring motif. **Not yet legally/marketplace checked** for uniqueness, nor locked to a technically valid broadcast range in every locale. Leave frequency configurable for gameplay and localization.
 
-**DEAD AIR** remains an internal codename for older assets and docs during prototyping; rename the Unity repo / directories only when it doesn't disrupt work. The fictional town has **no confirmed name**. Location-based naming remains an option if the setting develops a stronger identity.
+**DEAD AIR** is the former codename. Active project naming now uses **89.4**, with `Game894` for C# namespaces and assembly identifiers; title history is preserved. The fictional town has **no confirmed name**. Location-based naming remains an option if the setting develops a stronger identity.
 
 ## Core spatial design hypothesis (WORKING)
 A **station/transmitter** influences the town's stable world-state, while the **portable radio** stabilizes the protagonist's immediate perception, memory coherence and sometimes local manifestations. Two overlapping layers:

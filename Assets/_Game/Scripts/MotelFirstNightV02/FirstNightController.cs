@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     // Versioned first-night facts, independent of the earlier disappearance/investigation trials.
     public sealed class FirstNightController : MonoBehaviour

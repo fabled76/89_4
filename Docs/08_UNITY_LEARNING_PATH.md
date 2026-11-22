@@ -1,4 +1,4 @@
-# Unity Learning Path — Learn by Building 89.4 (DEAD AIR codename)
+# Unity Learning Path — Learn by Building 89.4
 
 ## Strategy
 Do not learn the entire Unity engine before coding. Build a tiny vertical slice while learning each editor concept deliberately. AI/Codex can implement repetitive scripts, but you should understand scenes, prefabs, components, inspector bindings and debugging.

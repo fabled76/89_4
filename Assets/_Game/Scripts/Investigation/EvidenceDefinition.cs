@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [CreateAssetMenu(menuName = "89.4/Evidence")]
     public sealed class EvidenceDefinition : ScriptableObject

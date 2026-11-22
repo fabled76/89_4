@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir.Studies
+namespace Game894.Studies
 {
     // Authored light-field parameters, deliberately not a native URP/3D Light.
     public sealed class LabLightSource : MonoBehaviour

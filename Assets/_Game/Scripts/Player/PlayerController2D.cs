@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace DeadAir
+namespace Game894
 {
     [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
     public sealed class PlayerController2D : MonoBehaviour

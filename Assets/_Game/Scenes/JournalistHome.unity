@@ -163,7 +163,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 2008933035}
   interaction: 5
   promptKey: prologue.prompt.exit
@@ -556,7 +556,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -607,7 +607,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6c7d02d28d737954a99c14c0f16c05c0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightControls
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightControls
   field: {fileID: 40574383}
   primary: {fileID: 1733193772}
   secondary: {fileID: 889513352}
@@ -623,7 +623,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 30477722d2dee354fbbd43d8226e911d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightField
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightField
   warm: {fileID: 907471783}
   neon: {fileID: 1895778629}
   ambient: 0.58
@@ -1092,7 +1092,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -1530,7 +1530,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -1657,7 +1657,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cfe8232e792c56e4cb178cecbd14f292, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabContactOval
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabContactOval
   actor: {fileID: 236254570}
   radius: 0.2
   depthAspect: 0.55
@@ -1857,7 +1857,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 89e423c561b49ac49baf33ee9460db81, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeFurnitureContactShadow
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeFurnitureContactShadow
   radius: 1
   depthRadius: 0.48
   opacity: 0.38
@@ -1964,7 +1964,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 89e423c561b49ac49baf33ee9460db81, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeFurnitureContactShadow
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeFurnitureContactShadow
   radius: 1.14
   depthRadius: 0.55
   opacity: 0.36
@@ -2161,7 +2161,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -2208,7 +2208,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1614361015}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -2674,7 +2674,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -2858,7 +2858,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1452780175}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -3344,7 +3344,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -3452,7 +3452,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7cae93f86fb4e7f4c932c72a1610c353, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeCameraFollow
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeCameraFollow
   target: {fileID: 2004217147}
   roomHorizontalLimits: {x: -3.68, y: 3.68}
   deadZoneHalfWidth: 0.7
@@ -3832,7 +3832,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -4179,7 +4179,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -4526,7 +4526,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -5018,7 +5018,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -5526,7 +5526,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -6396,7 +6396,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -6912,7 +6912,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -7604,7 +7604,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -7760,7 +7760,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e651c05e6b4547d448311a98212e69c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightSource
   shape: 0
   isOn: 1
   color: {r: 1, g: 0.58, b: 0.65, a: 1}
@@ -7830,7 +7830,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d700c30cda49d6b489c9e7485fe41de1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeShadowProxyAnchor
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeShadowProxyAnchor
   anchor: {fileID: 733359075}
 --- !u!114 &813224251
 MonoBehaviour:
@@ -7843,7 +7843,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   volume: 0
   geometry: {fileID: 0}
   localCentre: {x: 0, y: 0.82, z: 0}
@@ -7899,7 +7899,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8836df00ad30b3e428445f443ee6e24f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeBoundaryFade
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeBoundaryFade
   view: {fileID: 416522836}
   roomBounds:
     m_Center: {x: 0, y: 1.38, z: 0.025}
@@ -8144,7 +8144,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -8191,7 +8191,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1892207079}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -8240,7 +8240,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1239504231}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -8589,7 +8589,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -8906,7 +8906,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fd40257fd67d9b842961ab492528d4ab, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightField
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightField
   ambientColor: {r: 1, g: 1, b: 1, a: 1}
   ambient: 0.22
   sourceRoot: {fileID: 1247966743}
@@ -8991,7 +8991,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e651c05e6b4547d448311a98212e69c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightSource
   shape: 2
   isOn: 1
   color: {r: 0.72, g: 0.83, b: 1, a: 1}
@@ -9032,7 +9032,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbb7f430880a2a642bf342c9bf20aeef, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioInput
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioInput
 --- !u!114 &896287818
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9044,7 +9044,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b75a6fc2ec28b5f4eb6b9c4b8e32da83, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.BatteryComponent
+  m_EditorClassIdentifier: Game894.Runtime::Game894.BatteryComponent
   capacity: 100
   startingFraction: 1
 --- !u!4 &896287819
@@ -9073,7 +9073,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a038d1157bf9574ab4e5d4851cd421d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioController
   startPoweredOn: 0
   drainPerSecond: 0
 --- !u!1 &898378312
@@ -9119,7 +9119,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 378052505}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -9228,7 +9228,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -9275,7 +9275,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4337bcf6eb61e8049be04a340dd2c151, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightSource
   isOn: 1
   color: {r: 1, g: 0.88, b: 0.74, a: 1}
   intensity: 1.1
@@ -9779,7 +9779,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -10560,7 +10560,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -10607,7 +10607,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 2075341126}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -10656,7 +10656,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 11864416}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -11022,7 +11022,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -11329,7 +11329,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 549053839}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -11498,7 +11498,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -11605,7 +11605,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -12062,7 +12062,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -12409,7 +12409,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -12756,7 +12756,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -12863,7 +12863,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -13002,7 +13002,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 2008933035}
   interaction: 3
   promptKey: prologue.prompt.radio
@@ -13156,7 +13156,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -13704,7 +13704,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -13800,7 +13800,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 2008933035}
   interaction: 1
   promptKey: prologue.prompt.case
@@ -13893,7 +13893,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 55417061}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -13927,7 +13927,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a9c1a526168c8d048a373f48dfd967d6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeMilestoneEndpoint
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeMilestoneEndpoint
   panel: {fileID: 926858427}
   heading: {fileID: 1897820608}
   body: {fileID: 624748109}
@@ -13994,7 +13994,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 2008933035}
   interaction: 0
   promptKey: prologue.prompt.phone
@@ -14177,7 +14177,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 469233459}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -14226,7 +14226,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e651c05e6b4547d448311a98212e69c4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightSource
   shape: 1
   isOn: 1
   color: {r: 1, g: 0.88, b: 0.74, a: 1}
@@ -14280,7 +14280,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1444525734}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -14598,7 +14598,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -14977,7 +14977,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -15355,7 +15355,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1811928563}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -15464,7 +15464,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -15648,7 +15648,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1971872722}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -15997,7 +15997,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -16044,7 +16044,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4337bcf6eb61e8049be04a340dd2c151, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.Studies.LabLightSource
+  m_EditorClassIdentifier: Game894.Runtime::Game894.Studies.LabLightSource
   isOn: 1
   color: {r: 0.88, g: 0.93, b: 1, a: 1}
   intensity: 0.4
@@ -16290,7 +16290,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -16637,7 +16637,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -16686,7 +16686,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 89e423c561b49ac49baf33ee9460db81, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeFurnitureContactShadow
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeFurnitureContactShadow
   radius: 0.48
   depthRadius: 0.34
   opacity: 0.3
@@ -16797,7 +16797,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 85435246ac05da740bdb82570c2498ce, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeCharacterController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeCharacterController
   motion: {fileID: 11400000, guid: 264dea30b25b1d14290cb9153ed802c7, type: 2}
   visual: {fileID: 257850598}
   walkAnimationSpeed: 0.5
@@ -16885,7 +16885,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5701bbbd27acf954a8c1e15f15560c36, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InteractionController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InteractionController
   radius: 0.55
   interactionLayers:
     serializedVersion: 2
@@ -16901,7 +16901,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 2
 --- !u!1 &2008933034
 GameObject:
@@ -16934,7 +16934,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 33ff11f2b1a307940bfc69e6240e7cca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueController
   definition: {fileID: 11400000, guid: 5b0ace604aae49a4b974de00ad4a1ca4, type: 2}
   reader: {fileID: 2008933036}
   radio: {fileID: 896287820}
@@ -16961,7 +16961,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: da09c50919e3ab242826ff11e40601c8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueReadingPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueReadingPanel
   definition: {fileID: 11400000, guid: 5b0ace604aae49a4b974de00ad4a1ca4, type: 2}
   movement: {fileID: 2004217152}
   interactor: {fileID: 2004217151}
@@ -16980,7 +16980,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2403e5e1b644dd4c8a494d57a74ac6f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.LanguageSettingsPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.LanguageSettingsPanel
   panel: {fileID: 2102577050}
   headingText: {fileID: 1058953397}
   optionsText: {fileID: 672350506}
@@ -16996,7 +16996,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1eca79047e5536e409403474f72cb106, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueAudio
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueAudio
   controller: {fileID: 2008933035}
   definition: {fileID: 11400000, guid: 5b0ace604aae49a4b974de00ad4a1ca4, type: 2}
   radio: {fileID: 896287820}
@@ -17076,7 +17076,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   geometry: {fileID: 1113783725}
   localCentre: {x: 0, y: 0, z: 0}
   localSize: {x: 1, y: 1, z: 1}
@@ -17126,7 +17126,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d700c30cda49d6b489c9e7485fe41de1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeShadowProxyAnchor
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeShadowProxyAnchor
   anchor: {fileID: 236254570}
 --- !u!114 &2035848653
 MonoBehaviour:
@@ -17139,7 +17139,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a77c05407629e754db8a7a9f4135dfb0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightBlocker
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightBlocker
   volume: 1
   geometry: {fileID: 0}
   localCentre: {x: 0, y: 0.85, z: 0}
@@ -17227,7 +17227,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 2008933035}
   interaction: 4
   promptKey: prologue.prompt.bag
@@ -17620,7 +17620,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 0
@@ -18352,7 +18352,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77e443487d8d2db4698a70dd351d370b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.HomeLightReceiver
+  m_EditorClassIdentifier: Game894.Runtime::Game894.HomeLightReceiver
   receivesLight: 1
   receivesShadows: 1
   floorReceiver: 1

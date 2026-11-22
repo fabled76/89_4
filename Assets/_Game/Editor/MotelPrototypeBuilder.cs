@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class MotelPrototypeBuilder
     {
@@ -24,7 +24,7 @@ namespace DeadAir.Editor
             if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) Build();
         }
 
-        // May also be invoked with -executeMethod DeadAir.Editor.MotelPrototypeBuilder.Build.
+        // May also be invoked with -executeMethod Game894.Editor.MotelPrototypeBuilder.Build.
         public static void Build()
         {
             if (File.Exists(ScenePath)) throw new IOException("Refusing to overwrite " + ScenePath);

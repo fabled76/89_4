@@ -8,7 +8,7 @@ using UnityEngine;
 using UnityEngine.Localization.Tables;
 using UnityEngine.SceneManagement;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class HomePrologueRadioSetup
     {

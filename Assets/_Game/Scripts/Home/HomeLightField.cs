@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [ExecuteAlways, DefaultExecutionOrder(100)]
     public sealed class HomeLightField : MonoBehaviour

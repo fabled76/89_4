@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // Preprojected images follow only X; physics settling must not shift their camera registration.
     public sealed class ArtPilotHorizontalVisuals : MonoBehaviour

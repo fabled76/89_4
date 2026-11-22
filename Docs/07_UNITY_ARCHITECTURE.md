@@ -35,7 +35,7 @@ Favor loose coupling / events over every MonoBehaviour searching for unrelated s
 
 ## Suggested folders
 ```
-Assets/_DeadAir/
+Assets/_Game/
   Scenes/
   Scripts/Core/
   Scripts/Player/

@@ -1,7 +1,7 @@
 # Codex — Incremental Prompts and Workflow
 
 ## Master instruction (paste at start)
-"We are prototyping 89.4 (repo codename DEAD AIR) in Unity 6.3 LTS, Universal 2D URP, C#. Read all `DEAD_AIR_docs/*.md` before proposing code. Respect LOCKED vs OPTION/TBD labels. Do not invent final plot, a psychiatric diagnosis, multiple timelines, or production art. Build the smallest playable slice. Explain any required Unity Inspector/prefab setup step-by-step. Keep C# components small, testable, and decoupled. Do not silently modify ProjectSettings or install packages. Before each change, list files to touch and acceptance criteria."
+"We are prototyping 89.4 in Unity 6.3 LTS, Universal 2D URP, C#. Read all `Docs/*.md` before proposing code. Respect LOCKED vs OPTION/TBD labels. Do not invent final plot, a psychiatric diagnosis, multiple timelines, or production art. Build the smallest playable slice. Explain any required Unity Inspector/prefab setup step-by-step. Keep C# components small, testable, and decoupled. Do not silently modify ProjectSettings or install packages. Before each change, list files to touch and acceptance criteria."
 
 ## Task 1 — Baseline
 "Implement a minimal side-view 2D character controller and E-to-interact using Unity Input System if already configured, otherwise document input choice. Provide clear instructions to bind references in Unity Editor. Deliver: player walks, reaches a placeholder object, presses E and receives a debug message."

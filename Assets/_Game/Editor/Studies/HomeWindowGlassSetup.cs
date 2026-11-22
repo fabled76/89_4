@@ -4,7 +4,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class HomeWindowGlassSetup
     {
@@ -22,7 +22,7 @@ namespace DeadAir.Editor.Studies
             if(frame==null)throw new InvalidOperationException("Existing V02 window frame is required.");
             var existing=frame.transform.Find("WindowGlass");
             if(existing!=null){Selection.activeGameObject=existing.gameObject;return;}
-            var shader=Shader.Find("DeadAir/Home/WindowGlass");
+            var shader=Shader.Find("89.4/Home/WindowGlass");
             if(shader==null || !shader.isSupported)throw new InvalidOperationException("WindowGlass shader is not ready.");
             if(!AssetDatabase.IsValidFolder(Data))AssetDatabase.CreateFolder("Assets/_Game/Data/JournalistHome","WindowGlass");
             var material=AssetDatabase.LoadAssetAtPath<Material>(Data+"/WindowGlass.mat");

@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     // Same reading controls/lock behavior as InvestigationUI, without motel journal/quest dependencies.
     public sealed class PrologueReadingPanel : MonoBehaviour

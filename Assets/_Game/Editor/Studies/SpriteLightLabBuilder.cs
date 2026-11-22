@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -9,14 +9,14 @@ using UnityEngine.ProBuilder;
 using UnityEngine.Rendering;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class SpriteLightLabBuilder
     {
         public const string ScenePath = "Assets/_Game/Scenes/Studies/SpriteLightLab.unity";
         public const string Data = "Assets/_Game/Data/Studies/SpriteLightLab/";
         public const string Art = "Assets/_Game/Art/Studies/SpriteLightLab/";
-        private const string FieldShader = "DeadAir/Studies/SpriteLightLab/SharedLightField";
+        private const string FieldShader = "89.4/Studies/SpriteLightLab/SharedLightField";
 
         [MenuItem("89.4/Studies/Sprite Light Lab/Open Saved Lab")]
         public static void Open()
@@ -95,7 +95,7 @@ namespace DeadAir.Editor.Studies
             mesh.vertices = new[] {new Vector3(-1,0,-1),new Vector3(-1,0,1),new Vector3(1,0,1),new Vector3(1,0,-1)};
             mesh.uv = new[] {Vector2.zero,Vector2.up,Vector2.one,Vector2.right}; mesh.triangles = new[] {0,1,2,0,2,3}; mesh.RecalculateNormals();
             AssetDatabase.CreateAsset(mesh,Data+"Meshes/ContactFloorQuad.asset");shadowObject.GetComponent<MeshFilter>().sharedMesh=mesh;
-            var shadowMaterial = new Material(Shader.Find("DeadAir/Studies/SpriteLightLab/ContactOval"));
+            var shadowMaterial = new Material(Shader.Find("89.4/Studies/SpriteLightLab/ContactOval"));
             AssetDatabase.CreateAsset(shadowMaterial,Data+"Materials/SoftContact.mat");shadowObject.GetComponent<MeshRenderer>().sharedMaterial=shadowMaterial;
             shadowObject.GetComponent<MeshRenderer>().shadowCastingMode=ShadowCastingMode.Off;
             shadowObject.GetComponent<MeshRenderer>().sortingOrder=-20;

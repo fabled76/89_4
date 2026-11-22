@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     // One short-lived handoff object, not a persistent game manager or save service.
     public sealed class PrologueJourney : MonoBehaviour

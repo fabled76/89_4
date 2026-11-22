@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [ExecuteAlways]
     public sealed class HomeLightSource : MonoBehaviour

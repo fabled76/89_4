@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     public sealed class HomeLightReceiver : MonoBehaviour
     {

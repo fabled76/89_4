@@ -1,0 +1,5 @@
+{
+  "name": "Game894.Editor",
+  "references": ["Game894.Runtime", "Unity.ugui", "Unity.Localization", "Unity.Localization.Editor", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"]
+}

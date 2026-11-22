@@ -1,6 +1,6 @@
 using UnityEngine.InputSystem;
 
-namespace DeadAir
+namespace Game894
 {
     internal static class ReadingNavigation
     {

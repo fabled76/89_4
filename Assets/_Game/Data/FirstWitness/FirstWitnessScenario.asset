@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f1b0c403f73676e4b85310b213f1014c, type: 3}
   m_Name: FirstWitnessScenario
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstWitnessDefinition
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstWitnessDefinition
   encounterTitle: witness.encounterTitle
   emptyJournalMessage: witness.emptyJournalMessage
   ledger: {fileID: 11400000, guid: da07e04fc95beb64e9c6c29894033782, type: 2}

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [ExecuteAlways, DefaultExecutionOrder(50)]
     public sealed class HomeShadowProxyAnchor : MonoBehaviour

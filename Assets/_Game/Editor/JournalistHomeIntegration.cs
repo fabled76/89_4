@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using TMPro;
 using UnityEditor;
 using UnityEditor.Localization;
@@ -12,7 +12,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     // Explicit one-time integration. Opening or playing the saved scene never regenerates it.
     public static class JournalistHomeIntegration
@@ -175,7 +175,7 @@ namespace DeadAir.Editor
             fill.color = new Color(.88f, .93f, 1); fill.intensity = .4f; fill.range = 4.5f; fill.directionality = .4f;
             var field = root.gameObject.AddComponent<LabLightField>(); field.warm = warm; field.neon = fill; field.ambient = .58f;
             Ref(root.gameObject.AddComponent<HomeLightControls>(), "field", field);
-            var shader = Shader.Find("DeadAir/Studies/SpriteLightLab/SharedLightField");
+            var shader = Shader.Find("89.4/Studies/SpriteLightLab/SharedLightField");
             if (shader == null) throw new InvalidOperationException("Existing shared light shader missing.");
             var sprites = new Material(shader); sprites.SetFloat("_IsSprite", 1); sprites.SetFloat("_ZWrite", 0); sprites.SetFloat("_ZTest", 8); sprites.renderQueue = 3000;
             AssetDatabase.CreateAsset(sprites, Data + "HomeSprites.mat");

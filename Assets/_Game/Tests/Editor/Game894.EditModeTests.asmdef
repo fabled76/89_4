@@ -1,0 +1,6 @@
+{
+  "name": "Game894.EditModeTests",
+  "references": ["Game894.Runtime", "Game894.Editor", "Unity.Localization", "Unity.Localization.Editor", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

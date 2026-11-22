@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     // Small content asset: the pinned delivery fills explicit clips, never filename inference.
     [CreateAssetMenu(menuName = "89.4/Home Character Motion")]

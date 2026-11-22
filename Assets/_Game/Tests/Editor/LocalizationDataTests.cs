@@ -3,9 +3,9 @@ using UnityEditor;
 using UnityEditor.Localization;
 using UnityEngine.Localization.Tables;
 using TMPro;
-using DeadAir.Editor;
+using Game894.Editor;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class LocalizationDataTests
     {

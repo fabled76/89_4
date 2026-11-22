@@ -1,6 +1,6 @@
 using UnityEngine.Localization.Settings;
 
-namespace DeadAir
+namespace Game894
 {
     // Thin access to Unity's preloaded String Table; no separate localization store or manager.
     public static class PrototypeText

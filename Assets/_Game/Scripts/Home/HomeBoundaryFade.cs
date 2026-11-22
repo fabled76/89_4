@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [ExecuteAlways, RequireComponent(typeof(MeshRenderer))]
     public sealed class HomeBoundaryFade : MonoBehaviour

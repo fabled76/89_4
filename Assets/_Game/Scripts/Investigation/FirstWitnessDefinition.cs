@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace DeadAir
+namespace Game894
 {
     [CreateAssetMenu(menuName = "89.4/First Witness Scenario")]
     public sealed class FirstWitnessDefinition : ScriptableObject

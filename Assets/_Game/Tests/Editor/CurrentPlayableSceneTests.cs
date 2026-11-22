@@ -1,11 +1,11 @@
 using System.Linq;
-using DeadAir.Editor;
+using Game894.Editor;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class CurrentPlayableSceneTests
     {

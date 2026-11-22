@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace DeadAir
+namespace Game894
 {
     [RequireComponent(typeof(RadioController))]
     public sealed class RadioInput : MonoBehaviour

@@ -1,5 +1,5 @@
 using System.Collections;
-using DeadAir.Studies;
+using Game894.Studies;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -12,7 +12,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 #endif
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class JournalistHomeTests
     {

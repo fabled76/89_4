@@ -979,7 +979,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 5
   promptKey: first_night.prompt.return
@@ -2762,7 +2762,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 3
   promptKey: first_night.prompt.review
@@ -2862,7 +2862,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5701bbbd27acf954a8c1e15f15560c36, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InteractionController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InteractionController
   radius: 0.8
   interactionLayers:
     serializedVersion: 2
@@ -2905,7 +2905,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 4
 --- !u!61 &779518027
 BoxCollider2D:
@@ -3023,7 +3023,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d71f47c4dae0abf4887524b23c807d08, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.CurrentActorVisuals
+  m_EditorClassIdentifier: Game894.Runtime::Game894.CurrentActorVisuals
   body: {fileID: 779518025}
   facingRoot: {fileID: 1918619727}
   firstNight: {fileID: 1117888289}
@@ -3956,7 +3956,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: da09c50919e3ab242826ff11e40601c8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueReadingPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueReadingPanel
   definition: {fileID: 0}
   movement: {fileID: 779518026}
   interactor: {fileID: 779518024}
@@ -3975,7 +3975,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2403e5e1b644dd4c8a494d57a74ac6f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.LanguageSettingsPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.LanguageSettingsPanel
   panel: {fileID: 1318424146}
   headingText: {fileID: 542600970}
   optionsText: {fileID: 1564513176}
@@ -4014,7 +4014,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a70fa1957a46b2f45857d6782b21312f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightController
   reader: {fileID: 1117888286}
   player: {fileID: 779518025}
   interactor: {fileID: 779518024}
@@ -4058,7 +4058,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3fcb8f0c832521c44ad37ea350bb587e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightAudio
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightAudio
   controller: {fileID: 1117888289}
   reader: {fileID: 1117888286}
   radio: {fileID: 1234107510}
@@ -4231,7 +4231,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 6
   promptKey: first_night.prompt.man
@@ -4385,7 +4385,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 8
   promptKey: first_night.prompt.battery
@@ -4548,7 +4548,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b75a6fc2ec28b5f4eb6b9c4b8e32da83, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.BatteryComponent
+  m_EditorClassIdentifier: Game894.Runtime::Game894.BatteryComponent
   capacity: 100
   startingFraction: 1
 --- !u!114 &1234107508
@@ -4562,7 +4562,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbb7f430880a2a642bf342c9bf20aeef, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioInput
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioInput
 --- !u!4 &1234107509
 Transform:
   m_ObjectHideFlags: 0
@@ -4589,7 +4589,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a038d1157bf9574ab4e5d4851cd421d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioController
   startPoweredOn: 0
   drainPerSecond: 0
 --- !u!1 &1292582402
@@ -4871,7 +4871,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 8
   promptKey: first_night.prompt.battery
@@ -5103,7 +5103,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 7
   promptKey: first_night.prompt.look
@@ -5964,7 +5964,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 2
   promptKey: first_night.prompt.retrieve
@@ -6338,7 +6338,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 8
   promptKey: first_night.prompt.battery
@@ -7729,7 +7729,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 0
   promptKey: first_night.prompt.checkin
@@ -7883,7 +7883,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 1
   promptKey: first_night.prompt.guestdoor
@@ -8267,7 +8267,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d268770386220ea439696237a8dbdd5a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.FirstNightInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.FirstNightInteractable
   controller: {fileID: 1117888289}
   action: 4
   promptKey: first_night.prompt.corridordoor

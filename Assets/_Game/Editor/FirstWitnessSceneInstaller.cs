@@ -8,7 +8,7 @@ using UnityEngine.UI;
 using TMPro;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor
+namespace Game894.Editor
 {
     public static class FirstWitnessSceneInstaller
     {

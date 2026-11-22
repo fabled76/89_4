@@ -148,7 +148,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9be23267a2ca8842830054ad59e4b4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InspectInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InspectInteractable
   prompt: prompt.marker
   message: Study receiver interaction reached.
 --- !u!61 &97980097
@@ -2537,7 +2537,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9be23267a2ca8842830054ad59e4b4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InspectInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InspectInteractable
   prompt: prompt.marker
   message: Study door transition proxy; no literal 3D handle reach is claimed.
 --- !u!61 &616469753
@@ -19380,7 +19380,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9be23267a2ca8842830054ad59e4b4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InspectInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InspectInteractable
   prompt: prompt.marker
   message: Study bag interaction reached.
 --- !u!61 &1678281146
@@ -22152,7 +22152,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5701bbbd27acf954a8c1e15f15560c36, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InteractionController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InteractionController
   radius: 1.8
   interactionLayers:
     serializedVersion: 2
@@ -22168,7 +22168,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 4
 --- !u!61 &1924584080
 BoxCollider2D:

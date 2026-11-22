@@ -12,7 +12,7 @@ using UnityEditor.SceneManagement;
 #endif
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class HomeForegroundTests
     {
@@ -88,7 +88,7 @@ namespace DeadAir.Tests
             float footHeight = Vector3.Dot(new Vector3(0, 0, -.2f), camera.transform.up);
             Assert.That(footHeight - rect.z, Is.GreaterThan(widths.z + .05f), "Floor feather must end before the contact/feet band.");
             Assert.That(rect.y - 3.3f, Is.GreaterThan(widths.x), "Side feather stays outside the walking silhouette margin.");
-            Assert.That(Object.FindObjectsByType<DeadAir.Studies.LabContactOval>(FindObjectsSortMode.None).Length, Is.EqualTo(1));
+            Assert.That(Object.FindObjectsByType<Game894.Studies.LabContactOval>(FindObjectsSortMode.None).Length, Is.EqualTo(1));
             foreach (var canvas in Object.FindObjectsByType<Canvas>(FindObjectsSortMode.None)) Assert.That(canvas.renderMode, Is.EqualTo(RenderMode.ScreenSpaceOverlay));
             var actor = Object.FindFirstObjectByType<HomeCharacterController>(); actor.enabled = false;
             var body = actor.GetComponent<Rigidbody2D>(); var follow = camera.GetComponent<HomeCameraFollow>();
@@ -119,7 +119,7 @@ namespace DeadAir.Tests
             Assert.That(foreground.bounds.min.x, Is.GreaterThanOrEqualTo(3.429f));
             Assert.That(foreground.bounds.min.x, Is.GreaterThan(3.08f + .33f), "Even the widest active R10 pose stays clear.");
             Assert.That(foreground.GetComponentsInChildren<Collider2D>().Length, Is.Zero);
-            var field = Object.FindFirstObjectByType<DeadAir.Studies.LabLightField>();
+            var field = Object.FindFirstObjectByType<Game894.Studies.LabLightField>();
             Assert.That(field.targets.Any(r => r != null && r.transform.IsChildOf(root.transform)), Is.False);
             var actor = Object.FindFirstObjectByType<HomeCharacterController>(); actor.enabled = false;
             Assert.That(foreground.sortingOrder, Is.GreaterThan(actor.GetComponentInChildren<SpriteRenderer>().sortingOrder));

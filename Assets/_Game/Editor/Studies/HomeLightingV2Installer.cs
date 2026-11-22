@@ -2,13 +2,13 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     public static class HomeLightingV2Installer
     {
@@ -18,11 +18,11 @@ namespace DeadAir.Editor.Studies
         {
             var scene = EditorSceneManager.OpenScene(Scene);
             if (Object.FindFirstObjectByType<HomeLightField>() != null) throw new InvalidOperationException("V2 already installed. Preserve current Inspector edits.");
-            var shader = Shader.Find("DeadAir/Home/LightingV2");
+            var shader = Shader.Find("89.4/Home/LightingV2");
             if (shader == null) throw new InvalidOperationException("Home LightingV2 shader missing.");
             Directory.CreateDirectory(Data); AssetDatabase.Refresh();
             var legacy = Object.FindObjectsByType<LabLightField>(FindObjectsSortMode.None);
-            var targets = legacy.SelectMany(f => f.targets).Where(r => r != null && r.sharedMaterial.shader.name == "DeadAir/Studies/SpriteLightLab/SharedLightField").Distinct().ToArray();
+            var targets = legacy.SelectMany(f => f.targets).Where(r => r != null && r.sharedMaterial.shader.name == "89.4/Studies/SpriteLightLab/SharedLightField").Distinct().ToArray();
             var root = new GameObject("HomeLightingV2"); root.transform.SetParent(GameObject.Find("Lighting").transform, false);
             var sources = new GameObject("Sources").transform; sources.SetParent(root.transform, false);
             var blockers = new GameObject("Blockers").transform; blockers.SetParent(root.transform, false);

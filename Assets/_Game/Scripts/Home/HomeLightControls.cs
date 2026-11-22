@@ -1,8 +1,8 @@
-using DeadAir.Studies;
+using Game894.Studies;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace DeadAir
+namespace Game894
 {
     // Local review switches; independent of the story's portable radio and F1 language panel.
     public sealed class HomeLightControls : MonoBehaviour

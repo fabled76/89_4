@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace DeadAir
+namespace Game894
 {
     public sealed class InteractionController : MonoBehaviour
     {

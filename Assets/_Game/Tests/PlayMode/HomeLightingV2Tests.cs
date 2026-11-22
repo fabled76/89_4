@@ -13,7 +13,7 @@ using UnityEditor.SceneManagement;
 #endif
 using Object = UnityEngine.Object;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class HomeLightingV2Tests
     {
@@ -38,7 +38,7 @@ namespace DeadAir.Tests
             yield return Load();
             var field = Object.FindFirstObjectByType<HomeLightField>(); Assert.That(field, Is.Not.Null);
             var lights = field.sourceRoot.GetComponentsInChildren<HomeLightSource>(); Assert.That(lights.Length,Is.EqualTo(3));
-            Assert.That(Object.FindObjectsByType<DeadAir.Studies.LabLightField>(FindObjectsSortMode.None).All(f => !f.enabled),Is.True);
+            Assert.That(Object.FindObjectsByType<Game894.Studies.LabLightField>(FindObjectsSortMode.None).All(f => !f.enabled),Is.True);
             Assert.That(Object.FindObjectsByType<HomeFurnitureContactShadow>(FindObjectsSortMode.None).Length,Is.EqualTo(3));
             field.Apply(); Assert.That(field.OverCapacity,Is.False);
             yield return CurrentRouteCapture.Save("lighting-v2-default",960);

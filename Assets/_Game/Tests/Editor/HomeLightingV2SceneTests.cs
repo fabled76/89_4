@@ -1,10 +1,10 @@
 using System.Linq;
-using DeadAir.Studies;
+using Game894.Studies;
 using NUnit.Framework;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DeadAir.Tests
+namespace Game894.Tests
 {
     public sealed class HomeLightingV2SceneTests
     {
@@ -20,7 +20,7 @@ namespace DeadAir.Tests
             Assert.That(Object.FindObjectsByType<HomeFurnitureContactShadow>(FindObjectsSortMode.None).Length,Is.EqualTo(3));
             foreach(var receiver in field.receivers)
             {
-                Assert.That(receiver.Target,Is.Not.Null);Assert.That(receiver.Target.sharedMaterial.shader.name,Is.EqualTo("DeadAir/Home/LightingV2"));
+                Assert.That(receiver.Target,Is.Not.Null);Assert.That(receiver.Target.sharedMaterial.shader.name,Is.EqualTo("89.4/Home/LightingV2"));
                 Assert.That(receiver.Target.sharedMaterial.HasProperty("_MainTex"),Is.True,receiver.name);
                 // Plain-color trim legitimately uses the shader's default white texture.
                 if(receiver.floorReceiver || receiver.name.EndsWith("_Plaster"))

@@ -1,5 +1,5 @@
 {
-  "name": "DeadAir.Runtime",
-  "rootNamespace": "DeadAir",
+  "name": "Game894.Runtime",
+  "rootNamespace": "Game894",
   "references": ["Unity.InputSystem", "Unity.ugui", "Unity.Localization", "Unity.ResourceManager", "Unity.TextMeshPro"]
 }

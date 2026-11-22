@@ -7,7 +7,7 @@ using UnityEngine;
 using UnityEngine.ProBuilder;
 using UnityEngine.Rendering;
 
-namespace DeadAir.Editor.Studies
+namespace Game894.Editor.Studies
 {
     // Explicit construction only. Opening or playing the saved scene never regenerates it.
     public static class SpriteRoomBuilder

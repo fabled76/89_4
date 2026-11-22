@@ -379,7 +379,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 0
   promptKey: prologue.prompt.phone
@@ -1284,7 +1284,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 5
   promptKey: prologue.prompt.exit
@@ -1572,7 +1572,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5701bbbd27acf954a8c1e15f15560c36, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.InteractionController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.InteractionController
   radius: 0.8
   interactionLayers:
     serializedVersion: 2
@@ -1588,7 +1588,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e303f3ee77591004ca74ecf9c0b5b9a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PlayerController2D
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PlayerController2D
   moveSpeed: 4
 --- !u!61 &1211569496
 BoxCollider2D:
@@ -1733,7 +1733,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d71f47c4dae0abf4887524b23c807d08, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.CurrentActorVisuals
+  m_EditorClassIdentifier: Game894.Runtime::Game894.CurrentActorVisuals
   body: {fileID: 1211569497}
   facingRoot: {fileID: 1842177017}
   firstNight: {fileID: 0}
@@ -1769,7 +1769,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2403e5e1b644dd4c8a494d57a74ac6f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.LanguageSettingsPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.LanguageSettingsPanel
   panel: {fileID: 288690944}
   headingText: {fileID: 2082205314}
   optionsText: {fileID: 1926176948}
@@ -1785,7 +1785,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1eca79047e5536e409403474f72cb106, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueAudio
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueAudio
   controller: {fileID: 1290618958}
   definition: {fileID: 11400000, guid: 34360ada328451743bab42f063b27584, type: 2}
   radio: {fileID: 1376674543}
@@ -1812,7 +1812,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: da09c50919e3ab242826ff11e40601c8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueReadingPanel
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueReadingPanel
   definition: {fileID: 11400000, guid: 34360ada328451743bab42f063b27584, type: 2}
   movement: {fileID: 1211569494}
   interactor: {fileID: 1211569493}
@@ -1831,7 +1831,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 33ff11f2b1a307940bfc69e6240e7cca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueController
   definition: {fileID: 11400000, guid: 34360ada328451743bab42f063b27584, type: 2}
   reader: {fileID: 1290618957}
   radio: {fileID: 1376674543}
@@ -2065,7 +2065,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a038d1157bf9574ab4e5d4851cd421d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioController
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioController
   startPoweredOn: 1
   drainPerSecond: 0
 --- !u!114 &1376674544
@@ -2079,7 +2079,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dbb7f430880a2a642bf342c9bf20aeef, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.RadioInput
+  m_EditorClassIdentifier: Game894.Runtime::Game894.RadioInput
 --- !u!114 &1376674545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2091,7 +2091,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b75a6fc2ec28b5f4eb6b9c4b8e32da83, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.BatteryComponent
+  m_EditorClassIdentifier: Game894.Runtime::Game894.BatteryComponent
   capacity: 100
   startingFraction: 1
 --- !u!4 &1376674546
@@ -2681,7 +2681,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 1
   promptKey: prologue.prompt.case
@@ -2970,7 +2970,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 4
   promptKey: prologue.prompt.bag
@@ -3300,7 +3300,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 3
   promptKey: prologue.prompt.radio
@@ -3889,7 +3889,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0c1e348f779d8384aa6707ee84486388, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DeadAir.Runtime::DeadAir.PrologueInteractable
+  m_EditorClassIdentifier: Game894.Runtime::Game894.PrologueInteractable
   controller: {fileID: 1290618958}
   interaction: 2
   promptKey: prologue.prompt.article
