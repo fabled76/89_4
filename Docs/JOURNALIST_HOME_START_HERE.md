@@ -2,7 +2,7 @@
 
 Open `Assets/_Game/Scenes/JournalistHome.unity`, or choose **89.4 > Play Current Game**. Opening never rebuilds the room. Build Settings includes only this scene. Integration checkpoint: **92e808a**.
 
-Complete the phone call and read the case, prepare the travel bag, then use the exit. A/D walks horizontally and turns pages; E interacts; Esc cancels reading; Shift controls radio. F1 opens EN/RU settings (1/2); the preference persists. F5/F6 are local light review switches. R restarts after the home endpoint.
+Complete the phone call and read the case, prepare the travel bag, then use the exit. A/D walks horizontally and turns pages; E interacts; Esc cancels reading; The radio is a packable prop only; Shift does nothing in this home prologue. F1 opens EN/RU settings (1/2); the preference persists. F5/F6 are local light review switches. R restarts after the home endpoint.
 
 Cancel and reopen documents freely. After packing, the bag can reopen the case. Departure ends this focused prototype; it does not enter the archived motel.
 

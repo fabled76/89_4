@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "key": "home.ui.controls",
+      "en": "A/D: walk   E: interact\nA: previous page   D: next   Esc: close   F1: language",
+      "ru": "A/D: идти   E: действие\nA: назад   D: далее   Esc: закрыть   F1: язык"
+    },
+    {
       "key": "evidence.ledger.title",
       "en": "Motel guest ledger — provisional text",
       "ru": "Гостевая книга мотеля — черновой текст"

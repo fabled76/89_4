@@ -50,6 +50,7 @@ namespace DeadAir
         private void OnPower(bool on)
         {
             SetBroadcast(on);
+            if (!controller.PortableRadioAvailable) { if (switchSource != null) switchSource.Stop(); return; }
             if (!audibleSwitches || switchSource == null) return;
             switchSource.Stop();
             var clip = on ? switchOnClip : switchOffClip;
@@ -57,7 +58,7 @@ namespace DeadAir
         }
         private void SetBroadcast(bool on)
         {
-            if (on && broadcast.clip != null) { if (!broadcast.isPlaying) broadcast.Play(); }
+            if (controller.PortableRadioAvailable && on && broadcast.clip != null) { if (!broadcast.isPlaying) broadcast.Play(); }
             else broadcast.Stop();
         }
         private void Update()

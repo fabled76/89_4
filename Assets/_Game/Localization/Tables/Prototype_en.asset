@@ -772,6 +772,13 @@ MonoBehaviour:
       \u2014 restart    F1 \u2014 language"
     m_Metadata:
       m_Items: []
+  - m_Id: 3011956852002816
+    m_Localized: 'A/D: walk   E: interact
+
+      A: previous page   D: next   Esc:
+      close   F1: language'
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

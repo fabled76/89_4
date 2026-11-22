@@ -31,7 +31,17 @@ namespace DeadAir
         public bool ReadyToPack => CallCompleted && CaseReviewed;
         public PrologueReadingPanel Reader => reader;
         public event Action Changed;
-        public bool CanUse(PrologueInteraction action) => action != PrologueInteraction.Case || !BagPrepared;
+        public bool PortableRadioAvailable => definition.PortableRadioAvailable;
+        public bool CanUse(PrologueInteraction action) => (action != PrologueInteraction.Radio || PortableRadioAvailable)
+            && (action != PrologueInteraction.Case || !BagPrepared);
+        private void Start()
+        {
+            // Saved wiring is also disabled; this protects explicitly rebuilt/copied home content.
+            if (PortableRadioAvailable) return;
+            radioInput.enabled = false;
+            radio.enabled = false;
+            radio.SetPower(false);
+        }
         private void OnEnable()
         {
             radio.StateChanged += OnRadio;
@@ -58,11 +68,13 @@ namespace DeadAir
             if (!PrototypeText.IsReady) return;
             objective.text = BagPrepared ? definition.LeaveObjective : definition.Text(!CallCompleted
                 ? "prologue.objective.answer_phone" : !CaseReviewed ? "prologue.objective.review_case" : "prologue.objective.prepare");
-            controls.text = PrototypeText.Get("prologue.ui.controls", PrototypeText.Get(radio.IsOn ? "prologue.radio.on" : "prologue.radio.off"));
+            controls.text = PortableRadioAvailable
+                ? PrototypeText.Get("prologue.ui.controls", PrototypeText.Get(radio.IsOn ? "prologue.radio.on" : "prologue.radio.off"))
+                : PrototypeText.Get("home.ui.controls");
         }
         public void Interact(PrologueInteraction action)
         {
-            if (DepartureStarted || reader.IsOpen) return;
+            if (DepartureStarted || reader.IsOpen || !CanUse(action)) return;
             switch (action)
             {
                 case PrologueInteraction.Phone:

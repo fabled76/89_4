@@ -76,6 +76,71 @@ namespace DeadAir.Tests
             for (int i = 0; i < pages; i++) yield return Press(Key.D);
             Assert.That(controller.Reader.IsOpen, Is.False);
         }
+        [UnityTest] public IEnumerator HomeRadioStaysUnavailableBeforePackingAfterPackingAndReopen()
+        {
+            foreach(string code in new[]{"en","ru"})
+            {
+#if UNITY_EDITOR
+                yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Scene,new LoadSceneParameters(LoadSceneMode.Single));
+#endif
+                yield return LocalizationSettings.InitializationOperation;yield return null;
+                LocalizationSettings.SelectedLocale=LocalizationSettings.AvailableLocales.GetLocale(code);yield return null;yield return null;
+                controller=Object.FindFirstObjectByType<PrologueController>();body=Object.FindFirstObjectByType<HomeCharacterController>().GetComponent<Rigidbody2D>();
+                var radio=body.GetComponentInChildren<RadioController>();var battery=radio.GetComponent<BatteryComponent>();
+                var audio=Object.FindFirstObjectByType<PrologueAudio>();
+                float charge=battery.Charge;
+                Assert.That(controller.PortableRadioAvailable,Is.False);
+#if UNITY_EDITOR
+                var data=new SerializedObject(controller);
+                var text=(TMPro.TMP_Text)data.FindProperty("controls").objectReferenceValue;
+                StringAssert.DoesNotContain("Shift",text.text);StringAssert.DoesNotContain("радио",text.text);StringAssert.DoesNotContain("radio",text.text);
+                var audioData=new SerializedObject(audio);
+                var switches=(AudioSource)audioData.FindProperty("switchSource").objectReferenceValue;
+                Assert.That(switches.enabled,Is.False);Assert.That(switches.playOnAwake,Is.False);
+#endif
+                foreach(bool packed in new[]{false,true})
+                {
+                    if(packed)
+                    {
+                        yield return Walk(-1.25f);yield return Read();Assert.That(controller.CallCompleted,Is.True);
+                        yield return Walk(.22f);yield return Read();Assert.That(controller.CaseReviewed,Is.True);
+                        yield return Walk(1.1f);yield return Read();
+                        Assert.That(controller.BagPrepared,Is.True);
+                    }
+                    Assert.That(radio.enabled || radio.GetComponent<RadioInput>().enabled,Is.False);
+                    Assert.That(controller.CanUse(PrologueInteraction.Radio),Is.False);
+                    controller.Interact(PrologueInteraction.Radio);Assert.That(controller.Reader.IsOpen,Is.False);
+                    yield return Press(Key.LeftShift);yield return Press(Key.LeftShift);
+                    radio.SetPower(true);Assert.That(radio.IsOn,Is.False,"Disabled home component must reject power requests.");
+                    Assert.That(audio.Broadcast.isPlaying || audio.Broadcast.enabled,Is.False);
+                    body.position=new Vector2(-.65f,body.position.y);yield return new WaitForFixedUpdate();yield return null;
+                    var target=body.GetComponent<InteractionController>().FindNearest() as Component;
+                    Assert.That(target==null || target.name!="DeskRadio_Interaction",Is.True);
+                    yield return Press(Key.E);
+                    if(controller.Reader.ActiveDocument!=null)
+                    {
+#if UNITY_EDITOR
+                        var definition=(PrologueDefinition)new SerializedObject(controller).FindProperty("definition").objectReferenceValue;
+                        Assert.That(controller.Reader.ActiveDocument,Is.Not.EqualTo(definition.RadioBeforeCase).And.Not.EqualTo(definition.RadioAfterCase));
+#endif
+                    }
+                    controller.Reader.Dismiss(false);yield return null;
+                    Assert.That(battery.Charge,Is.EqualTo(charge));
+                }
+                // Review lighting remains independent of removed radio controls.
+#if UNITY_EDITOR
+                var lightData=new SerializedObject(Object.FindFirstObjectByType<HomeLightControls>());
+                var desk=(HomeLightSource)lightData.FindProperty("primary").objectReferenceValue;
+                var window=(HomeLightSource)lightData.FindProperty("secondary").objectReferenceValue;
+                bool deskOn=desk.isOn,windowOn=window.isOn;
+                yield return Press(Key.F5);yield return Press(Key.F6);
+                Assert.That(desk.isOn,Is.EqualTo(!deskOn));Assert.That(window.isOn,Is.EqualTo(!windowOn));
+                yield return Press(Key.F5);yield return Press(Key.F6);
+#endif
+                yield return CurrentRouteCapture.Save("home-no-radio-"+code,960);
+                LogAssert.NoUnexpectedReceived();
+            }
+        }
         [UnityTest] public IEnumerator CompleteHomeInBothLocalesAndRestart()
         {
             foreach (string code in new[] { "en", "ru" })
@@ -90,15 +155,14 @@ namespace DeadAir.Tests
                 yield return new WaitForSeconds(.2f);
                 Assert.That(Object.FindObjectsByType<LabContactOval>(FindObjectsSortMode.None).Length, Is.EqualTo(1));
                 var audio = Object.FindFirstObjectByType<PrologueAudio>();
-                Assert.That(audio.Broadcast.clip, Is.Not.Null); Assert.That(audio.Broadcast.isPlaying, Is.True);
-                var radio = Object.FindFirstObjectByType<RadioController>();
+                Assert.That(audio.Broadcast.clip, Is.Not.Null); Assert.That(audio.Broadcast.isPlaying, Is.False);
+                var radio = Object.FindFirstObjectByType<RadioController>(FindObjectsInactive.Include);
                 yield return Press(Key.LeftShift); Assert.That(radio.IsOn, Is.False); Assert.That(audio.Broadcast.isPlaying, Is.False);
-                yield return Press(Key.LeftShift); Assert.That(radio.IsOn, Is.True);
-                var field = Object.FindFirstObjectByType<LabLightField>();
-                Assert.That(field.targets.Length, Is.GreaterThan(20));
+                yield return Press(Key.LeftShift); Assert.That(radio.IsOn, Is.False);
+                var field = Object.FindFirstObjectByType<HomeLightField>();
+                Assert.That(field.receivers.Length, Is.GreaterThan(20));
                 yield return CurrentRouteCapture.Save("home-start-" + code, 1600);
                 yield return Press(Key.F5); yield return Press(Key.F6); field.Apply();
-                Assert.That(field.warm.isOn || field.neon.isOn, Is.False);
                 yield return CurrentRouteCapture.Save("home-lights-off-" + code, 1600);
                 yield return Press(Key.F5); yield return Press(Key.F6); field.Apply();
                 // Early departure is recoverable; then cancel and reopen the real phone.
@@ -127,7 +191,9 @@ namespace DeadAir.Tests
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.RightArrow, Key.W, Key.S));
             yield return new WaitForSeconds(.3f); Assert.That(body.position.x, Is.EqualTo(start).Within(.01f));
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.D)); yield return new WaitForSeconds(6);
-            Assert.That(body.position.x, Is.LessThan(3.12f), "2D boundary blocks the actor.");
+            var rightWall=System.Linq.Enumerable.First(System.Linq.Enumerable.OrderByDescending(
+                System.Linq.Enumerable.Where(Object.FindObjectsByType<BoxCollider2D>(FindObjectsSortMode.None),c=>c.name=="WalkBoundary"),c=>c.bounds.center.x));
+            Assert.That(body.GetComponent<BoxCollider2D>().bounds.max.x, Is.LessThanOrEqualTo(rightWall.bounds.min.x+.03f), "Current owner-authored boundary blocks the actor.");
             Assert.That(body.GetComponent<HomeCharacterController>().Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle), "Blocked body must not cycle walk frames.");
             yield return CurrentRouteCapture.Save("home-blocked", 1600);
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());

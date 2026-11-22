@@ -2,7 +2,7 @@
 
 Open `Assets/_Game/Scenes/JournalistHome.unity` or **89.4 > Play Current Game**. Opening never regenerates the room. Reopen the saved scene to load this integration; keep any newer unsaved edits first.
 
-Phone → case → packing → exit; R restarts. A/D walks/reads, E interacts, Esc cancels, Shift switches radio, F1 selects language. F5/F6/F7 review desk/window/point lights (V2).
+Phone → case → packing → exit; R restarts. A/D walks/reads, E interacts, Esc cancels, the radio is a packable prop only (Shift disabled), F1 selects language. F5/F6/F7 review desk/window/point lights (V2).
 
 Owner controls:
 1. `Actor/PlayerBody`: **Move Speed**, **Walk Animation Speed**. Current R10, movement/cadence and contact shadow preserved.
@@ -35,3 +35,7 @@ Blocker capacity now32 (C#+shader, still8 lights), leaving room beyond the saved
 
 
 Open-Editor repair verified: the old desk proxy had returned in the actual Editor/saved scene. Assets > Refresh, then **89.4 > Home Lighting > Repair Desk Tabletop Blocker** now repairs the loaded scene (old/new name accepted), preserves current authoring edits, records Undo and saves. No reopen/rebuild/auto-migration. Applied in the primary Editor and Ctrl+S confirmed; current light colours, camera, R10 and owner's window divider retained (17 blockers). Proof: `output/journalist_home/desk_spot_check02/`.
+
+
+Home radio removal (2026-11-22): `HomeDefinition.Portable Radio Available` is off. Saved RadioInput/RadioController/startPoweredOn and DeskRadio interaction/trigger are disabled; broadcast/switch AudioSources are disabled with Play On Awake off. PrologueController gates direct radio interactions and removes Shift/status from the localized `home.ui.controls` label. PrologueAudio gates broadcast/switch events independently. The visible prop still packs with the case; phone timing/audio, case review, bag/exit and F5/F6/F7 remain unchanged. General radio/input scripts and historical/motel definitions retain their behavior. `JournalistHomeIntegration` calls `HomePrologueRadioSetup.Configure` so explicit integration preserves this policy. **89.4 > Journalist Home > Disable Prologue Radio** patches the loaded home without reloading/rebuilding, records Undo and saves; normal opening never runs an installer. Regression: Shift/E before/after packing, EN/RU reload, full phone/case/bag/exit/restart and general battery/radio tests. Unity Editor was closed; only six intended component blocks were transferred from the validated copy into the current saved scene, retaining all camera/material/light/art edits. See `output/journalist_home/no_radio_prologue01/verification.json`.
+Verified in Unity6000.3.8f1: **6 PlayMode passed + 1 EditMode passed** for this radio fix. The older route test now measures collision against the current owner wall instead of assuming the obsolete x3.12 bound. No gameplay wall was moved.

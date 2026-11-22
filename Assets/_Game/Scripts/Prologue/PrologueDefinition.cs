@@ -11,6 +11,8 @@ namespace DeadAir
         [SerializeField] private EvidenceDefinition article;
         [SerializeField] private EvidenceDefinition radioBeforeCase;
         [SerializeField] private EvidenceDefinition radioAfterCase;
+        [SerializeField, Tooltip("Disable in the home prologue: the receiver is only a prop to pack, not an ability.")] private bool portableRadioAvailable = true;
+        public bool PortableRadioAvailable => portableRadioAvailable;
         [Tooltip("Optional Prototype table keys; blank fields use neutral localized names.")]
         [SerializeField] private string townNameKey;
         [SerializeField] private string stationNameKey;

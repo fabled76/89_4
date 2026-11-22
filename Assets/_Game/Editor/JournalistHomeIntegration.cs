@@ -109,6 +109,7 @@ namespace DeadAir.Editor
             }
             Endpoint(runtime, controller, reader);
             Light(home, visual);
+            HomePrologueRadioSetup.Configure(home);
             EditorSceneManager.MarkSceneDirty(home); EditorSceneManager.SaveScene(home);
             AssetDatabase.SaveAssets();
             Debug.Log("HOME_INTEGRATION_SAVED: " + ScenePath);
