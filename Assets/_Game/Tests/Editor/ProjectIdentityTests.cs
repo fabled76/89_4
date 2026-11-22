@@ -1,5 +1,7 @@
 using System;
 using System.Linq;
+using System.IO;
+using Game894.Editor;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -9,6 +11,17 @@ namespace Game894.Tests
 {
     public sealed class ProjectIdentityTests
     {
+        [Test] public void KeptHomeBaselineCannotOverwriteTheAuthoredScene()
+        {
+            EditorSceneManager.OpenScene(JournalistHomeIntegration.ScenePath);
+            var before=File.ReadAllBytes(JournalistHomeIntegration.ScenePath);
+            Assert.That(File.Exists(JournalistHomeIntegration.Baseline),Is.True);
+            Assert.That(File.ReadAllText(JournalistHomeIntegration.Baseline).Replace("\r\n","\n"),
+                Is.EqualTo(File.ReadAllText(JournalistHomeIntegration.ScenePath).Replace("\r\n","\n")));
+            Assert.Throws<InvalidOperationException>(()=>JournalistHomeIntegration.Integrate());
+            Assert.That(File.ReadAllBytes(JournalistHomeIntegration.ScenePath),Is.EqualTo(before));
+        }
+
         [Test] public void RenamedAssembliesAndSavedScenesResolveTheirReferences()
         {
             Assert.That(PlayerSettings.productName,Is.EqualTo("89.4"));

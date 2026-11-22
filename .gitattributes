@@ -1,0 +1,3 @@
+# Frozen source delivery hashes require exact bytes on every platform.
+SourceArt/** -text
+AudioProduction/JournalistHome/** -text

@@ -17,7 +17,7 @@ namespace Game894
         [SerializeField] private string townNameKey;
         [SerializeField] private string stationNameKey;
         [SerializeField] private string motelNameKey;
-        [SerializeField] private string targetScenePath = "Assets/_Game/Scenes/MotelCorridor_ArtTrial.unity";
+        [SerializeField] private string targetScenePath = "Assets/_Game/Scenes/JournalistHome.unity";
         [SerializeField, Min(.1f)] private float travelSeconds = 1.5f;
         [SerializeField, Tooltip("Current first-night route: playable reception, packed/OFF receiver, no legacy bridge or tuning cue.")] private bool playableCheckInArrival;
         public EvidenceDefinition Call => call;

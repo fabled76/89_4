@@ -98,7 +98,8 @@ namespace Game894.Tests
                 yield return CurrentRouteCapture.Save("camera-traverse-" + i.ToString("00"), 960);
             }
             InputSystem.QueueStateEvent(keyboard, new KeyboardState()); yield return new WaitForSeconds(.5f);
-            Assert.That(body.position.x, Is.LessThan(3.12f)); Assert.That(actor.Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle));
+            var rightWall=Object.FindObjectsByType<BoxCollider2D>(FindObjectsSortMode.None).Where(c=>c.name=="WalkBoundary").OrderByDescending(c=>c.bounds.center.x).First();
+            Assert.That(body.GetComponent<BoxCollider2D>().bounds.max.x, Is.LessThanOrEqualTo(rightWall.bounds.min.x+.03f)); Assert.That(actor.Phase, Is.EqualTo(HomeCharacterController.MotionPhase.Idle));
             float rightX = body.position.x;
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A));
             for (int i = 0; i < 3; i++)
@@ -135,72 +136,5 @@ namespace Game894.Tests
             LogAssert.NoUnexpectedReceived();
         }
 
-        [System.Serializable] private sealed class SurfaceScaleExpectation
-        {
-            public float[] floor_UvTransform, lower_wall_UvTransform, wall_UvTransform;
-            public float[] floor_repeat_m, lower_wall_repeat_m;
-            public float floor_board_width_m, lower_wall_board_height_m;
-            public int board_courses;
-        }
-        [UnityTest] public IEnumerator ProcessedSurfacesKeepPublishedTintAndScale()
-        {
-#if UNITY_EDITOR
-            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Home, new LoadSceneParameters(LoadSceneMode.Single));
-            var expected = JsonUtility.FromJson<SurfaceScaleExpectation>(File.ReadAllText("Assets/_Game/Art/JournalistHome/Surfaces/Polish02/settings.json"));
-            foreach (string name in new[] { "Warm_Plaster", "Wood_Floor", "Wood_LowerWall" })
-            {
-                const string folder = "Assets/_Game/Data/JournalistHome/Materials/";
-                var original = AssetDatabase.LoadAssetAtPath<Material>(folder + "SurfacePolish01/" + name + "_Polish01.mat");
-                var processed = AssetDatabase.LoadAssetAtPath<Material>(folder + "SurfacePolish02/" + name + "_Polish02.mat");
-                Assert.That(processed.shader, Is.EqualTo(original.shader));
-                Assert.That(processed.GetColor("_Tint"), Is.EqualTo(original.GetColor("_Tint")));
-                var uv = name == "Warm_Plaster" ? expected.wall_UvTransform : name == "Wood_Floor" ? expected.floor_UvTransform : expected.lower_wall_UvTransform;
-                Assert.That(processed.GetVector("_UvTransform"), Is.EqualTo(new Vector4(uv[0], uv[1], uv[2], uv[3])));
-                var texture = (Texture2D)processed.GetTexture("_MainTex"); Assert.That(texture.width, Is.EqualTo(2048)); Assert.That(texture.height, Is.EqualTo(2048));
-                var importer = (TextureImporter)AssetImporter.GetAtPath(AssetDatabase.GetAssetPath(texture));
-                Assert.That(importer.sRGBTexture && importer.mipmapEnabled, Is.True); Assert.That(importer.wrapMode, Is.EqualTo(TextureWrapMode.Repeat));
-                bool used = false;
-                foreach (var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
-                foreach (var material in renderer.sharedMaterials) { Assert.That(material, Is.Not.EqualTo(original)); used |= material == processed; }
-                Assert.That(used, Is.True, name + " replacement is assigned to actual room renderers.");
-            }
-            Assert.That(2 / expected.floor_UvTransform[1], Is.EqualTo(expected.floor_repeat_m[1]).Within(.0001f));
-            Assert.That(expected.floor_repeat_m[1] / expected.board_courses, Is.EqualTo(expected.floor_board_width_m).Within(.0001f));
-            Assert.That(2 / expected.lower_wall_UvTransform[1], Is.EqualTo(expected.lower_wall_repeat_m[1]).Within(.0001f));
-            Assert.That(expected.lower_wall_repeat_m[1] / expected.board_courses, Is.EqualTo(expected.lower_wall_board_height_m).Within(.0001f));
-#endif
-            yield return null; LogAssert.NoUnexpectedReceived();
-        }
-
-        [UnityTest] public IEnumerator CaptureCurrentSurfaceComparison()
-        {
-#if UNITY_EDITOR
-            yield return EditorSceneManager.LoadSceneAsyncInPlayMode(Home, new LoadSceneParameters(LoadSceneMode.Single));
-#endif
-            yield return LocalizationSettings.InitializationOperation; yield return null;
-            var actor = Object.FindFirstObjectByType<HomeCharacterController>(); actor.enabled = false;
-            var body = actor.GetComponent<Rigidbody2D>(); var camera = Camera.main;
-            var follow = camera.GetComponent<HomeCameraFollow>(); follow.enabled = false; camera.aspect = 16f / 9;
-            bool polished = false;
-            foreach (var renderer in Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
-            foreach (var material in renderer.sharedMaterials) if (material != null && (material.name.EndsWith("_Polish01") || material.name.EndsWith("_Polish02"))) polished = true;
-            foreach (float x in new[] { -2.8f, 0, 2.8f })
-            {
-                body.position = new Vector2(x, body.position.y); yield return new WaitForFixedUpdate(); yield return null;
-                var p = camera.transform.position; var limits = follow.CameraLimits; p.x = Mathf.Clamp(x, limits.x, limits.y); camera.transform.position = p;
-                yield return CurrentRouteCapture.Save("surface-" + (polished ? "after-" : "before-") + x.ToString("0.0", System.Globalization.CultureInfo.InvariantCulture), 960);
-                if (x == 0)
-                {
-                    var field = Object.FindFirstObjectByType<LabLightField>();
-                    bool warm = field.warm.isOn, fill = field.neon.isOn; float ambient = field.ambient;
-                    field.warm.isOn = false; field.neon.isOn = false; field.Apply();
-                    yield return CurrentRouteCapture.Save("surface-ambient-only-reference", 960);
-                    field.ambient = 1; field.Apply();
-                    yield return CurrentRouteCapture.Save("surface-neutral-reference", 960);
-                    field.ambient = ambient; field.warm.isOn = warm; field.neon.isOn = fill; field.Apply();
-                }
-            }
-            LogAssert.NoUnexpectedReceived();
-        }
     }
 }

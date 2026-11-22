@@ -22,18 +22,7 @@ namespace Game894.Tests
                 Assert.That(entry.Value, Is.Not.Empty, locale + ":" + shared.Key);
             }
             Assert.That(collection.SharedData.Entries.Count, Is.GreaterThanOrEqualTo(39));
-            string[] names = { "MotelLedger", "MotelPhoto", "WitnessTestimony" };
-            string[] ids = { "motel.guest-ledger", "motel.corridor-photo", "witness.station-lead" };
-            for (int i = 0; i < names.Length; i++)
-            {
-                var evidence = AssetDatabase.LoadAssetAtPath<EvidenceDefinition>("Assets/_Game/Data/FirstWitness/" + names[i] + ".asset");
-                Assert.That(evidence.Id, Is.EqualTo(ids[i]));
-                var data = new SerializedObject(evidence);
-                Assert.That(collection.SharedData.GetEntry(data.FindProperty("title").stringValue), Is.Not.Null);
-                foreach (string key in evidence.PageKeys)
-                    Assert.That(collection.SharedData.GetEntry(key), Is.Not.Null, key);
-            }
-            var font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(LocalizationSceneInstaller.FontPath);
+            var font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/_Game/Localization/Fonts/PrototypeCyrillic SDF.asset");
             Assert.That(font, Is.Not.Null);
             foreach (var shared in collection.SharedData.Entries)
             {

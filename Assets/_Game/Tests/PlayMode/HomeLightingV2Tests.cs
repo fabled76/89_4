@@ -100,7 +100,7 @@ namespace Game894.Tests
             var a=new Texture2D(2,2);var b=new Texture2D(2,2);
             try
             {
-                a.LoadImage(File.ReadAllBytes("TestResults/CurrentPlayable/"+first+"-960.png"));b.LoadImage(File.ReadAllBytes("TestResults/CurrentPlayable/"+second+"-960.png"));
+                a.LoadImage(File.ReadAllBytes("TestResults/JournalistHome/"+first+"-960.png"));b.LoadImage(File.ReadAllBytes("TestResults/JournalistHome/"+second+"-960.png"));
                 var ap=a.GetPixels32();var bp=b.GetPixels32();double sum=0;
                 for(int i=0;i<ap.Length;i++)sum+=Math.Abs(ap[i].r-bp[i].r)+Math.Abs(ap[i].g-bp[i].g)+Math.Abs(ap[i].b-bp[i].b);
                 return(float)(sum/(ap.Length*3));

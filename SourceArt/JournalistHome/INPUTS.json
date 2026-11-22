@@ -3,14 +3,79 @@
   "authority": "Current owner PNGs are authoritative; historical frozen manifests remain provenance records, not commands to regenerate or external dependencies. INPUTS lists the selected current editing payload.",
   "selected_files": [
     {
-      "path": "SourceArt/JournalistHome/Character_R10/audit.json",
-      "bytes": 276,
-      "sha256": "c48aab7c312b0c32192cdb39daf81220fd4577462a0c5cf509264c9bb1e2d16b"
+      "path": "AudioProduction/JournalistHome/Exports/amb_prologue_room_loop.wav",
+      "bytes": 11520044,
+      "sha256": "92e64396ff4f077f046d00c6cab9d06171347f70096e16d606b0b5ff2db6a518"
     },
     {
-      "path": "SourceArt/JournalistHome/Character_R10/manifest.json",
-      "bytes": 100110,
-      "sha256": "762d5ddddea1531d4ebe95d844e7b5b90be33be87e0b4171664d806517004c82"
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_hangup.wav",
+      "bytes": 61964,
+      "sha256": "cfd0f1b5fa3baca2d044319ee3fea489d313cb84f677e499732c5456e5e45d41"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_pickup.wav",
+      "bytes": 69164,
+      "sha256": "fb0fb00445d7d7eeff0b23fad0f64b875b6fc373e0f88bf784be4d67de7bc5aa"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_ring.wav",
+      "bytes": 280844,
+      "sha256": "310cba9ffd81b28b4e45645e08ed07b4f0dcc90593bdb662ceddcfcf82c4c003"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/README.md",
+      "bytes": 483,
+      "sha256": "ecf449b181234d3de0dd4b0fbc29e4a726df3840423d622a32c7d58349ba8242"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Session/JournalistHome_SourceDesign.rpp",
+      "bytes": 3330,
+      "sha256": "08447467e315e5c1892bd5d8f6836014a621d097b7235f6367ac75702da9257b"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/PROVENANCE.md",
+      "bytes": 1720,
+      "sha256": "aec063b37d1b169c9060fe969e3a12de0ff9877933e014216b70548723e90caa"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__outside_rain_softened.wav",
+      "bytes": 11520044,
+      "sha256": "96fdc2ab05e35b1edc8e2051425087ec1f812d30c9ec7715824d0835be5acec6"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__room_air.wav",
+      "bytes": 11520044,
+      "sha256": "03842c3bee385d2572f0892286e36404d1db34e957ea442875dba9da44112adb"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__dry_housing_contacts.wav",
+      "bytes": 61964,
+      "sha256": "9f7ed418dd4f9c91491193cb7c13985ba6ed60ec8984311531bcc84313a44774"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__quiet_handling_friction.wav",
+      "bytes": 61964,
+      "sha256": "c9372f30aae4fe853a6e46461d3c3ace4f5612fec4907f53fad00ffd4d1f8da7"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__dry_housing_contacts.wav",
+      "bytes": 69164,
+      "sha256": "13359b2b8bd9fb45b0a1d2947ba940fc6cac25e2e8c50771c381c1ba94e88eb8"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__quiet_handling_friction.wav",
+      "bytes": 69164,
+      "sha256": "3b9879c5205d2849b6cfbd2a5fda324623f3850d49f2d5adb0f62607890a95ed"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_a.wav",
+      "bytes": 280844,
+      "sha256": "f42b73236f9d3bd41431fbba74760278a345513557b61cb63e4f3d28b36cc170"
+    },
+    {
+      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_b.wav",
+      "bytes": 280844,
+      "sha256": "0a22a6e34e2696029dc66ff5115d6e5e3fa2292ec627aed5a53779b2064b130f"
     },
     {
       "path": "SourceArt/JournalistHome/Character_R10/READY.json",
@@ -18,89 +83,9 @@
       "sha256": "8105e399d0ec87e2237488fb772b6e320a5feb253f838e1b4e71f0a030ac86f7"
     },
     {
-      "path": "SourceArt/JournalistHome/Character_R10/source_dependencies.json",
-      "bytes": 6675,
-      "sha256": "6855ac9f04db55715d5f448da6a87d43d9e078c5c6a4f8971042387d0f41b76f"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/HANDOFF.md",
-      "bytes": 1906,
-      "sha256": "3de2ee07fc3c406560861a1b88c2b3bc20362c95f75bd04955319cf80511c59c"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/manifest_v01.json",
-      "bytes": 9128,
-      "sha256": "41b67f02e8ce207a3d983b9b397399125f9175fb9bac67f60015e2ce052499cd"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/PROVENANCE.md",
-      "bytes": 1925,
-      "sha256": "fcac249c58cade0bc8dfa633d62118cfd54b4eff7db522c0cbc60f1913251575"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/READY.json",
-      "bytes": 494,
-      "sha256": "f40b62c584272dc24080876ed5a08af231ea91e712c1f3fde97bc599858c9170"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/settings.json",
-      "bytes": 661,
-      "sha256": "3b6781864aa4e316f14524d40337efaaed902d561f5a3ae3c5a10aa3af1ead77"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_AUDIT.json",
-      "bytes": 1838,
-      "sha256": "e4534b2238185e606f8b27a0b3d2f4be25e1c79c554356814536fa1792bd15c3"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_CATEGORY.json",
-      "bytes": 990,
-      "sha256": "481f844d2259cc57f1ca322b8431e8d3531ad1f4690359fb961c8e43a33dc553"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Furniture01/HANDOFF.md",
-      "bytes": 7023,
-      "sha256": "a61e83868070d8a482ff50105b0d35a85850c6ac7fbce284dc425d9146d77f51"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Furniture01/manifest_v01.json",
-      "bytes": 38030,
-      "sha256": "348b8c2a78d8e1592eae932c77fbec33e45c24e1f02b8750c2eb9d9805e359b3"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Furniture01/PROVENANCE.md",
-      "bytes": 2943,
-      "sha256": "5fc1a091281590a0fe486440a8890822a6f9ab2f26facdb98340c3ec877ca3ca"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Furniture01/READY.json",
-      "bytes": 395,
-      "sha256": "536da68f1bfd2dd9ed88cd12a82b3c9c92f794707f1b1b145c31feda5b71aead"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Props_V02/HANDOFF.md",
-      "bytes": 1991,
-      "sha256": "f1d8001009848f180c28bb3f10d233c66d3df06d292f5fb7521c58c30c46d09f"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Props_V02/manifest.json",
-      "bytes": 9370,
-      "sha256": "061cf7c776ab772d3e343782b72f8ebf45177bfe3994c209088ff9ade3cf7a79"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Props_V02/READY.json",
-      "bytes": 265,
-      "sha256": "0b1d67ffc1ec5dacb21cfe0a1f782dd9daf770ac3f6c380bc8967bdfa12bafd7"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Props_V02/registration.json",
-      "bytes": 4921,
-      "sha256": "677f71ff572e37201f1606774328cb3c71dbec825b76dd1186e79b5351c8a3c8"
-    },
-    {
-      "path": "SourceArt/JournalistHome/Props_V02/SOURCE_CATEGORY.json",
-      "bytes": 7571,
-      "sha256": "72fd1d2c47ea9bdd8cb47e9924e36c9fa441c6aa1119e91618cc289fc1db089a"
+      "path": "SourceArt/JournalistHome/Character_R10/audit.json",
+      "bytes": 276,
+      "sha256": "c48aab7c312b0c32192cdb39daf81220fd4577462a0c5cf509264c9bb1e2d16b"
     },
     {
       "path": "SourceArt/JournalistHome/Character_R10/contracts/clips.json",
@@ -111,6 +96,21 @@
       "path": "SourceArt/JournalistHome/Character_R10/contracts/rig.json",
       "bytes": 1794,
       "sha256": "f6f233d06035e881cad5b7d20f47c546cd6a14ed29dce2bbe71212944c453378"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/manifest.json",
+      "bytes": 100110,
+      "sha256": "762d5ddddea1531d4ebe95d844e7b5b90be33be87e0b4171664d806517004c82"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/owner_editables/entry_step_02.png-autosave.kra",
+      "bytes": 198232,
+      "sha256": "925513b8a22ddcb8911be6e743a3e977261bec5d5fbbe8c4a7e39d67ba27bae9"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Character_R10/owner_editables/exit_turn_02.png-autosave.kra",
+      "bytes": 227591,
+      "sha256": "5241ca144cdec259f9f687a9128e34b69bd51662a205a5440a5ff642c810b800"
     },
     {
       "path": "SourceArt/JournalistHome/Character_R10/runtime/character/entry_step_00.png",
@@ -283,6 +283,46 @@
       "sha256": "17408006483b7400c5e073ad3405b87a48957fc3d507dd12b1f1c1f793416210"
     },
     {
+      "path": "SourceArt/JournalistHome/Character_R10/source_dependencies.json",
+      "bytes": 6675,
+      "sha256": "6855ac9f04db55715d5f448da6a87d43d9e078c5c6a4f8971042387d0f41b76f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/HANDOFF.md",
+      "bytes": 1906,
+      "sha256": "3de2ee07fc3c406560861a1b88c2b3bc20362c95f75bd04955319cf80511c59c"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/PROVENANCE.md",
+      "bytes": 1925,
+      "sha256": "fcac249c58cade0bc8dfa633d62118cfd54b4eff7db522c0cbc60f1913251575"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/READY.json",
+      "bytes": 494,
+      "sha256": "f40b62c584272dc24080876ed5a08af231ea91e712c1f3fde97bc599858c9170"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_AUDIT.json",
+      "bytes": 1838,
+      "sha256": "e4534b2238185e606f8b27a0b3d2f4be25e1c79c554356814536fa1792bd15c3"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/SOURCE_CATEGORY.json",
+      "bytes": 990,
+      "sha256": "481f844d2259cc57f1ca322b8431e8d3531ad1f4690359fb961c8e43a33dc553"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/manifest_v01.json",
+      "bytes": 9128,
+      "sha256": "41b67f02e8ce207a3d983b9b397399125f9175fb9bac67f60015e2ce052499cd"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Foreground01/settings.json",
+      "bytes": 661,
+      "sha256": "3b6781864aa4e316f14524d40337efaaed902d561f5a3ae3c5a10aa3af1ead77"
+    },
+    {
       "path": "SourceArt/JournalistHome/Foreground01/source/alpha_report.json",
       "bytes": 476,
       "sha256": "3b6582a578aad08154316ffd87c33bda5009d9bca1cc17420b8bbe0bda21b24d"
@@ -316,6 +356,26 @@
       "path": "SourceArt/JournalistHome/Foreground01/sprites/cabinet_edge.png",
       "bytes": 33909,
       "sha256": "045ea802239d753ff5dbad509c2267b31fcb03e605e2899bd7639cc7afbba0ab"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/HANDOFF.md",
+      "bytes": 7023,
+      "sha256": "a61e83868070d8a482ff50105b0d35a85850c6ac7fbce284dc425d9146d77f51"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/PROVENANCE.md",
+      "bytes": 2943,
+      "sha256": "5fc1a091281590a0fe486440a8890822a6f9ab2f26facdb98340c3ec877ca3ca"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/READY.json",
+      "bytes": 395,
+      "sha256": "536da68f1bfd2dd9ed88cd12a82b3c9c92f794707f1b1b145c31feda5b71aead"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Furniture01/manifest_v01.json",
+      "bytes": 38030,
+      "sha256": "348b8c2a78d8e1592eae932c77fbec33e45c24e1f02b8750c2eb9d9805e359b3"
     },
     {
       "path": "SourceArt/JournalistHome/Furniture01/shadows/bed_contact.png",
@@ -376,6 +436,31 @@
       "path": "SourceArt/JournalistHome/Furniture01/sprites/desk.png",
       "bytes": 66025,
       "sha256": "f574e323ea400b8d459ab671f59b800c4c16fa7a887b1cd3690c8edcd0a9e491"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/HANDOFF.md",
+      "bytes": 1991,
+      "sha256": "f1d8001009848f180c28bb3f10d233c66d3df06d292f5fb7521c58c30c46d09f"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/READY.json",
+      "bytes": 265,
+      "sha256": "0b1d67ffc1ec5dacb21cfe0a1f782dd9daf770ac3f6c380bc8967bdfa12bafd7"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/SOURCE_CATEGORY.json",
+      "bytes": 7571,
+      "sha256": "72fd1d2c47ea9bdd8cb47e9924e36c9fa441c6aa1119e91618cc289fc1db089a"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/manifest.json",
+      "bytes": 9370,
+      "sha256": "061cf7c776ab772d3e343782b72f8ebf45177bfe3994c209088ff9ade3cf7a79"
+    },
+    {
+      "path": "SourceArt/JournalistHome/Props_V02/registration.json",
+      "bytes": 4921,
+      "sha256": "677f71ff572e37201f1606774328cb3c71dbec825b76dd1186e79b5351c8a3c8"
     },
     {
       "path": "SourceArt/JournalistHome/Props_V02/source/cabinet.png",
@@ -473,74 +558,14 @@
       "sha256": "2dcbb23e17d91c834a060a70542201ec9fed46d5a01a8637a5fdd545a3d8ffcc"
     },
     {
-      "path": "AudioProduction/JournalistHome/Exports/amb_prologue_room_loop.wav",
-      "bytes": 11520044,
-      "sha256": "92e64396ff4f077f046d00c6cab9d06171347f70096e16d606b0b5ff2db6a518"
+      "path": "SourceArt/JournalistHome/Setup/JournalistHome.unity",
+      "bytes": 537190,
+      "sha256": "ba383a73d7732edaf3b8e9ea071bfeac3d1af622cda92a659454dbfb6f9e5861"
     },
     {
-      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_hangup.wav",
-      "bytes": 61964,
-      "sha256": "cfd0f1b5fa3baca2d044319ee3fea489d313cb84f677e499732c5456e5e45d41"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_pickup.wav",
-      "bytes": 69164,
-      "sha256": "fb0fb00445d7d7eeff0b23fad0f64b875b6fc373e0f88bf784be4d67de7bc5aa"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Exports/sfx_phone_ring.wav",
-      "bytes": 280844,
-      "sha256": "310cba9ffd81b28b4e45645e08ed07b4f0dcc90593bdb662ceddcfcf82c4c003"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Session/JournalistHome_SourceDesign.rpp",
-      "bytes": 3330,
-      "sha256": "08447467e315e5c1892bd5d8f6836014a621d097b7235f6367ac75702da9257b"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__outside_rain_softened.wav",
-      "bytes": 11520044,
-      "sha256": "96fdc2ab05e35b1edc8e2051425087ec1f812d30c9ec7715824d0835be5acec6"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/amb_prologue_room_loop__room_air.wav",
-      "bytes": 11520044,
-      "sha256": "03842c3bee385d2572f0892286e36404d1db34e957ea442875dba9da44112adb"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/PROVENANCE.md",
-      "bytes": 1720,
-      "sha256": "aec063b37d1b169c9060fe969e3a12de0ff9877933e014216b70548723e90caa"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__dry_housing_contacts.wav",
-      "bytes": 61964,
-      "sha256": "9f7ed418dd4f9c91491193cb7c13985ba6ed60ec8984311531bcc84313a44774"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_hangup__quiet_handling_friction.wav",
-      "bytes": 61964,
-      "sha256": "c9372f30aae4fe853a6e46461d3c3ace4f5612fec4907f53fad00ffd4d1f8da7"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__dry_housing_contacts.wav",
-      "bytes": 69164,
-      "sha256": "13359b2b8bd9fb45b0a1d2947ba940fc6cac25e2e8c50771c381c1ba94e88eb8"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_pickup__quiet_handling_friction.wav",
-      "bytes": 69164,
-      "sha256": "3b9879c5205d2849b6cfbd2a5fda324623f3850d49f2d5adb0f62607890a95ed"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_a.wav",
-      "bytes": 280844,
-      "sha256": "f42b73236f9d3bd41431fbba74760278a345513557b61cb63e4f3d28b36cc170"
-    },
-    {
-      "path": "AudioProduction/JournalistHome/Source/sfx_phone_ring__bell_b.wav",
-      "bytes": 280844,
-      "sha256": "0a22a6e34e2696029dc66ff5115d6e5e3fa2292ec627aed5a53779b2064b130f"
+      "path": "SourceArt/JournalistHome/Setup/JournalistHome.unity.meta",
+      "bytes": 155,
+      "sha256": "d220f1c6ec95c62c356c275155c976f63bb9813475874dc3888991b092f3e46b"
     }
   ]
 }

@@ -28,3 +28,6 @@ __pycache__/
 *.jpg~
 *.jpeg~
 *.kra~
+
+# Local historical projects/evidence are preserved outside Unity and Git.
+/LocalArchive/

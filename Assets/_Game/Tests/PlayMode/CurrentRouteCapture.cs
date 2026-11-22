@@ -37,8 +37,8 @@ namespace Game894.Tests
                 Canvas.ForceUpdateCanvases();
                 RenderPipeline.SubmitRenderRequest(camera, new RenderPipeline.StandardRequest { destination = target });
                 RenderTexture.active = target; png.ReadPixels(new Rect(0, 0, target.width, target.height), 0, 0); png.Apply();
-                Directory.CreateDirectory("TestResults/CurrentPlayable");
-                File.WriteAllBytes("TestResults/CurrentPlayable/" + name + "-" + width + ".png", png.EncodeToPNG());
+                Directory.CreateDirectory("TestResults/JournalistHome");
+                File.WriteAllBytes("TestResults/JournalistHome/" + name + "-" + width + ".png", png.EncodeToPNG());
             }
             finally
             {

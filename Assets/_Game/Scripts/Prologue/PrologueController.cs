@@ -109,10 +109,7 @@ namespace Game894
             {
                 homeEndpoint.Show(); Notify(); return;
             }
-            var languages = GetComponent<LanguageSettingsPanel>();
-            if (languages != null) languages.enabled = false;
-            var journey = Instantiate(journeyPrefab).GetComponent<PrologueJourney>();
-            journey.Begin(definition); Notify();
+            throw new InvalidOperationException("The current home requires its assigned HomeMilestoneEndpoint.");
         }
     }
 }

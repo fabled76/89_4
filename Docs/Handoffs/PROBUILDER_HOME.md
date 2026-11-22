@@ -15,3 +15,6 @@ Editable/runtime assets: `Assets/_Game/{Art,Data}/JournalistHome/`; construction
 5. Adjust Camera under Architecture; save Ctrl+S. Frame Scene View Only changes no Game camera.
 
 Missing art: telephone cabinet, home door, curtains/frame and exterior. Plain planes disclose these gaps. Borrowed props retain baked warm shading/perspective. Shell materials are unlit; no complete playable home or dynamic relighting is claimed. Commit/hash/ownership release: `output/journalist_home/SHELL_READY.json`.
+
+
+2026-11-22 consolidation: only current authored-home dependencies remain active. Historical captures/revisions/recipes referenced above are preserved under LocalArchive/2026-11-22_PreHome, not active build inputs. Current source authority and restore instructions: ../JOURNALIST_HOME_START_HERE.md. Do not regenerate the room from older measurements.

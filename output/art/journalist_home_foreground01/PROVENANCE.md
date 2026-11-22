@@ -1,9 +1,0 @@
-# Home foreground01 provenance
-
-One bounded cropped edge asset, derived with built-in image_gen from the existing wardrobe study `output/art/home_wardrobe_trial01/wardrobe_background.png`. The original and the owner's imported copy are not overwritten. Raw new output: `source/cabinet_edge_generated.png`; exact request: `source/prompt.txt`. Tool/model version beyond built-in image_gen is not exposed.
-
-This is a deliberately cropped cabinet corner for foreground staging, not a new room design, character, detailed3D model, complete furniture set or lore object. There are no acquired stock images, purchases or reference-game pixels. Colour is a very dark plum-brown with minimal internal volume; no room lamp or global fog is baked in.
-
-The actual editable source is a retained **flat generated RGBA raster plus exact crop/alpha/colour recipe** (`settings.json`, `tools/PrepareForeground.cs`). It is not a layered painting. Raw art was prepared as a left crop while the slot was pending. The published programmer contract then selected the RIGHT edge: final processing mirrors the same source corner and continues its already-cropped opaque outer plane to the canvas boundary. It does not stretch the contour or generate a second object/variant. Technical processing normalizes opaque coverage, uniformly resamples the corner, constrains the dark RGB range and feathers only silhouette alpha. RIGHT/bottom are final intentional crop continuations; transparent upper/LEFT edges are softly feathered. No full-object blur or random grain.
-
-Native generation1665px high is preserved; output density/semantic crop anchor are declared separately. Sources, crop offsets and final hashes are pinned by the final manifest. The cabinet corner is an illustration, not measured3D geometry. Room previews are offline compositions from programmer captures; actual imported alpha/order/parallax/ceiling/fade tests belong to programmer.

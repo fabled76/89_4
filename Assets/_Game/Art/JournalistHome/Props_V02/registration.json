@@ -1,0 +1,188 @@
+{
+  "items": [
+    {
+      "id": "cabinet",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/cabinet.png",
+      "source": "output/art/journalist_home_props_v02/source/cabinet.png",
+      "crop": [
+        168,
+        59,
+        1014,
+        1266
+      ],
+      "width": 846,
+      "height": 1207,
+      "ppu": 1856.923076923077,
+      "pivot": [
+        0.5,
+        0
+      ],
+      "optional": false,
+      "sha256": "d7e7697a7255a874041b332fb7dd6910fe81bb7969c66a0a3797a5985785288d"
+    },
+    {
+      "id": "door",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/door.png",
+      "source": "output/art/journalist_home_props_v02/source/door.png",
+      "crop": [
+        48,
+        22,
+        756,
+        1947
+      ],
+      "width": 708,
+      "height": 1925,
+      "ppu": 916.6666666666666,
+      "pivot": [
+        0.5,
+        0
+      ],
+      "optional": false,
+      "sha256": "7423ff949f506631ab70c89e5485f5bd0d975fa63367533f42cac289b11c2589"
+    },
+    {
+      "id": "window",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/window.png",
+      "source": "output/art/journalist_home_props_v02/source/window.png",
+      "crop": [
+        25,
+        31,
+        1442,
+        1032
+      ],
+      "width": 1417,
+      "height": 1001,
+      "ppu": 809.7142857142857,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "optional": false,
+      "sha256": "2dcbb23e17d91c834a060a70542201ec9fed46d5a01a8637a5fdd545a3d8ffcc"
+    },
+    {
+      "id": "curtains",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/curtains.png",
+      "source": "output/art/journalist_home_props_v02/source/curtains.png",
+      "crop": [
+        28,
+        89,
+        1406,
+        1038
+      ],
+      "width": 1378,
+      "height": 949,
+      "ppu": 656.1904761904761,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "optional": false,
+      "sha256": "f0cfd4024af4a5f90bb4402e34b7b084d4977cd0315cd283ee1be1939d26bfa1"
+    },
+    {
+      "id": "telephone",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/telephone.png",
+      "source": "output/art/journalist_home_props_v02/source/telephone.png",
+      "crop": [
+        2,
+        9,
+        1216,
+        1252
+      ],
+      "width": 1214,
+      "height": 1243,
+      "ppu": 2890.4761904761904,
+      "pivot": [
+        0.5768039538714993,
+        0.32727594529364445
+      ],
+      "optional": false,
+      "sha256": "899d9cd44d7540113b2df7e39c96bf02112666c23835a572af07298682a56fdb"
+    },
+    {
+      "id": "radio",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/radio.png",
+      "source": "output/art/journalist_home_props_v02/source/radio.png",
+      "crop": [
+        18,
+        61,
+        771,
+        1966
+      ],
+      "width": 753,
+      "height": 1905,
+      "ppu": 4429.411764705882,
+      "pivot": [
+        0.5,
+        0.005
+      ],
+      "optional": false,
+      "sha256": "7a56234f7e845e1ea56fa295f5a3d702138e3dfaf6d6cc829172a79aa9711136"
+    },
+    {
+      "id": "envelope",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/envelope.png",
+      "source": "output/art/journalist_home_props_v02/source/envelope.png",
+      "crop": [
+        24,
+        195,
+        2148,
+        593
+      ],
+      "width": 2124,
+      "height": 398,
+      "ppu": 6637.5,
+      "pivot": [
+        0.5,
+        0.02
+      ],
+      "optional": false,
+      "sha256": "f5d590b46434d99751a601f8f33fa2f0db8f25fcf77fec7629be5f880a1807b0"
+    },
+    {
+      "id": "travel_bag",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/travel_bag.png",
+      "source": "output/art/journalist_home_props_v02/source/travel_bag.png",
+      "crop": [
+        6,
+        6,
+        1385,
+        1122
+      ],
+      "width": 1379,
+      "height": 1116,
+      "ppu": 3064.4444444444443,
+      "pivot": [
+        0.5,
+        0.005
+      ],
+      "optional": false,
+      "sha256": "0804940c59e5bf2f5d4ce25aa0b9baf9b490cf164b1fd88b8516eea96826b86b"
+    },
+    {
+      "id": "exterior",
+      "path": "Assets/_Game/Art/JournalistHome/Props_V02/exterior.png",
+      "source": "output/art/journalist_home_props_v02/source/exterior.png",
+      "crop": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "ppu": 668.8,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "optional": true,
+      "sha256": "5a3fa7e61c0de9df018730ca60668cd914dd2d1622a773647e86f9603d983703"
+    }
+  ],
+  "preserve_existing_owner_exterior": true,
+  "projection": "orthographic reference12deg; authored painted approximation, not calibrated 3D",
+  "source_type": "flat generated RGBA masters",
+  "image_generation": "built-in image_gen; nine distinct calls, four edits of existing props"
+}

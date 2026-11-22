@@ -15,7 +15,11 @@ namespace Game894.Tests
             foreach(var t in all)Assert.That(UnityEditor.GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject),Is.Zero,t.name);
             var field=Object.FindFirstObjectByType<HomeLightField>();Assert.That(field,Is.Not.Null);field.Apply();
             Assert.That(field.ActiveLightCount,Is.EqualTo(3));Assert.That(field.ActiveBlockerCount,Is.InRange(2,HomeLightField.MaxBlockers));Assert.That(field.OverCapacity,Is.False);
-            Assert.That(Object.FindObjectsByType<LabLightField>(FindObjectsSortMode.None).All(f=>!f.enabled),Is.True);
+            // Owner compatibility writers may remain enabled. Their old lighting uniforms
+            // must not shade visible recipients; V2 materials consume the Home light field.
+            foreach(var legacy in Object.FindObjectsByType<LabLightField>(FindObjectsSortMode.None).Where(f=>f.enabled))
+                Assert.That(legacy.targets.Where(t=>t!=null && t.enabled && t.gameObject.activeInHierarchy)
+                    .All(t=>t.sharedMaterial.shader.name!="89.4/Studies/SpriteLightLab/SharedLightField"),Is.True);
             Assert.That(Object.FindObjectsByType<LabContactOval>(FindObjectsSortMode.None).Length,Is.EqualTo(1));
             Assert.That(Object.FindObjectsByType<HomeFurnitureContactShadow>(FindObjectsSortMode.None).Length,Is.EqualTo(3));
             foreach(var receiver in field.receivers)

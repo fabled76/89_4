@@ -18,8 +18,9 @@ namespace Game894.Tests
             Assert.That(new SerializedObject(radio).FindProperty("startPoweredOn").boolValue,Is.False);
             var definition=AssetDatabase.LoadAssetAtPath<PrologueDefinition>("Assets/_Game/Data/JournalistHome/Integration/HomeDefinition.asset");
             Assert.That(definition.PortableRadioAvailable,Is.False);
-            var historical=AssetDatabase.LoadAssetAtPath<PrologueDefinition>("Assets/_Game/Data/CurrentPlayable/CurrentPrologue.asset");
-            Assert.That(historical.PortableRadioAvailable,Is.True,"Historical and future radio defaults remain intact.");
+            var defaults=ScriptableObject.CreateInstance<PrologueDefinition>();
+            Assert.That(defaults.PortableRadioAvailable,Is.True,"Future radio defaults remain intact.");
+            UnityEngine.Object.DestroyImmediate(defaults);
             int count=roots.SelectMany(r=>r.GetComponentsInChildren<Transform>(true)).Count();
             var camera=Camera.main;var position=camera.transform.position;float zoom=camera.orthographicSize;
             HomePrologueRadioSetup.Configure(scene);HomePrologueRadioSetup.Configure(scene);

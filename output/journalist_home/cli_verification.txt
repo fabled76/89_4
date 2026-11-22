@@ -1,3 +1,0 @@
-CLI_VERIFY_OK
-Scene SHA256: bad74c80379e6ba7ba349730c5bb3805f70f57c5a195716bd47ce7e0970486d4
-Scene reopened; reference, opening and .25m movement checks passed; saved scene bytes unchanged.
